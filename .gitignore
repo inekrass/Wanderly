@@ -1,0 +1,39 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Xcode — личные настройки
+**/xcuserdata/
+*.xcuserstate
+
+# Xcode — результаты сборки и тестирования
+DerivedData/
+build/
+*.xcarchive
+*.xcresult
+*.dSYM/
+*.ipa
+*.app
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/
+
+# Секреты и API-ключи
+.env
+.env.*
+!.env.example
+Secrets.xcconfig
+secrets.json
+
+# Локальная документация и курсовая
+coursework-local/
+local-notes/
+PROJECT_STATUS.md
+AGENTS.md
+
+# Временные файлы
+*.log
+*.tmp
+
