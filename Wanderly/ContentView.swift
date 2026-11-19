@@ -48,7 +48,7 @@ struct ContentView: View {
                     VStack(spacing: 12) {
                         ForEach(Country.all) { country in
                             NavigationLink {
-                                InterestsView()
+                                InterestsView(country: country)
                             } label: {
                                 CountryRow(country: country)
                             }
@@ -105,16 +105,107 @@ private struct CountryRow: View {
     }
 }
 
+private enum Interest: String, CaseIterable, Identifiable {
+    case history = "История"
+    case architecture = "Архитектура"
+    case nature = "Природа"
+    case museumsAndArt = "Музеи и искусство"
+    case gastronomy = "Гастрономия"
+    case unusualPlaces = "Необычные места"
+
+    var id: Self { self }
+}
+
 private struct InterestsView: View {
+    let country: Country
+
+    @State private var selectedInterests: Set<Interest> = []
+    @State private var showsResults = false
+
+    private var orderedSelection: [Interest] {
+        Interest.allCases.filter { selectedInterests.contains($0) }
+    }
+
     var body: some View {
-        Text("Ваши интересы")
-            .font(.largeTitle.bold())
-            .multilineTextAlignment(.center)
+        Form {
+            Section {
+                Text(country.name)
+                    .font(.headline)
+            } header: {
+                Text("Страна путешествия")
+            }
+
+            Section {
+                ForEach(Interest.allCases) { interest in
+                    Toggle(isOn: Binding(
+                        get: { selectedInterests.contains(interest) },
+                        set: { isSelected in
+                            if isSelected {
+                                selectedInterests.insert(interest)
+                            } else {
+                                selectedInterests.remove(interest)
+                            }
+                        }
+                    )) {
+                        Text(interest.rawValue)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    .frame(minHeight: 44)
+                }
+            } header: {
+                Text("Что вам интересно?")
+            } footer: {
+                Text("Выберите одну или несколько категорий. Выбор можно изменить в любой момент.")
+            }
+        }
+        .safeAreaInset(edge: .bottom) {
+            Button {
+                showsResults = true
+            } label: {
+                Text("Подобрать места")
+                    .font(.headline)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .buttonStyle(.borderedProminent)
+            .disabled(selectedInterests.isEmpty)
+            .accessibilityHint(selectedInterests.isEmpty
+                ? "Сначала выберите хотя бы одну категорию"
+                : "Открывает результаты с выбранными страной и категориями")
             .padding()
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .background(Color(.systemGroupedBackground))
-            .navigationTitle("Ваши интересы")
-            .navigationBarTitleDisplayMode(.inline)
+            .background(.bar)
+        }
+        .navigationTitle("Ваши интересы")
+        .navigationBarTitleDisplayMode(.inline)
+        .navigationDestination(isPresented: $showsResults) {
+            ResultsView(country: country, interests: orderedSelection)
+        }
+    }
+}
+
+private struct ResultsView: View {
+    let country: Country
+    let interests: [Interest]
+
+    var body: some View {
+        Form {
+            Section("Страна путешествия") {
+                Text(country.name)
+                    .font(.headline)
+            }
+
+            Section {
+                ForEach(interests) { interest in
+                    Text(interest.rawValue)
+                }
+            } header: {
+                Text("Выбранные категории")
+            } footer: {
+                Text("Это временный экран результатов. Подбор мест появится позже.")
+            }
+        }
+        .navigationTitle("Результаты")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
