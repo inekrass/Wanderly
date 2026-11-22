@@ -1,0 +1,54 @@
+[
+  {
+    "id": "am-garni-temple",
+    "countryCode": "AM",
+    "name": "Храм Гарни",
+    "region": "Котайк",
+    "description": "Храм с колоннадой в греко-римском стиле в селе Гарни.",
+    "categories": ["history", "architecture"],
+    "tier": "mustSee",
+    "latitude": null,
+    "longitude": null,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/kotayk/"
+  },
+  {
+    "id": "am-geghard-monastery",
+    "countryCode": "AM",
+    "name": "Монастырь Гегард",
+    "region": "Котайк",
+    "description": "Средневековый монастырский комплекс в долине Азат. Часть его помещений высечена в скале.",
+    "categories": ["history", "architecture"],
+    "tier": "mustSee",
+    "latitude": null,
+    "longitude": null,
+    "photos": [],
+    "sourceURL": "https://whc.unesco.org/en/list/960/"
+  },
+  {
+    "id": "am-sevanavank",
+    "countryCode": "AM",
+    "name": "Севанаванк",
+    "region": "Гегаркуник",
+    "description": "Монастырский комплекс на Севанском полуострове у озера Севан.",
+    "categories": ["history", "architecture"],
+    "tier": "mustSee",
+    "latitude": null,
+    "longitude": null,
+    "photos": [],
+    "sourceURL": "https://sevan-park.am/en/2019/05/17/sevanavank/"
+  },
+  {
+    "id": "am-tatev-monastery",
+    "countryCode": "AM",
+    "name": "Татевский монастырь",
+    "region": "Сюник",
+    "description": "Монастырский комплекс в Сюникской области, расположенный на краю обрыва.",
+    "categories": ["history", "architecture"],
+    "tier": "mustSee",
+    "latitude": null,
+    "longitude": null,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/destination/tatev-monastery/"
+  }
+]

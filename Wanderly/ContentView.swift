@@ -105,17 +105,6 @@ private struct CountryRow: View {
     }
 }
 
-private enum Interest: String, CaseIterable, Identifiable {
-    case history = "История"
-    case architecture = "Архитектура"
-    case nature = "Природа"
-    case museumsAndArt = "Музеи и искусство"
-    case gastronomy = "Гастрономия"
-    case unusualPlaces = "Необычные места"
-
-    var id: Self { self }
-}
-
 private struct InterestsView: View {
     let country: Country
 
@@ -147,7 +136,7 @@ private struct InterestsView: View {
                             }
                         }
                     )) {
-                        Text(interest.rawValue)
+                        Text(interest.title)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     .frame(minHeight: 44)
@@ -196,7 +185,7 @@ private struct ResultsView: View {
 
             Section {
                 ForEach(interests) { interest in
-                    Text(interest.rawValue)
+                    Text(interest.title)
                 }
             } header: {
                 Text("Выбранные категории")
