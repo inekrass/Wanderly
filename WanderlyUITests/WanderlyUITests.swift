@@ -49,6 +49,12 @@ final class WanderlyUITests: XCTestCase {
 
         let cave = app.descendants(matching: .any).matching(identifier: "recommendation-am-areni-1-cave").firstMatch
         XCTAssertTrue(cave.waitForExistence(timeout: 5))
+        cave.tap()
+        XCTAssertTrue(app.navigationBars["Достопримечательность"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Пещера Арени-1"].exists)
+        XCTAssertTrue(app.buttons["Открыть на карте"].exists)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
         let more = app.buttons["generate-more"]
         XCTAssertTrue(more.isEnabled)
         more.tap()

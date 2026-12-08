@@ -26,6 +26,8 @@ private struct Country: Identifiable {
 }
 
 struct ContentView: View {
+    @State private var favorites = FavoritesStore()
+
     var body: some View {
         NavigationStack {
             ScrollView {
@@ -67,7 +69,18 @@ struct ContentView: View {
             .background(Color(.systemGroupedBackground))
             .navigationTitle("Wanderly")
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    NavigationLink {
+                        FavoritesView()
+                    } label: {
+                        Label("Избранное", systemImage: "heart")
+                    }
+                    .accessibilityIdentifier("open-favorites")
+                }
+            }
         }
+        .environment(favorites)
     }
 }
 
@@ -213,20 +226,24 @@ private struct ResultsView: View {
                 } else {
                     Section("Подобрано для вас") {
                         ForEach(recommendations) { attraction in
-                            VStack(alignment: .leading, spacing: 8) {
-                                Text(attraction.name)
-                                    .font(.headline)
-                                    .accessibilityAddTraits(.isHeader)
-                                Text(attraction.region)
-                                    .font(.subheadline)
-                                    .foregroundStyle(.secondary)
-                                Text(attraction.description)
-                                Text("Совпадает: \(matchingInterests(for: attraction))")
-                                    .font(.subheadline)
-                                    .foregroundStyle(.secondary)
+                            NavigationLink {
+                                AttractionDetailView(attraction: attraction)
+                            } label: {
+                                VStack(alignment: .leading, spacing: 8) {
+                                    Text(attraction.name)
+                                        .font(.headline)
+                                        .accessibilityAddTraits(.isHeader)
+                                    Text(attraction.region)
+                                        .font(.subheadline)
+                                        .foregroundStyle(.secondary)
+                                    Text(attraction.description)
+                                    Text("Совпадает: \(matchingInterests(for: attraction))")
+                                        .font(.subheadline)
+                                        .foregroundStyle(.secondary)
+                                }
+                                .padding(.vertical, 8)
+                                .accessibilityElement(children: .combine)
                             }
-                            .padding(.vertical, 8)
-                            .accessibilityElement(children: .combine)
                             .accessibilityIdentifier("recommendation-\(attraction.id)")
                         }
                     }
