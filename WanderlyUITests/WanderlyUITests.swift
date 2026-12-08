@@ -34,6 +34,40 @@ final class WanderlyUITests: XCTestCase {
     }
 
     @MainActor
+    func testRecommendationsReplaceResultsAndNewSessionPreservesInterests() throws {
+        let app = XCUIApplication()
+        app.launch()
+        app.buttons["Армения"].tap()
+
+        let gastronomy = app.switches["Гастрономия"]
+        XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
+        // SwiftUI exposes the whole row as a switch with the actual control nested inside it.
+        gastronomy.switches.firstMatch.tap()
+        XCTAssertEqual(gastronomy.value as? String, "1")
+        XCTAssertTrue(app.buttons["Подобрать места"].isEnabled)
+        app.buttons["Подобрать места"].tap()
+
+        let cave = app.descendants(matching: .any).matching(identifier: "recommendation-am-areni-1-cave").firstMatch
+        XCTAssertTrue(cave.waitForExistence(timeout: 5))
+        let more = app.buttons["generate-more"]
+        XCTAssertTrue(more.isEnabled)
+        more.tap()
+
+        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "recommendation-am-wine-history-museum").firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "recommendation-am-hin-areni-winery").firstMatch.exists)
+        XCTAssertFalse(cave.exists)
+        XCTAssertTrue(app.staticTexts["catalog-exhausted"].exists)
+        XCTAssertFalse(more.isEnabled)
+
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
+        XCTAssertEqual(gastronomy.value as? String, "1")
+        app.buttons["Подобрать места"].tap()
+        XCTAssertTrue(cave.waitForExistence(timeout: 5))
+        XCTAssertTrue(more.isEnabled)
+    }
+
+    @MainActor
     func testLaunchPerformance() throws {
         // This measures how long it takes to launch your application.
         measure(metrics: [XCTApplicationLaunchMetric()]) {

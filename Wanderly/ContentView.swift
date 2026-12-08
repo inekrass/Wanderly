@@ -110,6 +110,7 @@ private struct InterestsView: View {
 
     @State private var selectedInterests: Set<Interest> = []
     @State private var showsResults = false
+    @State private var resultsSessionID = UUID()
 
     private var orderedSelection: [Interest] {
         Interest.allCases.filter { selectedInterests.contains($0) }
@@ -149,6 +150,7 @@ private struct InterestsView: View {
         }
         .safeAreaInset(edge: .bottom) {
             Button {
+                resultsSessionID = UUID()
                 showsResults = true
             } label: {
                 Text("Подобрать места")
@@ -168,6 +170,7 @@ private struct InterestsView: View {
         .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(isPresented: $showsResults) {
             ResultsView(country: country, interests: orderedSelection)
+                .id(resultsSessionID)
         }
     }
 }
@@ -176,25 +179,119 @@ private struct ResultsView: View {
     let country: Country
     let interests: [Interest]
 
+    @State private var engine: RecommendationEngine?
+    @State private var recommendations: [Attraction] = []
+    @State private var loadingError: String?
+
     var body: some View {
-        Form {
-            Section("Страна путешествия") {
+        List {
+            Section("Ваши предпочтения") {
                 Text(country.name)
                     .font(.headline)
+                Text(interests.map(\.title).joined(separator: ", "))
+                    .foregroundStyle(.secondary)
             }
 
-            Section {
-                ForEach(interests) { interest in
-                    Text(interest.title)
+            if let loadingError {
+                ContentUnavailableView {
+                    Label("Не удалось загрузить места", systemImage: "exclamationmark.triangle")
+                } description: {
+                    Text(loadingError)
+                } actions: {
+                    Button("Повторить") { loadCatalog() }
                 }
-            } header: {
-                Text("Выбранные категории")
-            } footer: {
-                Text("Это временный экран результатов. Подбор мест появится позже.")
+            } else if let engine {
+                if recommendations.isEmpty {
+                    ContentUnavailableView {
+                        Label(engine.hasMatches ? "Все места показаны" : "Нет подходящих мест",
+                              systemImage: engine.hasMatches ? "checkmark.circle" : "magnifyingglass")
+                    } description: {
+                        Text(engine.hasMatches
+                             ? "Вы посмотрели все места для выбранных интересов. Вернитесь назад, чтобы начать новый подбор."
+                             : "Для выбранной страны и интересов пока нет мест. Вернитесь назад и измените интересы.")
+                    }
+                } else {
+                    Section("Подобрано для вас") {
+                        ForEach(recommendations) { attraction in
+                            VStack(alignment: .leading, spacing: 8) {
+                                Text(attraction.name)
+                                    .font(.headline)
+                                    .accessibilityAddTraits(.isHeader)
+                                Text(attraction.region)
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                                Text(attraction.description)
+                                Text("Совпадает: \(matchingInterests(for: attraction))")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
+                            .padding(.vertical, 8)
+                            .accessibilityElement(children: .combine)
+                            .accessibilityIdentifier("recommendation-\(attraction.id)")
+                        }
+                    }
+                }
+            } else {
+                ProgressView("Загружаем места…")
             }
         }
-        .navigationTitle("Результаты")
+        .safeAreaInset(edge: .bottom) {
+            if let engine {
+                VStack(spacing: 12) {
+                    if !engine.hasMore && !recommendations.isEmpty {
+                        Text("Все подходящие места показаны. Для нового подбора вернитесь к интересам.")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                            .accessibilityIdentifier("catalog-exhausted")
+                    }
+                    Button {
+                        generateMore()
+                    } label: {
+                        Text("Сгенерировать ещё")
+                            .font(.headline)
+                            .multilineTextAlignment(.center)
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .disabled(!engine.hasMore)
+                    .accessibilityIdentifier("generate-more")
+                    .accessibilityHint("Заменяет подборку новыми местами без повторов")
+                }
+                .padding()
+                .background(.bar)
+            }
+        }
+        .navigationTitle("Рекомендации")
         .navigationBarTitleDisplayMode(.inline)
+        .task {
+            if engine == nil && loadingError == nil {
+                loadCatalog()
+            }
+        }
+    }
+
+    private func matchingInterests(for attraction: Attraction) -> String {
+        interests.filter { attraction.categories.contains($0) }.map(\.title).joined(separator: ", ")
+    }
+
+    private func loadCatalog() {
+        do {
+            var session = RecommendationEngine(attractions: try AttractionCatalog.load(),
+                                               countryCode: country.id, interests: Set(interests))
+            recommendations = session.generate()
+            engine = session
+            loadingError = nil
+        } catch {
+            engine = nil
+            recommendations = []
+            loadingError = error.localizedDescription
+        }
+    }
+
+    private func generateMore() {
+        guard var session = engine, session.hasMore else { return }
+        recommendations = session.generate()
+        engine = session
     }
 }
 
