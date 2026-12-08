@@ -5,12 +5,15 @@
     "name": "Храм Гарни",
     "region": "Котайк",
     "description": "Храм с колоннадой в греко-римском стиле в селе Гарни.",
-    "categories": ["history", "architecture"],
+    "categories": [
+      "history",
+      "architecture"
+    ],
     "tier": "mustSee",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.112,
+    "longitude": 44.729,
     "photos": [],
-    "sourceURL": "https://armenia.travel/places-to-go/kotayk/"
+    "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
   },
   {
     "id": "am-geghard-monastery",
@@ -18,10 +21,14 @@
     "name": "Монастырь Гегард",
     "region": "Котайк",
     "description": "Средневековый монастырский комплекс в долине Азат. Часть его помещений высечена в скале.",
-    "categories": ["history", "architecture"],
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
     "tier": "mustSee",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.140468,
+    "longitude": 44.818594,
     "photos": [],
     "sourceURL": "https://whc.unesco.org/en/list/960/"
   },
@@ -31,12 +38,15 @@
     "name": "Севанаванк",
     "region": "Гегаркуник",
     "description": "Монастырский комплекс на Севанском полуострове у озера Севан.",
-    "categories": ["history", "architecture"],
+    "categories": [
+      "history",
+      "architecture"
+    ],
     "tier": "mustSee",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.563917,
+    "longitude": 45.010808,
     "photos": [],
-    "sourceURL": "https://sevan-park.am/en/2019/05/17/sevanavank/"
+    "sourceURL": "https://armenia.travel/places-to-go/top-churches-monasteries/"
   },
   {
     "id": "am-tatev-monastery",
@@ -44,11 +54,285 @@
     "name": "Татевский монастырь",
     "region": "Сюник",
     "description": "Монастырский комплекс в Сюникской области, расположенный на краю обрыва.",
-    "categories": ["history", "architecture"],
+    "categories": [
+      "history",
+      "architecture"
+    ],
     "tier": "mustSee",
     "latitude": null,
     "longitude": null,
     "photos": [],
-    "sourceURL": "https://armenia.travel/destination/tatev-monastery/"
+    "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
+  },
+  {
+    "id": "am-echmiadzin-cathedral",
+    "countryCode": "AM",
+    "name": "Эчмиадзинский кафедральный собор",
+    "region": "Армавир",
+    "description": "Кафедральный собор в Эчмиадзине с фресками в интерьере и хачкарами на прилегающей территории.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.161769,
+    "longitude": 44.291164,
+    "photos": [],
+    "sourceURL": "https://whc.unesco.org/en/list/1011/"
+  },
+  {
+    "id": "am-zvartnots-cathedral",
+    "countryCode": "AM",
+    "name": "Руины собора Звартноц",
+    "region": "Армавир",
+    "description": "Руины собора-ротонды в Армавирской области.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.1597,
+    "longitude": 44.3366,
+    "photos": [],
+    "sourceURL": "https://whc.unesco.org/en/list/1011/"
+  },
+  {
+    "id": "am-haghpat-monastery",
+    "countryCode": "AM",
+    "name": "Монастырь Ахпат",
+    "region": "Лори",
+    "description": "Монастырский комплекс в Лорийской области с церковными постройками, переходами и хачкарами.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.093716,
+    "longitude": 44.712073,
+    "photos": [],
+    "sourceURL": "https://whc.unesco.org/en/list/777/"
+  },
+  {
+    "id": "am-sanahin-monastery",
+    "countryCode": "AM",
+    "name": "Монастырь Санаин",
+    "region": "Лори",
+    "description": "Монастырский комплекс в Лорийской области с церковными постройками и зданием библиотеки.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.087222,
+    "longitude": 44.666111,
+    "photos": [],
+    "sourceURL": "https://whc.unesco.org/en/list/777/"
+  },
+  {
+    "id": "am-lake-parz",
+    "countryCode": "AM",
+    "name": "Озеро Парз",
+    "region": "Тавуш",
+    "description": "Озеро в окрестностях Дилижана, в Тавушской области.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.751389,
+    "longitude": 44.960556,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/top-natural-sites/"
+  },
+  {
+    "id": "am-dilijan-museum-gallery",
+    "countryCode": "AM",
+    "name": "Дилижанский геологический музей-галерея",
+    "region": "Тавуш",
+    "description": "Музей-галерея в Дилижане с историческими экспонатами и произведениями живописи.",
+    "categories": [
+      "museumsAndArt",
+      "history"
+    ],
+    "tier": "discovery",
+    "latitude": 40.738359,
+    "longitude": 44.866996,
+    "photos": [],
+    "sourceURL": "https://www.wikidata.org/wiki/Q20518260"
+  },
+  {
+    "id": "am-gyumri-black-fortress",
+    "countryCode": "AM",
+    "name": "Чёрная крепость",
+    "region": "Ширак",
+    "description": "Крепость круглой формы на холме в Гюмри.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "discovery",
+    "latitude": 40.7822,
+    "longitude": 43.8253,
+    "photos": [],
+    "sourceURL": "https://www.wikidata.org/wiki/Q16400202"
+  },
+  {
+    "id": "am-gyumri-architecture-museum",
+    "countryCode": "AM",
+    "name": "Музей архитектуры и городского быта Гюмри",
+    "region": "Ширак",
+    "description": "Музей в Гюмри, посвящённый архитектуре и городскому быту.",
+    "categories": [
+      "museumsAndArt",
+      "history"
+    ],
+    "tier": "discovery",
+    "latitude": 40.7813,
+    "longitude": 43.8456,
+    "photos": [],
+    "sourceURL": "https://www.wikidata.org/wiki/Q16388907"
+  },
+  {
+    "id": "am-noravank-monastery",
+    "countryCode": "AM",
+    "name": "Монастырь Нораванк",
+    "region": "Вайоц-Дзор",
+    "description": "Монастырский комплекс в Вайоц-Дзоре, расположенный в ущелье у скальных склонов.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.684061,
+    "longitude": 45.232872,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/top-churches-monasteries/"
+  },
+  {
+    "id": "am-orbelian-caravanserai",
+    "countryCode": "AM",
+    "name": "Караван-сарай Орбелянов (Селимский)",
+    "region": "Вайоц-Дзор",
+    "description": "Исторический караван-сарай, служивший местом остановки путешественников и их вьючных животных.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 39.9495,
+    "longitude": 45.236667,
+    "photos": [],
+    "sourceURL": "https://www.wikidata.org/wiki/Q2937916"
+  },
+  {
+    "id": "am-zorats-karer",
+    "countryCode": "AM",
+    "name": "Зорац-Карер",
+    "region": "Сюник",
+    "description": "Археологический памятник с рядами и кругами вертикально установленных камней.",
+    "categories": [
+      "history",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.5507,
+    "longitude": 46.0286,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
+  },
+  {
+    "id": "am-shaki-waterfall",
+    "countryCode": "AM",
+    "name": "Шакинский водопад",
+    "region": "Сюник",
+    "description": "Водопад в окрестностях Сисиана, в Сюникской области.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.552256,
+    "longitude": 45.993825,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/top-natural-sites/"
+  },
+  {
+    "id": "am-symphony-of-stones",
+    "countryCode": "AM",
+    "name": "Симфония камней",
+    "region": "Котайк",
+    "description": "Участок ущелья Гарни с отвесными стенами из базальтовых колонн.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.115861,
+    "longitude": 44.741417,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/kotayk/"
+  },
+  {
+    "id": "am-jermuk-waterfall",
+    "countryCode": "AM",
+    "name": "Джермукский водопад",
+    "region": "Вайоц-Дзор",
+    "description": "Водопад в Джермуке, известный также под названием «Волосы русалки».",
+    "categories": [
+      "nature"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.83649,
+    "longitude": 45.66831,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/top-natural-sites/"
+  },
+  {
+    "id": "am-areni-1-cave",
+    "countryCode": "AM",
+    "name": "Пещера Арени-1",
+    "region": "Вайоц-Дзор",
+    "description": "Археологическая пещера у Арени, где обнаружены следы древнего виноделия.",
+    "categories": [
+      "history",
+      "gastronomy",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.73138889,
+    "longitude": 45.20361111,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
+  },
+  {
+    "id": "am-wine-history-museum",
+    "countryCode": "AM",
+    "name": "Музей истории вина Армении",
+    "region": "Арагацотн",
+    "description": "Музей в Сасунике, посвящённый истории виноградарства и виноделия Армении.",
+    "categories": [
+      "history",
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [],
+    "sourceURL": "https://armenia.travel/destination/wine-history-museum/"
+  },
+  {
+    "id": "am-hin-areni-winery",
+    "countryCode": "AM",
+    "name": "Винодельня Hin Areni",
+    "region": "Вайоц-Дзор",
+    "description": "Винодельня в селе Арени, предлагающая экскурсии по производству и винному погребу с дегустациями.",
+    "categories": [
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [],
+    "sourceURL": "https://hinareniwine.am/services/"
   }
 ]

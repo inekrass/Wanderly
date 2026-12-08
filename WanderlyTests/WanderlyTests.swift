@@ -14,16 +14,38 @@ struct WanderlyTests {
     @Test func loadsBundledCatalog() throws {
         let attractions = try AttractionCatalog.load()
 
-        #expect(attractions.count == 4)
+        #expect(attractions.count == 21)
         #expect(Set(attractions.map(\.id)).count == attractions.count)
-        #expect(Set(attractions.map(\.name)) == [
-            "Храм Гарни", "Монастырь Гегард", "Севанаванк", "Татевский монастырь"
-        ])
+        let originalPlaces = [
+            "am-garni-temple": "Храм Гарни",
+            "am-geghard-monastery": "Монастырь Гегард",
+            "am-sevanavank": "Севанаванк",
+            "am-tatev-monastery": "Татевский монастырь"
+        ]
+        for (id, name) in originalPlaces {
+            #expect(attractions.first { $0.id == id }?.name == name)
+        }
+        #expect(Set(attractions.flatMap(\.categories)) == Set(Interest.allCases))
+        #expect(attractions.contains { $0.tier == .mustSee })
+        #expect(attractions.contains { $0.tier == .discovery })
         #expect(attractions.allSatisfy {
             $0.countryCode == "AM" && !$0.id.isEmpty && !$0.region.isEmpty
                 && !$0.description.isEmpty && !$0.categories.isEmpty
-                && $0.sourceURL?.scheme == "https"
+                && Set($0.categories).count == $0.categories.count
+                && $0.sourceURL?.scheme == "https" && $0.sourceURL?.host != nil
+                && $0.photos.isEmpty
         })
+        for attraction in attractions {
+            switch (attraction.latitude, attraction.longitude) {
+            case (nil, nil):
+                break
+            case let (latitude?, longitude?):
+                #expect(latitude.isFinite && (-90...90).contains(latitude))
+                #expect(longitude.isFinite && (-180...180).contains(longitude))
+            default:
+                Issue.record("Координаты должны отсутствовать или содержать обе компоненты: \(attraction.id)")
+            }
+        }
     }
 
     @Test func missingResourceThrows() {
