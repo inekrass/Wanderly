@@ -24,6 +24,11 @@ nonisolated struct Attraction: Codable, Identifiable, Equatable {
         let author: String?
         let license: String?
         let originalURL: URL?
+        var title: String? = nil
+        var licenseURL: URL? = nil
+        var credit: String? = nil
+        var modifications: String? = nil
+        var caption: String? = nil
 
         nonisolated enum Source: Codable, Equatable {
             case local(name: String)

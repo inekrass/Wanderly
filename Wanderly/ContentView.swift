@@ -229,17 +229,20 @@ private struct ResultsView: View {
                             NavigationLink {
                                 AttractionDetailView(attraction: attraction)
                             } label: {
-                                VStack(alignment: .leading, spacing: 8) {
-                                    Text(attraction.name)
-                                        .font(.headline)
-                                        .accessibilityAddTraits(.isHeader)
-                                    Text(attraction.region)
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
-                                    Text(attraction.description)
-                                    Text("Совпадает: \(matchingInterests(for: attraction))")
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
+                                HStack(alignment: .top, spacing: 12) {
+                                    AttractionThumbnail(attraction: attraction)
+                                    VStack(alignment: .leading, spacing: 8) {
+                                        Text(attraction.name)
+                                            .font(.headline)
+                                            .accessibilityAddTraits(.isHeader)
+                                        Text(attraction.region)
+                                            .font(.subheadline)
+                                            .foregroundStyle(.secondary)
+                                        Text(attraction.description)
+                                        Text("Совпадает: \(matchingInterests(for: attraction))")
+                                            .font(.subheadline)
+                                            .foregroundStyle(.secondary)
+                                    }
                                 }
                                 .padding(.vertical, 8)
                                 .accessibilityElement(children: .combine)

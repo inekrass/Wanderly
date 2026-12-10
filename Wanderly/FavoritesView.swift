@@ -19,12 +19,15 @@ struct FavoritesView: View {
                             NavigationLink {
                                 AttractionDetailView(attraction: attraction)
                             } label: {
-                                VStack(alignment: .leading, spacing: 4) {
-                                    Text(attraction.name)
-                                        .font(.headline)
-                                    Text(attraction.region)
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
+                                HStack(alignment: .top, spacing: 12) {
+                                    AttractionThumbnail(attraction: attraction)
+                                    VStack(alignment: .leading, spacing: 4) {
+                                        Text(attraction.name)
+                                            .font(.headline)
+                                        Text(attraction.region)
+                                            .font(.subheadline)
+                                            .foregroundStyle(.secondary)
+                                    }
                                 }
                             }
                             .swipeActions {

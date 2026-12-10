@@ -12,7 +12,38 @@
     "tier": "mustSee",
     "latitude": 40.112,
     "longitude": 44.729,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-f2683c1de1b2efc9"
+          }
+        },
+        "author": "Katsiaryna Naliuka",
+        "title": "Ancient temple in Garni.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ancient_temple_in_Garni.jpg",
+        "credit": "Own work",
+        "modifications": "4608×3456 → 960×720; перекодировано в JPEG.",
+        "caption": "Храм Гарни на фоне гор, вид со стороны фасада"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-52997e974ff2e49e"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Prowincja Kotajk, Garni, Świątynia Garni (08).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Kotajk,_Garni,_%C5%9Awi%C4%85tynia_Garni_(08).jpg",
+        "credit": "Own work",
+        "modifications": "3376×2685 → 960×764; перекодировано в JPEG.",
+        "caption": "Колоннада храма Гарни крупным планом"
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
   },
   {
@@ -29,7 +60,38 @@
     "tier": "mustSee",
     "latitude": 40.140468,
     "longitude": 44.818594,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-e070cc7f984f9c1e"
+          }
+        },
+        "author": "Soghomon Matevosyan",
+        "title": "+Ayrivank 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%2BAyrivank_01.jpg",
+        "credit": "Own work",
+        "modifications": "7152×5368 → 960×721; перекодировано в JPEG.",
+        "caption": "Церковь монастыря Гегард у скал, вид из двора"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5206a619f290a49f"
+          }
+        },
+        "author": "Palickap",
+        "title": "Geghard Monastery, interior (6).jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_interior_(6).jpg",
+        "credit": "Own work",
+        "modifications": "4608×3456 → 900×675; перекодировано в JPEG.",
+        "caption": "Каменный пол внутри монастыря Гегард"
+      }
+    ],
     "sourceURL": "https://whc.unesco.org/en/list/960/"
   },
   {
@@ -45,7 +107,53 @@
     "tier": "mustSee",
     "latitude": 40.563917,
     "longitude": 45.010808,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-2b2363ee59507484"
+          }
+        },
+        "author": "Vigen Hakhverdyan",
+        "title": "Sevanavanq5.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Sevanavanq5.jpg",
+        "credit": "Own work",
+        "modifications": "845×564 → 960×640; перекодировано в JPEG.",
+        "caption": "Церкви Севанаванка на фоне озера Севан"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-3e3e129e4f7557db"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Prowincja Gegharkunik, Sewanawank (02).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Gegharkunik,_Sewanawank_(02).jpg",
+        "credit": "Own work",
+        "modifications": "4222×2815 → 960×640; перекодировано в JPEG.",
+        "caption": "Каменные церкви Севанаванка, вид со стороны двора"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-ef5654ce96d8e7c6"
+          }
+        },
+        "author": "Merisargsyan",
+        "title": "Dome and altar of St. Apostles of Sevanavank monastery.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dome_and_altar_of_St._Apostles_of_Sevanavank_monastery.jpg",
+        "credit": "Own work",
+        "modifications": "1728×2880 → 720×1200; перекодировано в JPEG.",
+        "caption": "Купол церкви Святых Апостолов в Севанаванке, вид изнутри"
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-churches-monasteries/"
   },
   {
@@ -61,7 +169,38 @@
     "tier": "mustSee",
     "latitude": null,
     "longitude": null,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4edff75519d85b25"
+          }
+        },
+        "author": "Alexander Naumov",
+        "title": "Tatev Monastery from a distance.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tatev_Monastery_from_a_distance.jpg",
+        "credit": "Originally posted to Panoramio as Tatev Monastery",
+        "modifications": "1203×803 → 960×641; перекодировано в JPEG.",
+        "caption": "Комплекс Татевского монастыря на краю скалы"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-47bb7675210aa9f9"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Prowincja Sjunik, Klasztor Tatew (06).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Sjunik,_Klasztor_Tatew_(06).jpg",
+        "credit": "Own work",
+        "modifications": "2821×4231 → 800×1200; перекодировано в JPEG.",
+        "caption": "Каменная церковь и башня Татевского монастыря"
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
   },
   {
@@ -300,7 +439,53 @@
     "tier": "mustSee",
     "latitude": 39.73138889,
     "longitude": 45.20361111,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-fd2166768095e4cd"
+          }
+        },
+        "author": "Serouj",
+        "title": "Areni-1 cave entrance.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Areni-1_cave_entrance.jpg",
+        "credit": "Own work",
+        "modifications": "4752×3168 → 960×640; перекодировано в JPEG.",
+        "caption": "Вход в пещеру Арени-1 у подножия скалы"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-be734da9624d7da7"
+          }
+        },
+        "author": "Kiwiodysee",
+        "title": "Areni-1 Cave Interior.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Areni-1_Cave_Interior.JPG",
+        "credit": "Own work",
+        "modifications": "1642×1253 → 960×733; перекодировано в JPEG.",
+        "caption": "Скалистый свод и входная часть пещеры Арени-1"
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-7a5d1a1bf2b7808b"
+          }
+        },
+        "author": "Serouj",
+        "title": "Areni-1 cave panorama.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Areni-1_cave_panorama.jpg",
+        "credit": "Own work",
+        "modifications": "5656×1956 → 960×332; перекодировано в JPEG.",
+        "caption": "Панорама скалы, в которой находится пещера Арени-1"
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
   },
   {

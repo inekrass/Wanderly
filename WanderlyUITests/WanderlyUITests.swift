@@ -51,6 +51,18 @@ final class WanderlyUITests: XCTestCase {
         XCTAssertTrue(cave.waitForExistence(timeout: 5))
         cave.tap()
         XCTAssertTrue(app.navigationBars["Достопримечательность"].waitForExistence(timeout: 5))
+        let position = app.descendants(matching: .any).matching(identifier: "gallery-position").firstMatch
+        XCTAssertTrue(position.waitForExistence(timeout: 5))
+        XCTAssertTrue(position.label.hasPrefix("Фото 1 из"))
+        let gallery = app.descendants(matching: .any).matching(identifier: "attraction-gallery").firstMatch
+        gallery.swipeLeft()
+        XCTAssertTrue(position.label.hasPrefix("Фото 2 из"))
+        XCTAssertFalse(app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "JPEG")).firstMatch.exists)
+        app.buttons["photo-credits"].tap()
+        XCTAssertTrue(app.navigationBars["Атрибуция фото"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["photo-modifications"].label.contains("JPEG"))
+        app.buttons["Готово"].tap()
+        app.swipeUp()
         XCTAssertTrue(app.staticTexts["Пещера Арени-1"].exists)
         XCTAssertTrue(app.buttons["Открыть на карте"].exists)
         app.navigationBars.buttons.element(boundBy: 0).tap()

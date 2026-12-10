@@ -19,6 +19,10 @@ struct AttractionDetailView: View {
     var body: some View {
         List {
             Section {
+                AttractionGallery(photos: attraction.photos)
+            }
+
+            Section {
                 Text(attraction.name)
                     .font(.title2.bold())
                     .accessibilityAddTraits(.isHeader)

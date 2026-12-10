@@ -7,6 +7,7 @@
 
 import Foundation
 import Testing
+import UIKit
 @testable import Wanderly
 
 struct WanderlyTests {
@@ -33,7 +34,6 @@ struct WanderlyTests {
                 && !$0.description.isEmpty && !$0.categories.isEmpty
                 && Set($0.categories).count == $0.categories.count
                 && $0.sourceURL?.scheme == "https" && $0.sourceURL?.host != nil
-                && $0.photos.isEmpty
         })
         for attraction in attractions {
             switch (attraction.latitude, attraction.longitude) {
@@ -101,6 +101,37 @@ struct WanderlyTests {
         ]
         let data = try JSONEncoder().encode(photos)
         #expect(try JSONDecoder().decode([Attraction.Photo].self, from: data) == photos)
+    }
+
+    @MainActor
+    @Test func reviewedPhotosHaveBundledAssetsAndAttribution() throws {
+        let catalog = try AttractionCatalog.load()
+        let approvedIDs: Set = [
+            "am-garni-temple", "am-geghard-monastery", "am-sevanavank",
+            "am-tatev-monastery", "am-areni-1-cave"
+        ]
+        let illustrated = catalog.filter { !$0.photos.isEmpty }
+        #expect(Set(illustrated.map(\.id)) == approvedIDs)
+        var names: Set<String> = []
+        for attraction in illustrated {
+            #expect((2...3).contains(attraction.photos.count))
+            for photo in attraction.photos {
+                guard case let .local(name) = photo.source else {
+                    Issue.record("Expected a bundled photo for \(attraction.id)")
+                    continue
+                }
+                #expect(names.insert(name).inserted)
+                let image = try #require(UIImage(named: name))
+                let bitmap = try #require(image.cgImage)
+                #expect(max(bitmap.width, bitmap.height) <= 1200)
+                #expect(photo.author?.isEmpty == false)
+                #expect(photo.title?.isEmpty == false)
+                #expect(photo.license?.isEmpty == false)
+                #expect(photo.licenseURL?.host == "creativecommons.org")
+                #expect(photo.originalURL?.host == "commons.wikimedia.org")
+                #expect(photo.modifications?.isEmpty == false)
+            }
+        }
     }
 
     @Test func interestsUseStableIDsAndRussianTitles() throws {
