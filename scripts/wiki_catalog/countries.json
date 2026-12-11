@@ -1,0 +1,12 @@
+{
+  "AM": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "hy"],
+    "pages": ["Garni", "Echmiadzin", "Alaverdi", "Dilijan", "Sevan", "Gyumri", "Yeghegnadzor", "Goris", "Sisian", "Jermuk"]
+  },
+  "GE": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "ka"],
+    "pages": ["Tbilisi", "Mtskheta", "Stepantsminda", "Kutaisi", "Martvili", "Borjomi", "Akhaltsikhe", "Vardzia", "Gori", "Mestia", "Batumi", "Telavi", "Sighnaghi"]
+  }
+}

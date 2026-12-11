@@ -38,26 +38,44 @@ def plain_text(markup):
     return " ".join(" ".join(parser.parts).split())
 
 
-def fetch(url, cache, limit):
+def fetch(url, cache, limit, *, decode=None):
     file = cache / hashlib.sha256(url.encode()).hexdigest()
     if file.is_file():
-        return file.read_bytes()
+        data = file.read_bytes()
+        if decode is None:
+            return data
+        try:
+            return decode(data)
+        except ValueError:
+            file.unlink(missing_ok=True)
+            raise
     time.sleep(2)
     with urlopen(Request(url, headers={"User-Agent": USER_AGENT}), timeout=35) as response:
         data = response.read(limit + 1)
     if len(data) > limit:
         raise ValueError("Response exceeded size limit")
+    result = decode(data) if decode else data
     file.write_bytes(data)
-    return data
+    return result
+
+
+def fetch_api(url, cache):
+    def decode(data):
+        response = json.loads(data)
+        if not isinstance(response, dict):
+            raise ValueError("Unexpected Wikimedia API response")
+        if "error" in response:
+            raise ValueError(response["error"])
+        return response
+
+    return fetch(url, cache, 3_000_000, decode=decode)
 
 
 def metadata(titles, cache):
     query = urlencode(dict(action="query", titles="|".join(titles), prop="imageinfo",
                            iiprop="url|size|mime|sha1|extmetadata", iilimit=1, iiurlwidth=960,
                            redirects=1, format="json", formatversion=2, maxlag=5))
-    response = json.loads(fetch(f"{API}?{query}", cache, 3_000_000))
-    if "error" in response:
-        raise ValueError(response["error"])
+    response = fetch_api(f"{API}?{query}", cache)
     result = {page["title"]: page for page in response["query"]["pages"]}
     for alias in reversed(response["query"].get("normalized", []) +
                           response["query"].get("redirects", [])):
@@ -82,6 +100,8 @@ def optimize(raw, output, dimensions):
 
 
 def prepare(page, cache, output, seen):
+    if not page.get("imageinfo"):
+        raise ValueError("No Commons image metadata")
     info = page["imageinfo"][0]
     ext = info["extmetadata"]
 

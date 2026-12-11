@@ -20,6 +20,10 @@ build/
 .build/
 .swiftpm/xcode/
 
+# Python
+__pycache__/
+*.pyc
+
 # Секреты и API-ключи
 .env
 .env.*
