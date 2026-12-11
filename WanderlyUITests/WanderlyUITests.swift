@@ -112,6 +112,35 @@ final class WanderlyUITests: XCTestCase {
     }
 
     @MainActor
+    func testAlhambraGalleryShowsShortAuthorAndSeparateAttribution() throws {
+        let app = XCUIApplication()
+        app.launch()
+        app.buttons["Испания"].tap()
+
+        let history = app.switches["История"]
+        XCTAssertTrue(history.waitForExistence(timeout: 5))
+        history.switches.firstMatch.tap()
+        app.buttons["Подобрать места"].tap()
+
+        let alhambra = app.descendants(matching: .any)
+            .matching(identifier: "recommendation-es-alhambra").firstMatch
+        XCTAssertTrue(alhambra.waitForExistence(timeout: 5))
+        alhambra.tap()
+
+        let gallery = app.descendants(matching: .any)
+            .matching(identifier: "attraction-gallery").firstMatch
+        XCTAssertTrue(gallery.waitForExistence(timeout: 5))
+        gallery.swipeLeft()
+        XCTAssertEqual(app.staticTexts["photo-author"].label, "Автор: Kolforn")
+        XCTAssertFalse(app.staticTexts["photo-attribution-details"].exists)
+        app.buttons["photo-credits"].tap()
+
+        let details = app.staticTexts["photo-attribution-details"]
+        XCTAssertTrue(details.waitForExistence(timeout: 5))
+        XCTAssertTrue(details.label.contains("Автор просит связаться с ним"))
+    }
+
+    @MainActor
     func testLaunchPerformance() throws {
         // This measures how long it takes to launch your application.
         measure(metrics: [XCTApplicationLaunchMetric()]) {

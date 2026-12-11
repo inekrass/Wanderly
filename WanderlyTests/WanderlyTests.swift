@@ -106,6 +106,22 @@ struct WanderlyTests {
         #expect(try JSONDecoder().decode([Attraction.Photo].self, from: data) == photos)
     }
 
+    @Test func photoAuthorAndAttributionDetailsAreSeparate() throws {
+        let catalog = try AttractionCatalog.load()
+        let alhambra = try #require(catalog.first { $0.id == "es-alhambra" })
+        let courtyard = try #require(alhambra.photos.dropFirst().first)
+
+        #expect(courtyard.author == "Kolforn")
+        #expect(courtyard.credit?.contains("Автор просит связаться с ним") == true)
+        #expect(courtyard.license == "CC BY-SA 4.0")
+        #expect(catalog.flatMap(\.photos).count == 208)
+        for photo in catalog.flatMap(\.photos) {
+            let author = try #require(photo.author)
+            #expect(!author.contains("@") && !author.contains("://") && !author.contains("\n"))
+            #expect(!author.localizedCaseInsensitiveContains(" is licensed "))
+        }
+    }
+
     @MainActor
     @Test func reviewedPhotosHaveBundledAssetsAndAttribution() throws {
         let catalog = try AttractionCatalog.load()

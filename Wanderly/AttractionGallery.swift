@@ -110,7 +110,10 @@ struct AttractionGallery: View {
 
     private func attribution(_ photo: Attraction.Photo) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            if let author = photo.author { Text("Автор: \(author)") }
+            if let author = photo.author {
+                Text("Автор: \(author)")
+                    .accessibilityIdentifier("photo-author")
+            }
             if let license = photo.license {
                 Button("Лицензия \(license)") { showsPhotoCredits = true }
                     .accessibilityIdentifier("photo-credits")
@@ -128,7 +131,12 @@ struct AttractionGallery: View {
             List {
                 if let title = photo.title { Text(title) }
                 if let author = photo.author { Text("Автор: \(author)") }
-                if let credit = photo.credit { Text(credit) }
+                if let credit = photo.credit {
+                    Section("Дополнительная атрибуция") {
+                        Text(credit)
+                            .accessibilityIdentifier("photo-attribution-details")
+                    }
+                }
                 if let license = photo.license, let url = photo.licenseURL {
                     Link("Лицензия \(license)", destination: url)
                 }

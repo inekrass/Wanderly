@@ -21,6 +21,20 @@ API = "https://commons.wikimedia.org/w/api.php"
 USER_AGENT = "WanderlyPhotoReview/1.0 (ITMO educational project; small editorial batch)"
 LICENSE = re.compile(r"https?://creativecommons\.org/licenses/(by|by-sa)/(2\.0|2\.5|3\.0|4\.0)/?")
 MAX_BYTES = 300_000
+AUTHOR_NOTE = re.compile(
+    r"\b(?:I['’]d appreciate|please (?:credit|attribute|contact|email|notify|use)|"
+    r"if you (?:use|publish)|you are free|you must (?:credit|attribute)|"
+    r"this (?:file|image|work) (?:is|may be) licensed|licensed under|"
+    r"under the following conditions)\b", re.I
+)
+EMAIL = re.compile(r"[\w.+-]+@[\w.-]+\.[a-z]{2,}", re.I)
+CONTACT = re.compile(r"https?://|\bwww\.|\b(?:e-?mail|telephone|phone|tel)\s*:", re.I)
+LOCATION = re.compile(r"\s+from\s+(?:USA|U\.S\.A\.|United States(?: of America)?|UK|"
+                      r"United Kingdom|Canada|Germany|France|Italy|Spain|Poland|Romania)\.?$", re.I)
+PROFILE_LOCATION = re.compile(
+    r'\s*(<a\b[^>]*\bhref=["\'](?:https?:)?//(?:www\.)?flickr\.com/'
+    r'(?:people|photos)/[^>]+>[^<]+</a>)\s+from\s+[^;\r\n]+', re.I
+)
 
 
 class PlainText(HTMLParser):
@@ -36,6 +50,77 @@ def plain_text(markup):
     parser = PlainText()
     parser.feed(markup)
     return " ".join(" ".join(parser.parts).split())
+
+
+class AuthorText(PlainText):
+    boundaries = {"br", "div", "li", "p", "tr", "td"}
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.boundaries:
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.boundaries:
+            self.parts.append("\n")
+
+
+def normalize_author(artist):
+    """Return a display name and any instructions, or require editorial review."""
+    profile = PROFILE_LOCATION.fullmatch(artist)
+    if profile and re.search(r"</?(?:br|div|li|p|tr|td)\b", artist, re.I):
+        profile = None
+    parser = AuthorText()
+    parser.feed(profile[1] if profile else artist)
+    text = "\n".join(" ".join(line.split()) for line in "".join(parser.parts).splitlines() if line.strip())
+    note = AUTHOR_NOTE.search(text)
+    name = text[:note.start()].strip() if note else text
+    instructions = text[note.start():].strip() if note else ""
+    # The license link and version are already recorded separately.
+    instructions = re.split(r"\bthis (?:file|image|work) (?:is|may be) licensed\b",
+                            instructions, maxsplit=1, flags=re.I)[0].strip()
+    instructions = EMAIL.sub("[see original file]", instructions)
+
+    authors = {}
+    for entry in re.split(r"[;\n]+", name):
+        entry = re.sub(r"^\s*(?:User:|©|(?:photograph(?:er)?|photo|author)\s*:)", "", entry, flags=re.I)
+        entry = LOCATION.sub("", entry.strip())
+        entry = re.sub(r"\s*\(([^)]+)\)",
+                       lambda m: "" if CONTACT.search(m[1]) or EMAIL.search(m[1]) else m[0], entry)
+        entry = re.split(r"\s*,?\s+(?:e-?mail|phone|tel)\s*:", entry, maxsplit=1, flags=re.I)[0]
+        repeated = re.fullmatch(r"(.+?)\s*\(\s*(.+?)\s*\)", entry)
+        if repeated and repeated[1].casefold() == repeated[2].casefold():
+            entry = repeated[1]
+        repeated = re.fullmatch(r"(.+?)\s*[,/]\s*\1", entry, re.I)
+        if repeated:
+            entry = repeated[1]
+        entry = entry.strip(" ,")
+        if not entry:
+            continue
+        if (EMAIL.search(entry) or CONTACT.search(entry)
+                or re.search(r"[:!?]|\b(?:from|based in|"
+                             r"lives in|born in|works for|license|copyright|uploaded by|"
+                             r"no machine-readable|assumed|photographer of|unknown|"
+                             r"attributed to|credit|public domain|CC BY|"
+                             r"this (?:photo|file|image)|contact me|is a photographer|"
+                             r"took this|works as)\b", entry, re.I)
+                or not any(char.isalpha() for char in entry)):
+            raise ValueError("Author metadata needs editorial review")
+        authors.setdefault(entry.casefold(), entry)
+    if not authors:
+        raise ValueError("Author metadata needs editorial review")
+    return " · ".join(authors.values()), instructions
+
+
+def merge_credit(author, *details):
+    """Keep source credit, explicit attribution and author instructions in the detail view."""
+    seen = {author.casefold()}
+    sections = []
+    for detail in details:
+        key = detail.removeprefix("©").strip().casefold()
+        if key and key not in seen:
+            seen.add(key)
+            sections.append(detail)
+    return "\n\n".join(sections) or None
 
 
 def fetch(url, cache, limit, *, decode=None):
@@ -112,10 +197,10 @@ def prepare(page, cache, output, seen):
 
     license_url = field("LicenseUrl")
     match = LICENSE.fullmatch(license_url)
-    author = plain_text(field("Artist"))
     license_name = f"CC {match[1].upper()} {match[2]}" if match else None
-    if not match or field("LicenseShortName") != license_name or not author or field("Restrictions"):
+    if not match or field("LicenseShortName") != license_name or field("Restrictions"):
         raise ValueError("Unverified license, author or reuse restrictions")
+    author, instructions = normalize_author(field("Artist"))
     original = info["descriptionurl"]
     download_url = info.get("thumburl") or info["url"]
     url = urlsplit(download_url)
@@ -146,10 +231,10 @@ def prepare(page, cache, output, seen):
     finally:
         draft.unlink(missing_ok=True)
     seen.update((info["sha1"], digest))
-    credit = plain_text(field("Credit"))
+    credit = merge_credit(author, plain_text(field("Credit")), plain_text(field("Attribution")), instructions)
     return dict(source={"local": {"name": name}}, author=author, title=page["title"][5:],
                 license=license_name, licenseURL="https://" + license_url.split("://", 1)[1],
-                originalURL=original, credit=credit or None,
+                originalURL=original, credit=credit,
                 modifications=f'{info["width"]}×{info["height"]} → {width}×{height}; перекодировано в JPEG.',
                 review=dict(originalFormat=info["mime"], originalSHA1=info["sha1"], downloadURL=download_url,
                             outputSHA256=digest, width=width, height=height,
