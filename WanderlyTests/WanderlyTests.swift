@@ -16,7 +16,7 @@ struct WanderlyTests {
         let attractions = try AttractionCatalog.load()
 
         let byCountry = Dictionary(grouping: attractions, by: \.countryCode)
-        #expect(byCountry.mapValues(\.count) == ["AM": 21, "GE": 18, "TR": 16, "IT": 15])
+        #expect(byCountry.mapValues(\.count) == ["AM": 21, "GE": 18, "TR": 16, "IT": 15, "FR": 15, "ES": 15])
         #expect(Set(attractions.map(\.id)).count == attractions.count)
         let originalPlaces = [
             "am-garni-temple": "Храм Гарни",
@@ -110,7 +110,7 @@ struct WanderlyTests {
     @Test func reviewedPhotosHaveBundledAssetsAndAttribution() throws {
         let catalog = try AttractionCatalog.load()
         let illustrated = catalog.filter { !$0.photos.isEmpty }
-        #expect(Set(illustrated.map(\.countryCode)) == ["AM", "GE", "TR", "IT"])
+        #expect(Set(illustrated.map(\.countryCode)) == ["AM", "GE", "TR", "IT", "FR", "ES"])
         var names: Set<String> = []
         var originals: Set<URL> = []
         for attraction in illustrated {
@@ -127,7 +127,7 @@ struct WanderlyTests {
                 #expect(photo.author?.isEmpty == false)
                 #expect(photo.title?.isEmpty == false)
                 #expect(photo.license?.isEmpty == false)
-                if ["TR", "IT"].contains(attraction.countryCode) {
+                if ["TR", "IT", "FR", "ES"].contains(attraction.countryCode) {
                     let caption = try #require(photo.caption)
                     #expect(caption.range(of: #"[А-Яа-яЁё]"#, options: .regularExpression) != nil)
                 }

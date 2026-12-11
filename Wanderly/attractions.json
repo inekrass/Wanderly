@@ -3303,5 +3303,1469 @@
       }
     ],
     "sourceURL": "https://www.museidelcibo.it/event/13-giugno-sabato-museo-del-parmigiano-reggiano-fontevivo-ore-10-30-inaugurazione-della-nuova-sede-del-museo-del-parmigiano-reggiano/"
+  },
+  {
+    "id": "fr-eiffel",
+    "countryCode": "FR",
+    "name": "Эйфелева башня",
+    "region": "Иль-де-Франс",
+    "description": "Железная башня построена для Всемирной выставки 1889 года. Со смотровых площадок видны Сена и кварталы Парижа.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 48.858296,
+    "longitude": 2.294479,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-bff4c1f83f2b831b"
+          }
+        },
+        "author": "MrsEllacott",
+        "title": "Eiffel Tower as seen from Trocadero.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_as_seen_from_Trocadero.jpg",
+        "credit": "Own work",
+        "modifications": "4608×3072 → 960×640; перекодировано в JPEG.",
+        "caption": "Эйфелева башня видна с площади Трокадеро. Под её аркой проходит широкая аллея."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-571a4912d4bf4232"
+          }
+        },
+        "author": "NYC-Man2026",
+        "title": "Eiffel Tower from the Champ de Mars under a clear blue sky, Paris.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_the_Champ_de_Mars_under_a_clear_blue_sky,_Paris.jpg",
+        "credit": "Own work",
+        "modifications": "4284×5712 → 810×1080; перекодировано в JPEG.",
+        "caption": "С лужайки Марсова поля видны четыре опоры башни и её железная решётка на фоне синего неба."
+      }
+    ],
+    "sourceURL": "https://www.toureiffel.paris/en/the-monument"
+  },
+  {
+    "id": "fr-louvre",
+    "countryCode": "FR",
+    "name": "Лувр",
+    "region": "Иль-де-Франс",
+    "description": "В бывшем королевском дворце размещён музей. Его собрание включает древности, скульптуру и европейскую живопись.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 48.861111111111114,
+    "longitude": 2.3358333333333334,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-3b989cae436b297e"
+          }
+        },
+        "author": "Cristian Bortes from Cluj-Napoca, Romania",
+        "title": "Cour Carrée, Palais du Louvre, Paris 29 April 2011 001.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Cour_Carr%C3%A9e,_Palais_du_Louvre,_Paris_29_April_2011_001.jpg",
+        "credit": "Musée du Louvre",
+        "modifications": "4752×3168 → 960×640; перекодировано в JPEG.",
+        "caption": "Каменные крылья Лувра окружают Квадратный двор, в котором гуляют посетители."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-6f46e03699231f0e"
+          }
+        },
+        "author": "John Martinez Pavliga from San Pablo, USA",
+        "title": "General view of the Galerie d'Apollon - Louvre.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:General_view_of_the_Galerie_d%27Apollon_-_Louvre.jpg",
+        "credit": "Paris - Louvre - IMG_5965",
+        "modifications": "3852×6196 → 559×900; перекодировано в JPEG.",
+        "caption": "В галерее Аполлона позолоченные рамы и росписи покрывают высокий свод над витринами."
+      }
+    ],
+    "sourceURL": "https://www.louvre.fr/en/explore/the-palace"
+  },
+  {
+    "id": "fr-mont-saint-michel",
+    "countryCode": "FR",
+    "name": "Аббатство Мон-Сен-Мишель",
+    "region": "Нормандия",
+    "description": "Средневековое аббатство возвышается над укреплённым поселением на приливном острове. В комплекс входят церковь, клуатр и монастырские залы.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 48.63605079548847,
+    "longitude": -1.5113850353584308,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-bf8467bc9c449c6c"
+          }
+        },
+        "author": "AlSepPhoenix",
+        "title": "Mont Saint-Michel - Abbaye - vue externe.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_-_Abbaye_-_vue_externe.jpg",
+        "credit": "Own work",
+        "modifications": "6016×4000 → 960×638; перекодировано в JPEG.",
+        "caption": "Над каменными стенами аббатства и крышами домов возвышается шпиль монастырской церкви."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-619105bdbbc1d482"
+          }
+        },
+        "author": "Hammondtravels",
+        "title": "The Cloister of the Abbey of Mont-Saint-Michel.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:The_Cloister_of_the_Abbey_of_Mont-Saint-Michel.jpg",
+        "credit": "Own work",
+        "modifications": "6000×4000 → 960×640; перекодировано в JPEG.",
+        "caption": "Тонкие колонны и стрельчатые арки окружают зелёный двор клуатра."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/80/"
+  },
+  {
+    "id": "fr-chambord",
+    "countryCode": "FR",
+    "name": "Замок Шамбор",
+    "region": "Центр — Долина Луары",
+    "description": "В замке эпохи Возрождения сохранились башни, террасы и центральная лестница с двумя спиральными маршами.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 47.61611111111111,
+    "longitude": 1.5172222222222222,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-7f9cce6055588696"
+          }
+        },
+        "author": "No machine-readable author provided. Calips assumed (based on copyright claims).",
+        "title": "France Loir-et-Cher Chambord Chateau 03.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:France_Loir-et-Cher_Chambord_Chateau_03.jpg",
+        "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+        "modifications": "2258×1686 → 960×717; перекодировано в JPEG.",
+        "caption": "Башни и многочисленные трубы замка Шамбор отражаются в воде канала."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-dc479b09bd360e1c"
+          }
+        },
+        "author": "Henneveux Marc",
+        "title": "Grand escalier à double hélice du château de Chambord.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Grand_escalier_%C3%A0_double_h%C3%A9lice_du_ch%C3%A2teau_de_Chambord.JPG",
+        "credit": "Own work",
+        "modifications": "3008×2000 → 960×638; перекодировано в JPEG.",
+        "caption": "Каменные лестничные марши огибают центральную шахту внутри замка."
+      }
+    ],
+    "sourceURL": "https://www.chambord.org/en/"
+  },
+  {
+    "id": "fr-carcassonne",
+    "countryCode": "FR",
+    "name": "Крепость Каркассон",
+    "region": "Окситания",
+    "description": "Старый город окружён двумя линиями стен с башнями. Внутри укреплений сохранились улицы, замок и базилика.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 43.206439,
+    "longitude": 2.363788,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-9de89a5998b48678"
+          }
+        },
+        "author": "Jondu11",
+        "title": "Cité de Carcassonne.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_Carcassonne.jpg",
+        "credit": "Own work",
+        "modifications": "3920×1104 → 960×270; перекодировано в JPEG.",
+        "caption": "Длинная линия крепостных стен Каркассона с башнями тянется по зелёному холму."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-599f30f3141a0b49"
+          }
+        },
+        "author": "rene boulay",
+        "title": "Aude Carcassonne Porte D'Aude - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aude_Carcassonne_Porte_D%27Aude_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161031191418/http://www.panoramio.com/photo/127498453",
+        "modifications": "3338×2178 → 960×626; перекодировано в JPEG.",
+        "caption": "Снизу видны выступающие башни и каменные стены со стороны ворот Од."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-60fd209f89fafc52"
+          }
+        },
+        "author": "El Mono Español",
+        "title": "Calle empedrada en la Carcasona intramuros (Francia).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Calle_empedrada_en_la_Carcasona_intramuros_(Francia).jpg",
+        "credit": "Own work",
+        "modifications": "3024×4032 → 600×800; перекодировано в JPEG.",
+        "caption": "Узкий проход внутри крепости идёт вдоль каменной стены к небольшой арке."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/345/"
+  },
+  {
+    "id": "fr-pont-du-gard",
+    "countryCode": "FR",
+    "name": "Акведук Пон-дю-Гар",
+    "region": "Окситания",
+    "description": "Трёхъярусный мост на римском водоводе пересекает реку Гардон. Его верхний ярус служил для подачи воды к древнему Ниму.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 43.9473,
+    "longitude": 4.5355,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-b890e020920a629a"
+          }
+        },
+        "author": "Chris0693",
+        "title": "Pont Du Gard From River.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Pont_Du_Gard_From_River.JPG",
+        "credit": "Own work",
+        "modifications": "2576×1920 → 960×716; перекодировано в JPEG.",
+        "caption": "Три яруса арок Пон-дю-Гар пересекают реку между двумя лесистыми берегами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-e3ee55b3ed047a6c"
+          }
+        },
+        "author": "Holger Uwe Schmitt",
+        "title": "\"Ein architektonisches Meisterwerk der Römer\". 06.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%22Ein_architektonisches_Meisterwerk_der_R%C3%B6mer%22._06.jpg",
+        "credit": "Own work",
+        "modifications": "6722×3551 → 900×475; перекодировано в JPEG.",
+        "caption": "За розовыми цветами на берегу видны арки римского акведука."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/344/"
+  },
+  {
+    "id": "fr-padirac",
+    "countryCode": "FR",
+    "name": "Пещера Падирак",
+    "region": "Окситания",
+    "description": "С поверхности в карстовую полость ведёт глубокий провал. Внизу маршрут проходит по подземной реке и через залы с натёками кальцита.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 44.85805,
+    "longitude": 1.75014,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-ed7018cf2dfe0000"
+          }
+        },
+        "author": "Dimimis",
+        "title": "Padirac, Le Gouffre.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Padirac,_Le_Gouffre.JPG",
+        "credit": "Own work",
+        "modifications": "4288×3216 → 840×630; перекодировано в JPEG.",
+        "caption": "Металлическая лестница спускается в тёмный провал под слоями известняка."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-0f89866b685028dd"
+          }
+        },
+        "author": "Tim Tim (VD fr)",
+        "title": "Dans le Gouffre de Padirac 2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dans_le_Gouffre_de_Padirac_2.jpg",
+        "credit": "Own work",
+        "modifications": "4032×3024 → 960×720; перекодировано в JPEG.",
+        "caption": "Зеленоватая подземная вода огибает подсвеченные округлые натёки кальцита."
+      }
+    ],
+    "sourceURL": "https://www.vallee-dordogne.com/grottes-et-gouffres/le-gouffre-de-padirac/visiter"
+  },
+  {
+    "id": "fr-verdon",
+    "countryCode": "FR",
+    "name": "Вердонское ущелье",
+    "region": "Прованс — Альпы — Лазурный Берег",
+    "description": "Река Вердон прорезает ущелье с высокими известняковыми стенами. У моста Галета она впадает в озеро Сент-Круа.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 43.803215,
+    "longitude": 6.2345618,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-f803573c150b9ccd"
+          }
+        },
+        "author": "kallerna",
+        "title": "Verdon Gorge 1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Verdon_Gorge_1.jpg",
+        "credit": "Own work",
+        "modifications": "9000×6000 → 960×640; перекодировано в JPEG.",
+        "caption": "Бирюзовая река изгибается вокруг массивной скалы на дне Вердонского ущелья."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-55c48c8db619fd08"
+          }
+        },
+        "author": "michel3333FR",
+        "title": "101 D952, 04360 La Palud-sur-Verdon, France - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:101_D952,_04360_La_Palud-sur-Verdon,_France_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161014211526/http://www.panoramio.com/photo/38509489",
+        "modifications": "3456×2592 → 960×720; перекодировано в JPEG.",
+        "caption": "С уровня воды видны лодки между высокими склонами, поросшими лесом."
+      }
+    ],
+    "sourceURL": "https://www.castellane-verdon.com/rever/essentiels/les-gorges-du-verdon/les-plus-beaux-points-de-vue-des-gorges-du-verdon/"
+  },
+  {
+    "id": "fr-pilat",
+    "countryCode": "FR",
+    "name": "Дюна Пила",
+    "region": "Новая Аквитания",
+    "description": "Большая песчаная дюна лежит между Атлантикой и сосновым лесом. Ветер меняет её форму, а с гребня видны песчаные отмели залива Аркашон.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 44.59,
+    "longitude": -1.21166667,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-382b4dc5dc22402c"
+          }
+        },
+        "author": "Jörg Braukmann",
+        "title": "Sommet de la Dune du Pilat.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Sommet_de_la_Dune_du_Pilat.jpg",
+        "credit": "Own work",
+        "modifications": "7000×3937 → 960×540; перекодировано в JPEG.",
+        "caption": "Гребень песчаной дюны с цепочками следов тянется между лесом и океаном."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-be79190b242f17f6"
+          }
+        },
+        "author": "Just Artic",
+        "title": "Dune du Pilat (2).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dune_du_Pilat_(2).jpg",
+        "credit": "Own work",
+        "modifications": "5312×2988 → 960×540; перекодировано в JPEG.",
+        "caption": "У основания широкого песчаного склона видна узкая полоса морской воды."
+      }
+    ],
+    "sourceURL": "https://www.gironde-tourisme.com/patrimoine-naturel/grand-site-de-la-dune-du-pilat/"
+  },
+  {
+    "id": "fr-etretat",
+    "countryCode": "FR",
+    "name": "Скалы Этрета",
+    "region": "Нормандия",
+    "description": "Над галечным берегом поднимаются белые меловые скалы. У мыса Аваль море выточило арку и отдельно стоящую каменную иглу.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 49.70578,
+    "longitude": 0.19484,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-97e01ca4d71f7292"
+          }
+        },
+        "author": "JackyM59",
+        "title": "Aiguille et arche de la falaise d'Aval d'Etretat.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aiguille_et_arche_de_la_falaise_d%27Aval_d%27Etretat.jpg",
+        "credit": "Own work",
+        "modifications": "3072×1728 → 960×540; перекодировано в JPEG.",
+        "caption": "В белой скале над морем проходит арка, рядом из воды выступает каменная игла."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-8b5bd6afcd6753e3"
+          }
+        },
+        "author": "Carsten Steger",
+        "title": "Aerial image of the Cliffs of Étretat (view from the southwest).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Cliffs_of_%C3%89tretat_(view_from_the_southwest).jpg",
+        "credit": "Own work",
+        "modifications": "4400×3200 → 960×698; перекодировано в JPEG.",
+        "caption": "С высоты видна цепочка белых утёсов и зелёных мысов вдоль берега Этрета."
+      }
+    ],
+    "sourceURL": "https://www.lehavre-etretat-tourisme.com/decouvrir/les-incontournables/decouvrir-etretat/les-falaises-detretat/"
+  },
+  {
+    "id": "fr-puy",
+    "countryCode": "FR",
+    "name": "Вулкан Пюи-де-Дом",
+    "region": "Овернь — Рона — Альпы",
+    "description": "С вершины вулкана открывается вид на цепь вулканических конусов. Рядом лежат руины римского храма Меркурия.",
+    "categories": [
+      "nature",
+      "history"
+    ],
+    "tier": "discovery",
+    "latitude": 45.772,
+    "longitude": 2.9624,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-48a9aa08340c5e50"
+          }
+        },
+        "author": "Carsten Steger",
+        "title": "Aerial image of Puy de Dôme (view from the west).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Puy_de_D%C3%B4me_(view_from_the_west).jpg",
+        "credit": "Own work",
+        "modifications": "5200×3100 → 960×572; перекодировано в JPEG.",
+        "caption": "Округлый конус Пюи-де-Дом возвышается над лесом, на вершине видна антенна."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-c5bc5579fe3b194d"
+          }
+        },
+        "author": "Prométhée",
+        "title": "Panorama - Chaîne des Puys.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Panorama_-_Cha%C3%AEne_des_Puys.jpg",
+        "credit": "Own work",
+        "modifications": "9574×3261 → 960×327; перекодировано в JPEG.",
+        "caption": "Несколько зелёных вулканических конусов образуют цепь до горизонта."
+      }
+    ],
+    "sourceURL": "https://www.panoramiquedesdomes.fr/les-espaces-de-visite/"
+  },
+  {
+    "id": "fr-clos-vougeot",
+    "countryCode": "FR",
+    "name": "Замок Кло-де-Вужо",
+    "region": "Бургундия — Франш-Конте",
+    "description": "Замок окружён виноградником. В бывшей монастырской усадьбе сохранились помещения для хранения вина и старинные виноградные прессы.",
+    "categories": [
+      "history",
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 47.17492222,
+    "longitude": 4.95548333,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a4aedcbde150d35e"
+          }
+        },
+        "author": "Navin75",
+        "title": "Chateau Vignoble Clos de Vougeot.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Chateau_Vignoble_Clos_de_Vougeot.jpg",
+        "credit": "Chateau du Clos de Vougeot",
+        "modifications": "5184×3456 → 960×640; перекодировано в JPEG.",
+        "caption": "Ряды виноградных лоз ведут к каменному замку Кло-де-Вужо."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-56d9bc422f88a4d3"
+          }
+        },
+        "author": "Margot1934",
+        "title": "Ancienne cuisine du Château du Clos de Vougeot.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ancienne_cuisine_du_Ch%C3%A2teau_du_Clos_de_Vougeot.jpg",
+        "credit": "Own work",
+        "modifications": "4032×3024 → 960×720; перекодировано в JPEG.",
+        "caption": "В помещении старой кухни под каменной аркой выставлены стол, посуда и утварь."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-806a7e8d38ad3094"
+          }
+        },
+        "author": "Margot1934",
+        "title": "Charpente du dortoir des moines (Château du Clos de Vougeot).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Charpente_du_dortoir_des_moines_(Ch%C3%A2teau_du_Clos_de_Vougeot).jpg",
+        "credit": "Own work",
+        "modifications": "4032×3024 → 960×720; перекодировано в JPEG.",
+        "caption": "Перекрещенные деревянные балки поддерживают скаты крыши бывшего монастырского общежития."
+      }
+    ],
+    "sourceURL": "https://www.closdevougeot.fr/en/history"
+  },
+  {
+    "id": "fr-halles-narbonne",
+    "countryCode": "FR",
+    "name": "Крытый рынок Нарбонны",
+    "region": "Окситания",
+    "description": "На крытом рынке у канала работают продовольственные ряды. Стеклянные секции и металлические арки освещают торговый зал.",
+    "categories": [
+      "architecture",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 43.18119,
+    "longitude": 3.00511,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c951ce85adc3513a"
+          }
+        },
+        "author": "Ptitgonevx",
+        "title": "Les halles de Narbonne.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Les_halles_de_Narbonne.jpg",
+        "credit": "Own work",
+        "modifications": "1772×1181 → 960×640; перекодировано в JPEG.",
+        "caption": "За деревьями виден длинный фасад крытого рынка с широкими застеклёнными проёмами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-c4338bafabe0530b"
+          }
+        },
+        "author": "Diego Delso",
+        "title": "Mercado, Narbona, Francia, 2023-01-08, DD 116.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mercado,_Narbona,_Francia,_2023-01-08,_DD_116.jpg",
+        "credit": "Own work",
+        "modifications": "8329×4446 → 960×512; перекодировано в JPEG.",
+        "caption": "Крупным планом показан арочный вход между рядами окон и металлических стоек."
+      }
+    ],
+    "sourceURL": "https://www.narbonne.fr/halles"
+  },
+  {
+    "id": "fr-strasbourg",
+    "countryCode": "FR",
+    "name": "Страсбургский собор",
+    "region": "Гранд-Эст",
+    "description": "Собор из розоватого песчаника узнаваем по единственной высокой башне и прорезному фасаду. Внутри сохранились витражи и астрономические часы.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 48.58188959564677,
+    "longitude": 7.7510561803163105,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8c4c3248bc3b24f0"
+          }
+        },
+        "author": "Ralf Roletschek",
+        "title": "14-02-07-Cathédrale Notre-Dame de Strasbourg-RalfR-12.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:14-02-07-Cath%C3%A9drale_Notre-Dame_de_Strasbourg-RalfR-12.jpg",
+        "credit": "Own work",
+        "modifications": "4288×2848 → 960×638; перекодировано в JPEG.",
+        "caption": "Круглый витраж над входом светится внутри собора, справа виден резной корпус органа."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-cd0106b05e8b5cb2"
+          }
+        },
+        "author": "Diliff",
+        "title": "Strasbourg Cathedral Exterior - Diliff.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+        "credit": "Own work",
+        "modifications": "6574×8402 → 751×960; перекодировано в JPEG.",
+        "caption": "Над украшенным фасадом собора поднимается одна высокая стрельчатая башня."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/495/"
+  },
+  {
+    "id": "fr-saline-royale",
+    "countryCode": "FR",
+    "name": "Королевская солеварня Арк-э-Сенан",
+    "region": "Бургундия — Франш-Конте",
+    "description": "Здания солеварни XVIII века расположены полукругом вокруг общего двора. Ансамбль показывает, как были устроены производство и жильё рабочих.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 47.032778,
+    "longitude": 5.777778,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-6d4124d9ae72729d"
+          }
+        },
+        "author": "Stefan Kühn",
+        "title": "Koenigliche Saline in Arc-et-Senans Bild1 800px.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Koenigliche_Saline_in_Arc-et-Senans_Bild1_800px.jpg",
+        "credit": "Own work",
+        "modifications": "800×531 → 960×637; перекодировано в JPEG.",
+        "caption": "Дорожка между старыми корпусами солеварни ведёт к дому с высоким колонным портиком."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-a3086a536e474b75"
+          }
+        },
+        "author": "GO69",
+        "title": "Arc-et-Senans (25) Saline royale - Extérieurs - 08.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Arc-et-Senans_(25)_Saline_royale_-_Ext%C3%A9rieurs_-_08.jpg",
+        "credit": "Own work",
+        "modifications": "6000×4000 → 960×640; перекодировано в JPEG.",
+        "caption": "Низкие каменные корпуса солеварни с крутыми черепичными крышами окружают двор."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/203/"
+  },
+  {
+    "id": "es-alhambra",
+    "countryCode": "ES",
+    "name": "Альгамбра",
+    "region": "Андалусия",
+    "description": "Дворцово-крепостной ансамбль над Гранадой включает дворцы Насридов, крепость Алькасабу и сады Хенералифе.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.17634,
+    "longitude": -3.58821,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-670826dfd00901c5"
+          }
+        },
+        "author": "Dionisioortiz",
+        "title": "Vista de la Alhambra desde el mirador de San Nicolás, Granada.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Vista_de_la_Alhambra_desde_el_mirador_de_San_Nicol%C3%A1s,_Granada.jpg",
+        "credit": "Own work",
+        "modifications": "4272×2848 → 960×640; перекодировано в JPEG.",
+        "caption": "Крепостные стены и дворцы Альгамбры видны на лесистом холме перед заснеженной горной цепью."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-c441ad19c0df3a81"
+          }
+        },
+        "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/4.0 CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 true true",
+        "title": "2016-07-19 Fountain de los Leones, Patio de los Leones (2).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2016-07-19_Fountain_de_los_Leones,_Patio_de_los_Leones_(2).JPG",
+        "credit": "Own work",
+        "modifications": "4608×3456 → 960×720; перекодировано в JPEG.",
+        "caption": "В центре Львиного дворика стоит фонтан на каменных львах, вдоль стен идут тонкие колонны."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/314/"
+  },
+  {
+    "id": "es-sagrada",
+    "countryCode": "ES",
+    "name": "Храм Святого Семейства",
+    "region": "Каталония",
+    "description": "Храм Антонио Гауди узнаваем по высоким башням и скульптурным фасадам. Внутри ветвящиеся колонны поддерживают своды нефа.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.40369,
+    "longitude": 2.17433,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c14827eba8bbcd83"
+          }
+        },
+        "author": "Canaan",
+        "title": "SF maig 2026.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg",
+        "credit": "Own work",
+        "modifications": "2588×1786 → 960×663; перекодировано в JPEG.",
+        "caption": "Из-за пруда видны башни храма Святого Семейства и строительные краны."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-eba07f7f6f1765a3"
+          }
+        },
+        "author": "Oliver Gargan",
+        "title": "Eixample - Sagrada Família - 20150828134907.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Eixample_-_Sagrada_Fam%C3%ADlia_-_20150828134907.jpg",
+        "credit": "Own work",
+        "modifications": "4608×3072 → 960×640; перекодировано в JPEG.",
+        "caption": "Крупным планом видны фигуры и растительный орнамент на фасаде Рождества."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/320/"
+  },
+  {
+    "id": "es-prado",
+    "countryCode": "ES",
+    "name": "Музей Прадо",
+    "region": "Мадрид",
+    "description": "В музее хранится европейская живопись, в том числе произведения Веласкеса, Гойи и Эль Греко.",
+    "categories": [
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.41388888888889,
+    "longitude": -3.692222222222222,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8d3aff170ce5f585"
+          }
+        },
+        "author": "Emilio J. Rodríguez Posada",
+        "title": "Museo del Prado 2016 (25185969599).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg",
+        "credit": "Museo del Prado 2016",
+        "modifications": "4045×3021 → 960×717; перекодировано в JPEG.",
+        "caption": "Перед портиком музея Прадо с высокими колоннами стоит памятник Веласкесу."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-884842433a587def"
+          }
+        },
+        "author": "Earth605",
+        "title": "Prado Museum Jeronimos Entrance WLM.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Prado_Museum_Jeronimos_Entrance_WLM.jpg",
+        "credit": "Own work",
+        "modifications": "2592×1944 → 960×720; перекодировано в JPEG.",
+        "caption": "Над входом со стороны Сан-Херонимо высечено название музея. Перед ним зелёный склон и два навеса."
+      }
+    ],
+    "sourceURL": "https://www.museodelprado.es/en/the-collection"
+  },
+  {
+    "id": "es-segovia",
+    "countryCode": "ES",
+    "name": "Римский акведук в Сеговии",
+    "region": "Кастилия и Леон",
+    "description": "Двухъярусные арки водовода пересекают городскую площадь. Массивные гранитные блоки сложены без раствора.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.94788888888889,
+    "longitude": -4.117805555555556,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-84300688eaa2b07b"
+          }
+        },
+        "author": "Bernard Gagnon",
+        "title": "Aqueduct of Segovia 08.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Segovia_08.jpg",
+        "credit": "Own work",
+        "modifications": "3456×2592 → 960×720; перекодировано в JPEG.",
+        "caption": "Два яруса гранитных арок проходят над открытой площадью Сеговии."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-c25a7bdbfae64654"
+          }
+        },
+        "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/4.0 CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 true true",
+        "title": "-2014-04-17 View along the base of the Aquaduct, Segovia, Spain.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:-2014-04-17_View_along_the_base_of_the_Aquaduct,_Segovia,_Spain.JPG",
+        "credit": "Own work",
+        "modifications": "768×1024 → 899×1200; перекодировано в JPEG.",
+        "caption": "Вдоль основания акведука тянется городская улица с домами и террасами."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/311/"
+  },
+  {
+    "id": "es-mezquita",
+    "countryCode": "ES",
+    "name": "Мескита в Кордове",
+    "region": "Андалусия",
+    "description": "В бывшей соборной мечети сохранился зал с рядами двухъярусных арок. Внутри этого пространства позднее построили христианский собор.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.8788654292767,
+    "longitude": -4.77934163461387,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-2d241d6ae0758489"
+          }
+        },
+        "author": "Toni Castillo Quero",
+        "title": "Mezquita de Córdoba desde el aire (Córdoba, España).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+        "credit": "Flickr : [1]",
+        "modifications": "4288×2848 → 900×598; перекодировано в JPEG.",
+        "caption": "Сверху видны двор с деревьями и крыши Мескиты, над которыми возвышается собор."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4bf8d98c1b2306d3"
+          }
+        },
+        "author": "Axel Cotón Gutiérrez",
+        "title": "Interior de la Mezquita de Córdoba 2016 16.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Interior_de_la_Mezquita_de_C%C3%B3rdoba_2016_16.jpg",
+        "credit": "Own work",
+        "modifications": "2560×1536 → 960×576; перекодировано в JPEG.",
+        "caption": "Подковообразную арку у михраба обрамляют мозаика, узоры и ряды надписей."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/313/"
+  },
+  {
+    "id": "es-santiago",
+    "countryCode": "ES",
+    "name": "Собор Сантьяго-де-Компостела",
+    "region": "Галисия",
+    "description": "Собор на площади Обрадойро служит конечной точкой многих паломнических маршрутов. Средневековое ядро окружено более поздними фасадами.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 42.88055555555555,
+    "longitude": -8.544444444444444,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-852984cd4a91d34d"
+          }
+        },
+        "author": "C messier",
+        "title": "Καθεδρικός του Σαντιάγο ντε Κομποστέλα 2026-08-09 2490.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%B1%CE%B8%CE%B5%CE%B4%CF%81%CE%B9%CE%BA%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%A3%CE%B1%CE%BD%CF%84%CE%B9%CE%AC%CE%B3%CE%BF_%CE%BD%CF%84%CE%B5_%CE%9A%CE%BF%CE%BC%CF%80%CE%BF%CF%83%CF%84%CE%AD%CE%BB%CE%B1_2026-08-09_2490.jpg",
+        "credit": "Own work",
+        "modifications": "5184×3888 → 960×720; перекодировано в JPEG.",
+        "caption": "За каменной площадью и высокими деревьями видны башни собора Сантьяго-де-Компостела."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-fb3adfed1f578add"
+          }
+        },
+        "author": "Fernando",
+        "title": "Santiago cathedral 2021.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Santiago_cathedral_2021.jpg",
+        "credit": "Own work",
+        "modifications": "3507×4384 → 768×960; перекодировано в JPEG.",
+        "caption": "Барочный фасад собора с двумя башнями возвышается над лестницей площади Обрадойро."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/347/"
+  },
+  {
+    "id": "es-medulas",
+    "countryCode": "ES",
+    "name": "Лас-Медулас",
+    "region": "Кастилия и Леон",
+    "description": "Римская добыча золота изменила рельеф. Сегодня среди леса видны красные скальные выступы и следы выработок.",
+    "categories": [
+      "history",
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 42.458699,
+    "longitude": -6.759002,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-bdbbe516d3452899"
+          }
+        },
+        "author": "migonmar25",
+        "title": "As Medulas gold mine of the Romans.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:As_Medulas_gold_mine_of_the_Romans.jpg",
+        "credit": "https://www.flickr.com/photos/migonmar25/2120192425/",
+        "modifications": "2286×1660 → 960×697; перекодировано в JPEG.",
+        "caption": "Красные скальные выступы поднимаются над лесистой долиной на месте римских выработок."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-d5a85717b2b0f27a"
+          }
+        },
+        "author": "Rafael Ibáñez Fernández",
+        "title": "Panorámica de Las Médulas.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Las_M%C3%A9dulas.jpg",
+        "credit": "Tomada por User:Rayet",
+        "modifications": "2592×1944 → 960×720; перекодировано в JPEG.",
+        "caption": "С близкого склона видны оранжевые стены оврага и цепь холмов вдали."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/803/"
+  },
+  {
+    "id": "es-covadonga",
+    "countryCode": "ES",
+    "name": "Озёра Ковадонги",
+    "region": "Астурия",
+    "description": "В горах Пикос-де-Эуропа между лугами и известняковыми склонами лежат ледниковые озёра Эноль и Эрсина.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 43.26829288409789,
+    "longitude": -4.985873734085007,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-af437f98674ed6b6"
+          }
+        },
+        "author": "80kmh",
+        "title": "20230628 135128 Lagos de Covadonga.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:20230628_135128_Lagos_de_Covadonga.jpg",
+        "credit": "Own work",
+        "modifications": "4160×1920 → 960×443; перекодировано в JPEG.",
+        "caption": "Дорога огибает озеро Эноль, лежащее между зелёными лугами и скалистыми вершинами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-91685597dc66a59e"
+          }
+        },
+        "author": "Angelrtz",
+        "title": "Lago Ercina, Lagos de Covadonga.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Lago_Ercina,_Lagos_de_Covadonga.jpg",
+        "credit": "Own work",
+        "modifications": "4224×3168 → 960×720; перекодировано в JPEG.",
+        "caption": "Озеро Эрсина лежит за травянистой равниной, вдали видны заснеженные пики."
+      }
+    ],
+    "sourceURL": "https://www.turismoasturias.es/es/senderismo/rutas/familias/ruta-de-los-lagos-de-covadonga"
+  },
+  {
+    "id": "es-timanfaya",
+    "countryCode": "ES",
+    "name": "Национальный парк Тиманфайя",
+    "region": "Канарские острова",
+    "description": "На западном Лансароте потоки лавы и конусы напоминают об извержениях XVIII и XIX веков. Маршрут Лас-Монтаньяс-дель-Фуэго проходит по вулканическому полю.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 29.00554,
+    "longitude": -13.75288,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-dad09c9d42fbe36e"
+          }
+        },
+        "author": "Gero Brandenburg",
+        "title": "Lanzarote Timanfaya.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Lanzarote_Timanfaya.jpg",
+        "credit": "de:Image:Lanzarote Timanfaya.jpg",
+        "modifications": "700×500 → 960×685; перекодировано в JPEG.",
+        "caption": "За тёмными лавовыми полями возвышаются красноватые конусы Тиманфайи."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-9a8e132ccb0dce37"
+          }
+        },
+        "author": "Enric",
+        "title": "10 Ruta de los Volcanes, colada de lava.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:10_Ruta_de_los_Volcanes,_colada_de_lava.jpg",
+        "credit": "Own work",
+        "modifications": "2048×1536 → 840×630; перекодировано в JPEG.",
+        "caption": "Крупным планом показан неровный застывший лавовый поток с трещинами и глыбами."
+      }
+    ],
+    "sourceURL": "https://ventaonline.cactlanzarote.com/en/tickets/montanas-del-fuego-timanfaya-ticket"
+  },
+  {
+    "id": "es-teide",
+    "countryCode": "ES",
+    "name": "Вулкан Тейде",
+    "region": "Канарские острова",
+    "description": "Вулкан поднимается над кальдерой Лас-Каньядас на Тенерифе. В национальном парке видны лавовые поля и скалы разного цвета.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 28.22305,
+    "longitude": -16.63126,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-ab58c77645f46db7"
+          }
+        },
+        "author": "Pablosievert",
+        "title": "Teide con Roques de Garcia.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Teide_con_Roques_de_Garcia.jpg",
+        "credit": "Own work",
+        "modifications": "1731×1154 → 960×640; перекодировано в JPEG.",
+        "caption": "На фоне вершины Тейде видны рыжие скалы и каменистая поверхность кальдеры."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-83799c3b74bc5e4d"
+          }
+        },
+        "author": "Freak-Line-Community",
+        "title": "Roques de García Teide Tenerife.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Roques_de_Garc%C3%ADa_Teide_Tenerife.jpg",
+        "credit": "Own work",
+        "modifications": "2816×2112 → 960×720; перекодировано в JPEG.",
+        "caption": "Отдельно стоящая скала среди каменных стен обрамляет вид на вулкан."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/1258/"
+  },
+  {
+    "id": "es-ordesa",
+    "countryCode": "ES",
+    "name": "Долина Ордеса",
+    "region": "Арагон",
+    "description": "В Пиренеях река Арасас проходит по глубокой ледниковой долине, между лесами и обрывами. На маршрутах от поляны Прадера-де-Ордеса видны водопады.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 42.64923,
+    "longitude": -0.05973,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8575d1dce640e5e1"
+          }
+        },
+        "author": "Heparina1985",
+        "title": "Valley of Ordesa, Ordesa y Monte Perdido National Park, Spain.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Valley_of_Ordesa,_Ordesa_y_Monte_Perdido_National_Park,_Spain.jpg",
+        "credit": "Own work",
+        "modifications": "5504×3096 → 960×540; перекодировано в JPEG.",
+        "caption": "Лес заполняет дно долины Ордеса между крутыми стенами Пиренеев."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5ac3e96db418b546"
+          }
+        },
+        "author": "diego_cue",
+        "title": "Cascada del Estrecho - Ordesa ^ Monte Perdido National Park - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Cascada_del_Estrecho_-_Ordesa_%5E_Monte_Perdido_National_Park_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161024133803/http://www.panoramio.com/photo/78788832",
+        "modifications": "3872×2592 → 900×603; перекодировано в JPEG.",
+        "caption": "Водопад Эстречо падает между нависающими скалами в мелкую каменистую реку."
+      }
+    ],
+    "sourceURL": "https://www.spain.info/es/naturaleza/parque-nacional-ordesa-monte-perdido/"
+  },
+  {
+    "id": "es-merida",
+    "countryCode": "ES",
+    "name": "Римский театр в Мериде",
+    "region": "Эстремадура",
+    "description": "В театре древней Эмериты Августы сохранились каменные зрительские ряды и украшенная колоннами сценическая стена.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "discovery",
+    "latitude": 38.91536305555555,
+    "longitude": -6.3386611111111115,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-5a7a77c208d9d0df"
+          }
+        },
+        "author": "Falk2",
+        "title": "J29 323 römisches Theater, Bühnenhaus.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:J29_323_r%C3%B6misches_Theater,_B%C3%BChnenhaus.jpg",
+        "credit": "Own work",
+        "modifications": "5931×3954 → 960×640; перекодировано в JPEG.",
+        "caption": "Высокие колонны украшают сценическую стену римского театра Мериды."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4f69d7ef065e9c15"
+          }
+        },
+        "author": "Elemaki",
+        "title": "GradasTeatroRomano.JPG",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:GradasTeatroRomano.JPG",
+        "credit": "Own work",
+        "modifications": "3264×2448 → 960×720; перекодировано в JPEG.",
+        "caption": "Каменные сиденья поднимаются полукругом от орхестры к верхнему краю театра."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/664/"
+  },
+  {
+    "id": "es-valencia-market",
+    "countryCode": "ES",
+    "name": "Центральный рынок Валенсии",
+    "region": "Валенсийское сообщество",
+    "description": "Под куполами крытого рынка расположены ряды со свежими овощами, рыбой и другими продуктами. Здание украшено керамикой, стеклом и металлом.",
+    "categories": [
+      "architecture",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 39.473503,
+    "longitude": -0.378942,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-0650ef167d382fef"
+          }
+        },
+        "author": "Enric",
+        "title": "056 Mercat Central de València, accés est, pl. del Mercat.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:056_Mercat_Central_de_Val%C3%A8ncia,_acc%C3%A9s_est,_pl._del_Mercat.jpg",
+        "credit": "Own work",
+        "modifications": "4160×3120 → 960×720; перекодировано в JPEG.",
+        "caption": "К арочным входам рынка ведёт лестница, фасад украшен цветной керамикой."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-88d8df8d23d5b161"
+          }
+        },
+        "author": "Enric",
+        "title": "070 Mercat Central de València, interior, passadís i cúpula central.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:070_Mercat_Central_de_Val%C3%A8ncia,_interior,_passad%C3%ADs_i_c%C3%BApula_central.jpg",
+        "credit": "Own work",
+        "modifications": "3120×4160 → 675×900; перекодировано в JPEG.",
+        "caption": "Высокий центральный купол с окнами освещает торговый зал."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-cb4817c2173fc018"
+          }
+        },
+        "author": "Enric",
+        "title": "074 Paelles d'arròs al Mercat Central de València.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:074_Paelles_d%27arr%C3%B2s_al_Mercat_Central_de_Val%C3%A8ncia.jpg",
+        "credit": "Own work",
+        "modifications": "4160×3120 → 960×720; перекодировано в JPEG.",
+        "caption": "За стеклом прилавка стоят широкие сковороды с рисовыми блюдами разных цветов."
+      }
+    ],
+    "sourceURL": "https://blog.visitvalencia.com/10-cosas-que-no-sabes-del-mercado-central"
+  },
+  {
+    "id": "es-tio-pepe",
+    "countryCode": "ES",
+    "name": "Винные погреба Тио-Пепе",
+    "region": "Андалусия",
+    "description": "В исторических погребах Хереса рассказывают о производстве хереса и выдержке в рядах бочек. Для посетителей проводят экскурсии и дегустации.",
+    "categories": [
+      "history",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 36.68071,
+    "longitude": -6.14332,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-fac9365d38944e98"
+          }
+        },
+        "author": "Revista-strong",
+        "title": "Patio bodega Tio Pepe.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Patio_bodega_Tio_Pepe.jpg",
+        "credit": "Own work",
+        "modifications": "3872×2592 → 900×603; перекодировано в JPEG.",
+        "caption": "Во дворе винодельни над арками образовался зелёный полог из ветвей и листьев."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-6598029a2f7a8313"
+          }
+        },
+        "author": "El Pantera",
+        "title": "Bodega-TioPepe-Jerez-Dsc02980.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Bodega-TioPepe-Jerez-Dsc02980.jpg",
+        "credit": "Own work",
+        "modifications": "2048×1536 → 960×720; перекодировано в JPEG.",
+        "caption": "В сводчатом погребе деревянные бочки лежат в несколько рядов."
+      }
+    ],
+    "sourceURL": "https://www.turismojerez.com/detalle-fichas/bodegas-tio-pepe"
+  },
+  {
+    "id": "es-guggenheim",
+    "countryCode": "ES",
+    "name": "Музей Гуггенхайма в Бильбао",
+    "region": "Страна Басков",
+    "description": "Музей современного искусства занимает здание Фрэнка Гери у реки Нервьон. Его изогнутые объёмы облицованы титаном.",
+    "categories": [
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 43.2681257,
+    "longitude": -2.9344707,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-baa9bfd89413f8e9"
+          }
+        },
+        "author": "Naotake Murayama",
+        "title": "Museo Guggenheim, Bilbao (31273245344).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+        "credit": "Flickr",
+        "modifications": "4272×2848 → 960×640; перекодировано в JPEG.",
+        "caption": "Изогнутые металлические объёмы музея Гуггенхайма выходят к реке Нервьон."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-0bf4fa2fe6602552"
+          }
+        },
+        "author": "Paul Arps",
+        "title": "2019-04-28 Bilbao (España 2019) Guggenheim Museum.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2019-04-28_Bilbao_(Espa%C3%B1a_2019)_Guggenheim_Museum.jpg",
+        "credit": "https://www.flickr.com/photos/slapers/48036997963/",
+        "modifications": "2049×1537 → 840×630; перекодировано в JPEG.",
+        "caption": "С высоты видны крыши музея, красная арка моста Ла-Сальве и кварталы Бильбао."
+      }
+    ],
+    "sourceURL": "https://www.guggenheim-bilbao.eus/en/the-building"
   }
 ]

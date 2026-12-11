@@ -18,5 +18,15 @@
     "wikivoyageLanguage": "en",
     "labelLanguages": ["ru", "en", "it"],
     "pages": ["Pompeii", "Rome/Colosseo", "Florence", "Assisi", "Matera", "Alberobello", "Agrigento", "Mount Etna", "Marche", "Cinque Terre", "Ravenna", "Turin", "Caserta", "Modena", "Parma"]
+  },
+  "FR": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "fr"],
+    "pages": ["Paris/7th arrondissement", "Paris/1st arrondissement", "Mont Saint-Michel", "Blois", "Carcassonne", "Nîmes", "Rocamadour", "Verdon Gorge", "Arcachon", "Étretat", "Clermont-Ferrand", "Beaune", "Narbonne", "Strasbourg", "Besançon"]
+  },
+  "ES": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "es"],
+    "pages": ["Granada", "Barcelona/Eixample", "Madrid/Retiro", "Segovia", "Córdoba", "Santiago de Compostela", "Ponferrada", "Picos de Europa", "Lanzarote", "Tenerife", "Ordesa y Monte Perdido National Park", "Mérida", "Valencia", "Jerez de la Frontera", "Bilbao"]
   }
 }
