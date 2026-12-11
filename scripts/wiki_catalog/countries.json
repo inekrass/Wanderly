@@ -8,5 +8,15 @@
     "wikivoyageLanguage": "en",
     "labelLanguages": ["ru", "en", "ka"],
     "pages": ["Tbilisi", "Mtskheta", "Stepantsminda", "Kutaisi", "Martvili", "Borjomi", "Akhaltsikhe", "Vardzia", "Gori", "Mestia", "Batumi", "Telavi", "Sighnaghi"]
+  },
+  "TR": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "tr"],
+    "pages": ["Göreme", "Cappadocia", "Selçuk", "Pamukkale", "Ankara", "Şanlıurfa", "Gaziantep", "Trabzon", "Safranbolu", "Antalya", "Fethiye", "Mount Nemrut", "Bergama", "Istanbul/Historical Peninsula"]
+  },
+  "IT": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "it"],
+    "pages": ["Pompeii", "Rome/Colosseo", "Florence", "Assisi", "Matera", "Alberobello", "Agrigento", "Mount Etna", "Marche", "Cinque Terre", "Ravenna", "Turin", "Caserta", "Modena", "Parma"]
   }
 }

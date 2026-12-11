@@ -1850,5 +1850,1458 @@
       }
     ],
     "sourceURL": "https://georgia.travel/gergeti-trinity-church"
+  },
+  {
+    "id": "tr-goreme",
+    "countryCode": "TR",
+    "name": "Музей под открытым небом Гёреме",
+    "region": "Невшехир",
+    "description": "В долине Каппадокии сохранились храмы и монастырские помещения, высеченные в туфе. В церквях можно увидеть настенные росписи.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 38.6408,
+    "longitude": 34.8448,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4d5167fd5c8ce855"
+          }
+        },
+        "author": "Geobia7",
+        "title": "Goreme - Oper Air Museum - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Goreme_-_Oper_Air_Museum_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161013165459/http://www.panoramio.com/photo/25219202",
+        "modifications": "800×600 → 960×720; перекодировано в JPEG.",
+        "caption": "Светлые скалы с тёмными проёмами пещер возвышаются над зелёным склоном."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-364271be644ac732"
+          }
+        },
+        "author": "Falk2",
+        "title": "J22 235 Tokalı Kilise.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:J22_235_Tokal%C4%B1_Kilise.jpg",
+        "credit": "Own work",
+        "modifications": "5760×3840 → 960×640; перекодировано в JPEG.",
+        "caption": "Каменный фасад с арочным входом в церковь Токалы примыкает к скале."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-2c384b58822ef4ac"
+          }
+        },
+        "author": "Kate Reading",
+        "title": "Tokalı Church Apse Crucifixion Fresco.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tokal%C4%B1_Church_Apse_Crucifixion_Fresco.jpg",
+        "credit": "Own work",
+        "modifications": "2296×3056 → 676×900; перекодировано в JPEG.",
+        "caption": "На синем своде церкви Токалы видны фигуры и золотистые линии росписи."
+      }
+    ],
+    "sourceURL": "https://muze.gov.tr/muze-detay?DistId=GRM&SectionId=GRM01"
+  },
+  {
+    "id": "tr-derinkuyu",
+    "countryCode": "TR",
+    "name": "Подземный город Деринкую",
+    "region": "Невшехир",
+    "description": "Многоуровневый комплекс с комнатами, проходами и вентиляционными шахтами, вырубленными в мягкой породе.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 38.373403,
+    "longitude": 34.735034,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-ef2b559cda64f20f"
+          }
+        },
+        "author": "DerinGök",
+        "title": "Derinkuyu underground city 50.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Derinkuyu_underground_city_50.jpg",
+        "credit": "Own work",
+        "modifications": "4032×2268 → 960×540; перекодировано в JPEG.",
+        "caption": "Круглая каменная дверь стоит в нише у узкого подземного прохода."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-513d6dc47f3c0154"
+          }
+        },
+        "author": "TobyJ",
+        "title": "Derinkuyu chamber.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Derinkuyu_chamber.jpg",
+        "credit": "Own work",
+        "modifications": "3264×2448 → 960×720; перекодировано в JPEG.",
+        "caption": "Лампы освещают низкий коридор и неровные стены, вырубленные в породе."
+      }
+    ],
+    "sourceURL": "https://muze.gov.tr/muze-detay?DistId=DKY&SectionId=DKY01"
+  },
+  {
+    "id": "tr-ephesus",
+    "countryCode": "TR",
+    "name": "Эфес",
+    "region": "Измир",
+    "description": "В античном городе сохранились мощёные улицы, большой театр и восстановленный фасад библиотеки Цельса.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.94058,
+    "longitude": 27.33939,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4e7aad97d8fa64e6"
+          }
+        },
+        "author": "Benh LIEU SONG",
+        "title": "Ephesus Celsus Library Façade.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ephesus_Celsus_Library_Fa%C3%A7ade.jpg",
+        "credit": "Own work",
+        "modifications": "9163×7100 → 960×744; перекодировано в JPEG.",
+        "caption": "Два яруса колонн и статуй обрамляют проёмы фасада библиотеки Цельса."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-9163d808a10d9ad4"
+          }
+        },
+        "author": "Warren LeMay from Chicago, IL, United States",
+        "title": "The Great Theatre of Ephesus, Ephesus Archaeological Site, Selcuk, Turkiye (53526095001).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:The_Great_Theatre_of_Ephesus,_Ephesus_Archaeological_Site,_Selcuk,_Turkiye_(53526095001).jpg",
+        "credit": "The Great Theatre of Ephesus, Ephesus Archaeological Site, Selcuk, Turkiye",
+        "modifications": "4032×3024 → 960×720; перекодировано в JPEG.",
+        "caption": "Каменные ряды большого театра Эфеса поднимаются уступами по склону."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/1018/"
+  },
+  {
+    "id": "tr-hierapolis-pamukkale",
+    "countryCode": "TR",
+    "name": "Иераполь и Памуккале",
+    "region": "Денизли",
+    "description": "Минеральная вода образовала белые травертиновые террасы. Над ними лежат руины античного Иераполя с театром и некрополем.",
+    "categories": [
+      "history",
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.925,
+    "longitude": 29.125833333333,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-0b02f93bcc9c4546"
+          }
+        },
+        "author": "Slyronit",
+        "title": "The Travertine terraces of Pamukkale.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:The_Travertine_terraces_of_Pamukkale.jpg",
+        "credit": "Own work",
+        "modifications": "2048×1536 → 960×720; перекодировано в JPEG.",
+        "caption": "На белых травертиновых террасах лежат неглубокие голубые бассейны."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-1ffea198b7a5d99b"
+          }
+        },
+        "author": "Carole Raddato",
+        "title": "The Roman theatre, built in the 2nd century AD under Hadrian on the ruins of an earlier theatre, later renovated under Septimius Severus, Hierapolis, Turkey - 17033895960.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:The_Roman_theatre,_built_in_the_2nd_century_AD_under_Hadrian_on_the_ruins_of_an_earlier_theatre,_later_renovated_under_Septimius_Severus,_Hierapolis,_Turkey_-_17033895960.jpg",
+        "credit": "https://www.flickr.com/photos/41523983@N08/17033895960/",
+        "modifications": "4928×3264 → 960×636; перекодировано в JPEG.",
+        "caption": "Ряды театра Иераполя спускаются полукругом к сцене с каменными колоннами."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/485/"
+  },
+  {
+    "id": "tr-anitkabir",
+    "countryCode": "TR",
+    "name": "Мавзолей Аныткабир",
+    "region": "Анкара",
+    "description": "Мемориальный комплекс Мустафы Кемаля Ататюрка включает парадную площадь, аллею со львами и зал, где установлен саркофаг.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.925,
+    "longitude": 32.83694444444444,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-6b1a5e5ee63a918d"
+          }
+        },
+        "author": "Bernard Gagnon",
+        "title": "Anıtkabir, Ankara.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir,_Ankara.jpg",
+        "credit": "Own work",
+        "modifications": "4592×3125 → 960×653; перекодировано в JPEG.",
+        "caption": "Широкая лестница ведёт с парадной площади к высокой колоннаде мавзолея."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-56fb8308e76cf7e7"
+          }
+        },
+        "author": "Alena Belova for Exhibo",
+        "title": "Anıtkabir - View over Ankara from the terrace.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_-_View_over_Ankara_from_the_terrace.jpg",
+        "credit": "Own work",
+        "modifications": "1280×960 → 960×720; перекодировано в JPEG.",
+        "caption": "С террасы мемориала видны деревья и городская застройка Анкары."
+      }
+    ],
+    "sourceURL": "https://www.ktb.gov.tr/EN-103960/ankara---anitkabir-ataturks-mausoleum.html"
+  },
+  {
+    "id": "tr-anatolian-civilizations",
+    "countryCode": "TR",
+    "name": "Музей анатолийских цивилизаций",
+    "region": "Анкара",
+    "description": "Музей в исторических зданиях у крепости Анкары знакомит с археологией Анатолии, от ранних поселений до хеттов и фригийцев.",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 39.938333,
+    "longitude": 32.861944,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-d315269d9adcf6ec"
+          }
+        },
+        "author": "Georges Jansoone ( JoJan )",
+        "title": "Museum of Anatolian Civilizations001.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Museum_of_Anatolian_Civilizations001.jpg",
+        "credit": "self-made; own photo",
+        "modifications": "2048×1536 → 960×720; перекодировано в JPEG.",
+        "caption": "Перед каменным зданием музея с куполами разбита круглая клумба."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-a3c32a13aea3d8aa"
+          }
+        },
+        "author": "Dursun Sülük",
+        "title": "Anadolu Medeniyetleri Müzesi Güneş Kursu.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Anadolu_Medeniyetleri_M%C3%BCzesi_G%C3%BCne%C5%9F_Kursu.jpg",
+        "credit": "Own work",
+        "modifications": "6240×4160 → 960×640; перекодировано в JPEG.",
+        "caption": "В витрине стоит ажурный металлический диск с фигурками по ободу."
+      }
+    ],
+    "sourceURL": "https://muze.gov.tr/muze-detay?DistId=AMM&SectionId=AMM01"
+  },
+  {
+    "id": "tr-gobekli-tepe",
+    "countryCode": "TR",
+    "name": "Гёбекли-Тепе",
+    "region": "Шанлыурфа",
+    "description": "На холме раскопаны неолитические сооружения с массивными Т-образными столбами. Некоторые столбы покрыты рельефами животных.",
+    "categories": [
+      "history",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.223055555556,
+    "longitude": 38.9225,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-35556dc127b0df36"
+          }
+        },
+        "author": "Middle East Minorities",
+        "title": "Circular stone enclosure with T-shaped pillars under a roof, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Circular_stone_enclosure_with_T-shaped_pillars_under_a_roof,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg",
+        "credit": "Own work",
+        "modifications": "7112×4741 → 960×640; перекодировано в JPEG.",
+        "caption": "Внутри круглой каменной ограды стоят большие Т-образные столбы."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-609462cf57426a5a"
+          }
+        },
+        "author": "Middle East Minorities",
+        "title": "Excavated stone enclosure with T-shaped pillars, Göbekli Tepe, Şanlıurfa Province, Turkey, 2024.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Excavated_stone_enclosure_with_T-shaped_pillars,_G%C3%B6bekli_Tepe,_%C5%9Eanl%C4%B1urfa_Province,_Turkey,_2024.jpg",
+        "credit": "Own work",
+        "modifications": "3888×2592 → 960×640; перекодировано в JPEG.",
+        "caption": "Крупным планом видны два прямоугольных столба и сложенные вокруг них камни."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/1572/"
+  },
+  {
+    "id": "tr-zeugma",
+    "countryCode": "TR",
+    "name": "Музей мозаик Зевгмы",
+    "region": "Газиантеп",
+    "description": "В музее хранятся мозаики и другие находки из античной Зевгмы. Среди известных экспонатов — фрагмент мозаики с портретом, получивший название «Цыганка».",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 37.074881,
+    "longitude": 37.386158,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-89167551f1c1b058"
+          }
+        },
+        "author": "atomsaskal",
+        "title": "Zeugma museum.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Zeugma_museum.jpg",
+        "credit": "Own work",
+        "modifications": "3264×2448 → 960×720; перекодировано в JPEG.",
+        "caption": "Перед светлым зданием музея с широкой крышей раскинулась открытая площадь."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-f85e8d27b48478d7"
+          }
+        },
+        "author": "Dosseman",
+        "title": "Gaziantep Zeugma Museum Gypsy mosaic 7066.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gaziantep_Zeugma_Museum_Gypsy_mosaic_7066.jpg",
+        "credit": "Own work",
+        "modifications": "1600×1065 → 900×599; перекодировано в JPEG.",
+        "caption": "На фрагменте античной мозаики сохранились глаза, брови и пряди волос."
+      }
+    ],
+    "sourceURL": "https://goturkiye.com/gaziantep/see"
+  },
+  {
+    "id": "tr-sumela",
+    "countryCode": "TR",
+    "name": "Монастырь Панагия Сумела",
+    "region": "Трабзон",
+    "description": "Монастырские здания примыкают к отвесной скале над лесистой долиной. В скальной церкви сохранились росписи.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 40.69,
+    "longitude": 39.65833333,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-f3027925d8da9a43"
+          }
+        },
+        "author": "Rotadefterim",
+        "title": "Sümela Manastır.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r.jpg",
+        "credit": "Own work",
+        "modifications": "2742×1542 → 900×506; перекодировано в JPEG.",
+        "caption": "Многоэтажные здания монастыря с красными крышами врезаны в отвесную скалу."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-d6d981aefc799d01"
+          }
+        },
+        "author": "Alaexis",
+        "title": "Rock Church, Sumela.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Rock_Church,_Sumela.JPG",
+        "credit": "Own work",
+        "modifications": "3072×2304 → 840×630; перекодировано в JPEG.",
+        "caption": "Стена скальной церкви покрыта рядами росписей, между ними видны окна."
+      }
+    ],
+    "sourceURL": "https://goturkiye.com/faith/monasteries-of-the-black-sea"
+  },
+  {
+    "id": "tr-safranbolu",
+    "countryCode": "TR",
+    "name": "Исторический центр Сафранболу",
+    "region": "Карабюк",
+    "description": "В старых кварталах сохранились османские дома с выступающими верхними этажами, торговые улицы и караван-сарай.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.249388888889,
+    "longitude": 32.6832,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-eab7b429503b72a0"
+          }
+        },
+        "author": "Uğur Başak",
+        "title": "Safranbolu traditional houses.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Safranbolu_traditional_houses.jpg",
+        "credit": "Own work",
+        "modifications": "2304×1536 → 960×640; перекодировано в JPEG.",
+        "caption": "На склоне стоят белые дома с черепичными крышами и тёмными деревянными балками."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-178b585fe3af001a"
+          }
+        },
+        "author": "rheins",
+        "title": "Aslanlar Street - 2014.10 - panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aslanlar_Street_-_2014.10_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161102124557/http://www.panoramio.com/photo/121765055",
+        "modifications": "4586×3439 → 960×720; перекодировано в JPEG.",
+        "caption": "Узкая улица проходит между домами с выступающими верхними этажами."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/614/"
+  },
+  {
+    "id": "tr-aspendos",
+    "countryCode": "TR",
+    "name": "Античный театр Аспендоса",
+    "region": "Анталья",
+    "description": "Римский театр сохранил зрительские ряды и высокую сценическую стену. В археологической зоне видны остатки акведука.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "discovery",
+    "latitude": 36.93889,
+    "longitude": 31.17222,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-2f1f9151b32e80b4"
+          }
+        },
+        "author": "Saffron Blaze",
+        "title": "Aspendos Amphitheatre.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aspendos_Amphitheatre.jpg",
+        "credit": "Own work",
+        "modifications": "4256×2832 → 960×639; перекодировано в JPEG.",
+        "caption": "Каменные ряды римского театра охватывают сцену полукругом. За стеной видна долина."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-e9e7bc5823eeb55e"
+          }
+        },
+        "author": "Interfase",
+        "title": "Ancient Roman theater in Aspendos.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theater_in_Aspendos.jpg",
+        "credit": "Own work",
+        "modifications": "5184×3456 → 900×600; перекодировано в JPEG.",
+        "caption": "Снаружи театр выглядит как высокая каменная стена с рядами окон и входными арками."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5f87116d09c64877"
+          }
+        },
+        "author": "Bernard Gagnon",
+        "title": "Aqueduct of Aspendos 01.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_Aspendos_01.jpg",
+        "credit": "Own work",
+        "modifications": "4385×3147 → 960×689; перекодировано в JPEG.",
+        "caption": "У археологической зоны сохранились высокие каменные арки акведука."
+      }
+    ],
+    "sourceURL": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-ASP01-87-009"
+  },
+  {
+    "id": "tr-saklikent",
+    "countryCode": "TR",
+    "name": "Ущелье Саклыкент",
+    "region": "Мугла",
+    "description": "Река проходит между высокими каменными стенами. На доступном участке ущелья есть настилы и переходы.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 36.4735,
+    "longitude": 29.40408,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-bd3f58c1a5ce059e"
+          }
+        },
+        "author": "HALUK COMERTEL",
+        "title": "SAKLIKENT - panoramio - HALUK COMERTEL.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:SAKLIKENT_-_panoramio_-_HALUK_COMERTEL.jpg",
+        "credit": "https://web.archive.org/web/20161110021835/http://www.panoramio.com/photo/40908362",
+        "modifications": "3072×2048 → 800×533; перекодировано в JPEG.",
+        "caption": "Среди зарослей у скального борта ущелья видны небольшой водопад и люди на тропе."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-e871492846640c60"
+          }
+        },
+        "author": "Tea10405",
+        "title": "Light through the Canyon.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Light_through_the_Canyon.jpg",
+        "credit": "Own work",
+        "modifications": "3024×4032 → 720×960; перекодировано в JPEG.",
+        "caption": "Между высокими стенами теснины проходит узкая полоса дневного света."
+      }
+    ],
+    "sourceURL": "https://www.ktb.gov.tr/EN-99800/mugla---saklikent-national-park.html"
+  },
+  {
+    "id": "tr-nemrut",
+    "countryCode": "TR",
+    "name": "Святилище на горе Немрут-Даг",
+    "region": "Адыяман",
+    "description": "На вершине у кургана царя Антиоха I Коммагенского стоят каменные фигуры. Отделившиеся от них головы лежат перед статуями.",
+    "categories": [
+      "history",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.98073888888889,
+    "longitude": 38.740830555555554,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-1d185651b0d41856"
+          }
+        },
+        "author": "Carole Raddato from FRANKFURT, Germany",
+        "title": "The Eastern Terrace with thrones and heads, Nemrut Dagi, Turkey (40784386501).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:The_Eastern_Terrace_with_thrones_and_heads,_Nemrut_Dagi,_Turkey_(40784386501).jpg",
+        "credit": "The Eastern Terrace with thrones and heads, Nemrut Dagi, Turkey",
+        "modifications": "4865×3222 → 960×636; перекодировано в JPEG.",
+        "caption": "Перед рядами сидящих каменных статуй лежат отделившиеся головы."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-b6d4d316438f09ab"
+          }
+        },
+        "author": "Bjørn Christian Tørrissen",
+        "title": "Nemrut Mountain Peak.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Nemrut_Mountain_Peak.JPG",
+        "credit": "Own work by uploader, http://bjornfree.com/galleries.html",
+        "modifications": "6133×2229 → 960×349; перекодировано в JPEG.",
+        "caption": "Над каменной террасой святилища поднимается конический насыпной курган."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/448/"
+  },
+  {
+    "id": "tr-emine-gogus",
+    "countryCode": "TR",
+    "name": "Музей кухни Эмине Гёгюш",
+    "region": "Газиантеп",
+    "description": "Музей в традиционном доме знакомит с кухней Газиантепа через утварь, способы приготовления и местные кулинарные обычаи.",
+    "categories": [
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 37.064504,
+    "longitude": 37.382578,
+    "photos": [],
+    "sourceURL": "https://gaziantep.ktb.gov.tr/EN-200794/emine-gogus-culinary-museum.html"
+  },
+  {
+    "id": "tr-pergamon",
+    "countryCode": "TR",
+    "name": "Акрополь Пергама",
+    "region": "Измир",
+    "description": "На холме над Бергамой сохранились остатки храмов и театр, устроенный на крутом склоне.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 39.12947,
+    "longitude": 27.18412,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4e08ca9bc806fd2d"
+          }
+        },
+        "author": "Dosseman",
+        "title": "Pergamon Theatre and Trajan Temple 0063.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Pergamon_Theatre_and_Trajan_Temple_0063.jpg",
+        "credit": "Own work",
+        "modifications": "6399×4239 → 960×636; перекодировано в JPEG.",
+        "caption": "С акрополя видны руины храма, театральные ряды на склоне и равнина внизу."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-3204b8c6a9690775"
+          }
+        },
+        "author": "Bernard Gagnon",
+        "title": "Theatre of Pergamon.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Theatre_of_Pergamon.jpg",
+        "credit": "Own work",
+        "modifications": "4529×3047 → 960×646; перекодировано в JPEG.",
+        "caption": "Каменные ряды театра Пергама спускаются крутым веером по склону."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/1457/"
+  },
+  {
+    "id": "tr-spice-bazaar",
+    "countryCode": "TR",
+    "name": "Египетский базар",
+    "region": "Стамбул",
+    "description": "Крытый рынок в Эминёню известен рядами со специями, чаем и сладостями. Торговые ряды расположены под сводами исторического здания.",
+    "categories": [
+      "history",
+      "architecture",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 41.016389,
+    "longitude": 28.970556,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4438473b019e044f"
+          }
+        },
+        "author": "User:Matthias Süßen",
+        "title": "SpiceBazaarIstanbul32msu.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:SpiceBazaarIstanbul32msu.jpg",
+        "credit": "Own work",
+        "modifications": "4752×3168 → 960×640; перекодировано в JPEG.",
+        "caption": "Под арками рынка по обе стороны прохода выставлены специи и сладости."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-837ff509b5c66711"
+          }
+        },
+        "author": "Julia Sumangil",
+        "title": "Spice Bazaar 02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Spice_Bazaar_02.jpg",
+        "credit": "Own work",
+        "modifications": "720×1000 → 691×960; перекодировано в JPEG.",
+        "caption": "Над торговыми рядами тянется светлый свод с полосатыми арками и резными узорами."
+      }
+    ],
+    "sourceURL": "https://istanbul.goturkiye.com/spice-bazaar"
+  },
+  {
+    "id": "it-pompeii",
+    "countryCode": "IT",
+    "name": "Археологический парк Помпей",
+    "region": "Кампания",
+    "description": "Извержение Везувия в 79 году погребло город. Раскопки открыли улицы, дома, общественные здания и росписи.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.75055555555556,
+    "longitude": 14.489722222222222,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-28f207974c007e44"
+          }
+        },
+        "author": "Silar",
+        "title": "02004 Forum (Pompeii).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:02004_Forum_(Pompeii).jpg",
+        "credit": "Own work",
+        "modifications": "1485×990 → 960×640; перекодировано в JPEG.",
+        "caption": "Каменные стены и уцелевшие колонны окружают форум Помпей."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-78f82429b98e7310"
+          }
+        },
+        "author": "Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia projects, a message or a copy is very much appreciated. This image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.",
+        "title": "Pompeii Via dell' Abbondanza 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Pompeii_Via_dell%27_Abbondanza_01.jpg",
+        "credit": "Own work",
+        "modifications": "3592×4832 → 714×960; перекодировано в JPEG.",
+        "caption": "Крупные камни для перехода выступают над мостовой между стенами древних домов."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/829/"
+  },
+  {
+    "id": "it-colosseum",
+    "countryCode": "IT",
+    "name": "Колизей",
+    "region": "Лацио",
+    "description": "Римский амфитеатр с ярусами арок. Под ареной сохранились стены и проходы подземного уровня.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.890277777778,
+    "longitude": 12.492222222222,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-0f405a8356695094"
+          }
+        },
+        "author": "Diliff",
+        "title": "Colosseum in Rome, Italy - April 2007.jpg",
+        "license": "CC BY-SA 2.5",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg",
+        "credit": "Own work",
+        "modifications": "4827×2833 → 960×563; перекодировано в JPEG.",
+        "caption": "В сумерках арки Колизея подсвечены, над ними виден верхний ярус стены."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-50ec88d81b7baf6f"
+          }
+        },
+        "author": "Paul VanDerWerf from Brunswick, Maine, USA",
+        "title": "Inside The Colosseum - Flickr - Me in ME.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Inside_The_Colosseum_-_Flickr_-_Me_in_ME.jpg",
+        "credit": "Inside The Colosseum",
+        "modifications": "1920×943 → 960×472; перекодировано в JPEG.",
+        "caption": "Изнутри видны ярусы амфитеатра и открытые стены подземного уровня арены."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/91/"
+  },
+  {
+    "id": "it-uffizi",
+    "countryCode": "IT",
+    "name": "Галерея Уффици",
+    "region": "Тоскана",
+    "description": "В историческом здании на берегу Арно выставлены итальянские и европейские картины, в том числе работы Боттичелли.",
+    "categories": [
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 43.76833333333333,
+    "longitude": 11.255277777777778,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-eaa64f8cc3b5c899"
+          }
+        },
+        "author": "Arek N.",
+        "title": "Florence, Italy - panoramio (125).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Florence,_Italy_-_panoramio_(125).jpg",
+        "credit": "https://web.archive.org/web/20161101071109/http://www.panoramio.com/photo/113389208",
+        "modifications": "3456×2304 → 960×640; перекодировано в JPEG.",
+        "caption": "Два длинных крыла Уффици с аркадами образуют узкий двор."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-1e544e4b598037e9"
+          }
+        },
+        "author": "Sailko",
+        "title": "Veduta da terrazza di palazzo capponi 01 uffizi.JPG",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Veduta_da_terrazza_di_palazzo_capponi_01_uffizi.JPG",
+        "credit": "Own work",
+        "modifications": "3648×2736 → 960×720; перекодировано в JPEG.",
+        "caption": "На берегу Арно виден светлый корпус галереи, за ним поднимается башня Палаццо Веккьо."
+      }
+    ],
+    "sourceURL": "https://www.uffizi.it/en/the-uffizi"
+  },
+  {
+    "id": "it-assisi",
+    "countryCode": "IT",
+    "name": "Базилика Святого Франциска в Ассизи",
+    "region": "Умбрия",
+    "description": "Комплекс включает верхнюю и нижнюю церкви. Внутри сохранились средневековые фрески.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 43.07484,
+    "longitude": 12.60581,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a050fdfcb130ce19"
+          }
+        },
+        "author": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+        "title": "BasilicaDiSanFrancescoAssisiMar262024 02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:BasilicaDiSanFrancescoAssisiMar262024_02.jpg",
+        "credit": "Own work",
+        "modifications": "8064×5379 → 960×640; перекодировано в JPEG.",
+        "caption": "Базилика и монастырь стоят на каменных террасах над зелёной долиной."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-edfc5ef883d6f810"
+          }
+        },
+        "author": "Dennis G. Jarvis",
+        "title": "001 Upper Basilica in Assisi.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:001_Upper_Basilica_in_Assisi.jpg",
+        "credit": "https://www.flickr.com/photos/archer10/5255896612",
+        "modifications": "4411×3035 → 960×661; перекодировано в JPEG.",
+        "caption": "Высокие окна освещают неф со стрельчатыми сводами, фресками и рядами скамей."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4aeefa694a4ab163"
+          }
+        },
+        "author": "Luca Aless",
+        "title": "Assisi - Basilica di San Francesco, chiostro.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Assisi_-_Basilica_di_San_Francesco,_chiostro.jpg",
+        "credit": "Own work",
+        "modifications": "3888×2592 → 960×640; перекодировано в JPEG.",
+        "caption": "Два яруса каменных аркад окружают внутренний монастырский двор."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/990/"
+  },
+  {
+    "id": "it-matera",
+    "countryCode": "IT",
+    "name": "Пещерные кварталы Сасси-ди-Матера",
+    "region": "Базиликата",
+    "description": "Кварталы на склоне ущелья объединяют дома и помещения, вырубленные в скале. Каменные лестницы связывают несколько уровней застройки.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 40.6667,
+    "longitude": 16.6083,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-f50a83ea4887f009"
+          }
+        },
+        "author": "RODRIG75O",
+        "title": "MATERA SASSI PANORAMA.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:MATERA_SASSI_PANORAMA.jpg",
+        "credit": "Own work",
+        "modifications": "1920×1080 → 960×540; перекодировано в JPEG.",
+        "caption": "Каменные дома и церковные башни Сасси поднимаются уступами над глубоким ущельем."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5af195fceba199b7"
+          }
+        },
+        "author": "Revol Web from Bologna, Italia",
+        "title": "Sassi di Matera (20722827262).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Sassi_di_Matera_(20722827262).jpg",
+        "credit": "Sassi di Matera",
+        "modifications": "4608×3456 → 960×720; перекодировано в JPEG.",
+        "caption": "Над каменными домами выступает скальный массив с церковью и крестом наверху."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/670/"
+  },
+  {
+    "id": "it-trullo-sovrano",
+    "countryCode": "IT",
+    "name": "Дом-музей Трулло-Соврано",
+    "region": "Апулия",
+    "description": "В двухэтажном доме с коническими крышами можно увидеть устройство традиционного жилища и предметы быта.",
+    "categories": [
+      "architecture",
+      "museumsAndArt",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 40.787391,
+    "longitude": 17.233078,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-de821eac38233eb0"
+          }
+        },
+        "author": "Istvánka",
+        "title": "Alberobello Trullo Sovrano (2).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Alberobello_Trullo_Sovrano_(2).jpg",
+        "credit": "Own work",
+        "modifications": "2048×1536 → 960×720; перекодировано в JPEG.",
+        "caption": "У белёного дома Трулло-Соврано высокая коническая крыша и небольшие боковые конусы."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-bd5512faf6380743"
+          }
+        },
+        "author": "Istvánka",
+        "title": "Alberobello Trullo Sovrano.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Alberobello_Trullo_Sovrano.jpg",
+        "credit": "Own work",
+        "modifications": "2048×1536 → 960×720; перекодировано в JPEG.",
+        "caption": "Улица между белыми стенами ведёт к дому с высокой конической крышей."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/787/"
+  },
+  {
+    "id": "it-valley-of-temples",
+    "countryCode": "IT",
+    "name": "Долина храмов в Агридженто",
+    "region": "Сицилия",
+    "description": "На гребне над окрестностями Агридженто сохранились греческие храмы и руины древнего Акраганта.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 37.28972222,
+    "longitude": 13.59,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8be1296a8d5db159"
+          }
+        },
+        "author": "Berthold Werner",
+        "title": "Temple of Concordia, Agrigento BW 2012-10-07 13-09-13.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Temple_of_Concordia,_Agrigento_BW_2012-10-07_13-09-13.jpg",
+        "credit": "Own work",
+        "modifications": "3714×2512 → 960×649; перекодировано в JPEG.",
+        "caption": "У храма Согласия сохранились дорические колонны и треугольный фронтон."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-560689e90a1f27f3"
+          }
+        },
+        "author": "trolvag",
+        "title": "Temple of Juno, Valle dei Templi, Agrigento, Sicily, Italy - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Temple_of_Juno,_Valle_dei_Templi,_Agrigento,_Sicily,_Italy_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161031220843/http://www.panoramio.com/photo/114078511",
+        "modifications": "4893×2756 → 960×541; перекодировано в JPEG.",
+        "caption": "На каменном основании храма Юноны часть колонн стоит отдельно, часть соединена перекрытием."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/831/"
+  },
+  {
+    "id": "it-etna",
+    "countryCode": "IT",
+    "name": "Вулкан Этна",
+    "region": "Сицилия",
+    "description": "Действующий вулкан на востоке Сицилии. На склонах видны лавовые поля и конусы боковых кратеров.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-828ce2fc188bbfbb"
+          }
+        },
+        "author": "Jacopo Werther",
+        "title": "View of Mount Etna from Reggio Calabria - Italy - 10 Feb. 2017 - (1).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Etna_from_Reggio_Calabria_-_Italy_-_10_Feb._2017_-_(1).jpg",
+        "credit": "Own work",
+        "modifications": "4000×3000 → 960×720; перекодировано в JPEG.",
+        "caption": "За морским проливом видны заснеженные склоны Этны и светлый шлейф над вершиной."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-528c62ebe70bbfd8"
+          }
+        },
+        "author": "User:Matthias Süßen",
+        "title": "Crateri Silvestri - msu2017-9710.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Crateri_Silvestri_-_msu2017-9710.jpg",
+        "credit": "Own work",
+        "modifications": "4752×2983 → 960×603; перекодировано в JPEG.",
+        "caption": "Вокруг бокового кратера Этны лежат красноватые поля вулканического щебня."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/1427/"
+  },
+  {
+    "id": "it-frasassi",
+    "countryCode": "IT",
+    "name": "Пещеры Фразасси",
+    "region": "Марке",
+    "description": "Подземный маршрут проходит по большим карстовым залам со сталактитами, сталагмитами и натёками кальцита.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 43.4009,
+    "longitude": 12.9632,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-df38107cd70f0e37"
+          }
+        },
+        "author": "Frasassi",
+        "title": "Grotte di Frasassi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Grotte_di_Frasassi.jpg",
+        "credit": "Own work",
+        "modifications": "900×600 → 960×640; перекодировано в JPEG.",
+        "caption": "В освещённом зале свисают сталактиты, а с пола поднимаются длинные известковые столбы."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5e59f0a5b4c95897"
+          }
+        },
+        "author": "Frasassi",
+        "title": "ABISSO ANCONA .jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:ABISSO_ANCONA_.jpg",
+        "credit": "Own work",
+        "modifications": "800×600 → 960×720; перекодировано в JPEG.",
+        "caption": "За ограждением тропы среди тёмных стен пещеры видны группы подсвеченных сталагмитов."
+      }
+    ],
+    "sourceURL": "https://www.frasassi.com/"
+  },
+  {
+    "id": "it-vernazza",
+    "countryCode": "IT",
+    "name": "Вернацца в Чинкве-Терре",
+    "region": "Лигурия",
+    "description": "Посёлок вырос вокруг гавани между склонами. Над берегом поднимаются разноцветные дома и башня старой крепости.",
+    "categories": [
+      "architecture",
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 44.135161111111,
+    "longitude": 9.6838527777778,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a1d21a7cc293e0cd"
+          }
+        },
+        "author": "Bruno Rijsman",
+        "title": "Cinque Terre (Italy, October 2020) - 38 (50543598656).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Cinque_Terre_(Italy,_October_2020)_-_38_(50543598656).jpg",
+        "credit": "Cinque Terre (Italy, October 2020) - 38",
+        "modifications": "5470×3646 → 900×600; перекодировано в JPEG.",
+        "caption": "Разноцветные дома огибают небольшую гавань, над берегом стоит каменная башня."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-ae85662b305cf4f3"
+          }
+        },
+        "author": "Benjamin Smith",
+        "title": "Vernazza - Santa Margherita.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Vernazza_-_Santa_Margherita.jpg",
+        "credit": "Own work",
+        "modifications": "4376×6558 → 640×960; перекодировано в JPEG.",
+        "caption": "У воды стоит каменная церковь с колокольней, за ней видны дома посёлка."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/826/"
+  },
+  {
+    "id": "it-san-vitale",
+    "countryCode": "IT",
+    "name": "Базилика Сан-Витале",
+    "region": "Эмилия-Романья",
+    "description": "В восьмиугольной базилике VI века сохранились мозаики, в том числе изображения императора Юстиниана и императрицы Феодоры.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 44.42055555555555,
+    "longitude": 12.196388888888889,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-e57f554670f044cf"
+          }
+        },
+        "author": "Commonists",
+        "title": "Basilica of San Vitale.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Basilica_of_San_Vitale.jpg",
+        "credit": "Own work",
+        "modifications": "6728×6160 → 900×824; перекодировано в JPEG.",
+        "caption": "У кирпичной базилики несколько уступчатых объёмов с арочными окнами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-65dfa719578d1de7"
+          }
+        },
+        "author": "Memi26",
+        "title": "Basilica di San Vitale - Interno del presbiterio e della volta 002.jpeg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Vitale_-_Interno_del_presbiterio_e_della_volta_002.jpeg",
+        "credit": "Own work",
+        "modifications": "3023×4032 → 600×800; перекодировано в JPEG.",
+        "caption": "Арки и свод алтарной части покрыты мозаиками, свет падает из высоких окон."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/788/"
+  },
+  {
+    "id": "it-egyptian-museum",
+    "countryCode": "IT",
+    "name": "Египетский музей в Турине",
+    "region": "Пьемонт",
+    "description": "Коллекция охватывает разные эпохи Древнего Египта и включает статуи, саркофаги, папирусы и предметы повседневной жизни.",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 45.068333333333,
+    "longitude": 7.6844444444444,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-2f19da30fc1815c8"
+          }
+        },
+        "author": "Richard Mortel",
+        "title": "Egyptian Museum, Turin (1).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum,_Turin_(1).jpg",
+        "credit": "https://www.flickr.com/photos/prof_richard/48820803136/",
+        "modifications": "5472×3648 → 900×600; перекодировано в JPEG.",
+        "caption": "Фасад Египетского музея в Турине выходит на улицу рядом с другими историческими зданиями."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-7239dca5a6a9007a"
+          }
+        },
+        "author": "Simo.Albo80",
+        "title": "Ellesija, la pietra che racconta l’antico Egitto a Torino.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ellesija,_la_pietra_che_racconta_l%E2%80%99antico_Egitto_a_Torino.jpg",
+        "credit": "Own work",
+        "modifications": "4096×3072 → 960×720; перекодировано в JPEG.",
+        "caption": "Стены небольшого скального святилища в музейном зале покрыты вырезанными рельефами."
+      }
+    ],
+    "sourceURL": "https://www.museoegizio.it/en/"
+  },
+  {
+    "id": "it-caserta",
+    "countryCode": "IT",
+    "name": "Королевский дворец в Казерте",
+    "region": "Кампания",
+    "description": "Дворец XVIII века с парадными интерьерами связан с протяжённым парком, фонтанами и каскадами.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "discovery",
+    "latitude": 41.073166666666665,
+    "longitude": 14.327111111111112,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-429d82f087af7159"
+          }
+        },
+        "author": "Carsten Steger",
+        "title": "Aerial image of the Palace of Caserta (view from the south).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Palace_of_Caserta_(view_from_the_south).jpg",
+        "credit": "Own work",
+        "modifications": "5200×3400 → 900×588; перекодировано в JPEG.",
+        "caption": "На виде сверху дворец с четырьмя дворами стоит между городом и протяжённым парком."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-9d028e4d5f3534dc"
+          }
+        },
+        "author": "Miguel Hermoso Cuesta",
+        "title": "Cascadas Caserta 01.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Cascadas_Caserta_01.JPG",
+        "credit": "Own work",
+        "modifications": "5184×3456 → 960×640; перекодировано в JPEG.",
+        "caption": "Вдоль прямого канала с каменной балюстрадой тянется парковая дорожка, вдали виден каскад."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/549/"
+  },
+  {
+    "id": "it-balsamic-museum",
+    "countryCode": "IT",
+    "name": "Музей традиционного бальзамического уксуса",
+    "region": "Эмилия-Романья",
+    "description": "В Спиламберто музей показывает, как виноградное сусло превращается в традиционный моденский бальзамический уксус при выдержке в деревянных бочках.",
+    "categories": [
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 44.5335,
+    "longitude": 11.022551,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-67d2e2122c5f1ba9"
+          }
+        },
+        "author": "MiBACT",
+        "title": "Museo dell'aceto balsamico tradizionale.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Museo_dell%27aceto_balsamico_tradizionale.jpg",
+        "credit": "http://dati.beniculturali.it/lodview/mibact/luoghi/resource/CulturalInstituteOrSite/102127.html",
+        "modifications": "500×335 → 960×643; перекодировано в JPEG.",
+        "caption": "В сводчатом музейном зале выставлены деревянные бочки и старые ёмкости для уксуса."
+      }
+    ],
+    "sourceURL": "https://www.museodelbalsamicotradizionale.org/museo/"
+  },
+  {
+    "id": "it-parmigiano-museum",
+    "countryCode": "IT",
+    "name": "Музей пармиджано-реджано",
+    "region": "Эмилия-Романья",
+    "description": "Музей в Фонтевиво знакомит с историей сыра и работой сыроделов. Экспозиция размещена в бывшей церкви капуцинов.",
+    "categories": [
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-e7bbce2cd95d7b70"
+          }
+        },
+        "author": "Parma1983",
+        "title": "Chiesa dei Cappuccini (Fontevivo) - facciata 2 2026-05-02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Chiesa_dei_Cappuccini_(Fontevivo)_-_facciata_2_2026-05-02.jpg",
+        "credit": "Own work",
+        "modifications": "5184×4700 → 960×870; перекодировано в JPEG.",
+        "caption": "На площади Фонтевиво стоит белый двухъярусный фасад бывшей церкви, где разместился музей сыра."
+      }
+    ],
+    "sourceURL": "https://www.museidelcibo.it/event/13-giugno-sabato-museo-del-parmigiano-reggiano-fontevivo-ore-10-30-inaugurazione-della-nuova-sede-del-museo-del-parmigiano-reggiano/"
   }
 ]

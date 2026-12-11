@@ -68,35 +68,39 @@ struct FavoritesStoreTests {
         #expect(sections.dropFirst().first?.attractions.map(\.id) == [georgian.id])
     }
 
-    @Test func restoresAttractionsFromBothCountriesAndRemovesEmptySections() throws {
+    @Test func restoresAttractionsFromFourCountriesAndRemovesEmptySections() throws {
         let catalog = try AttractionCatalog.load()
         let armenian = try #require(catalog.first { $0.countryCode == "AM" })
         let georgian = try #require(catalog.first { $0.countryCode == "GE" })
         let secondGeorgian = try #require(catalog.first {
             $0.countryCode == "GE" && $0.id != georgian.id
         })
+        let italian = try #require(catalog.first { $0.countryCode == "IT" })
+        let turkish = try #require(catalog.first { $0.countryCode == "TR" })
         try withIsolatedDefaults { defaults in
             let store = FavoritesStore(defaults: defaults)
-            store.add(armenian.id)
-            store.add(georgian.id)
-            store.add(secondGeorgian.id)
+            for attraction in [armenian, georgian, secondGeorgian, italian, turkish] {
+                store.add(attraction.id)
+            }
 
             let restored = FavoritesStore(defaults: defaults)
             let sections = FavoritesView.sections(in: catalog, savedIDs: restored.ids)
-            #expect(sections.map(\.id) == ["AM", "GE"])
-            #expect(sections.map { $0.attractions.count } == [1, 2])
+            #expect(sections.map(\.id) == ["AM", "GE", "IT", "TR"])
+            #expect(sections.map { $0.attractions.count } == [1, 2, 1, 1])
 
             restored.remove(georgian.id)
             let afterFirstRemoval = FavoritesView.sections(in: catalog, savedIDs: restored.ids)
-            #expect(afterFirstRemoval.map(\.id) == ["AM", "GE"])
-            #expect(afterFirstRemoval.map { $0.attractions.count } == [1, 1])
+            #expect(afterFirstRemoval.map(\.id) == ["AM", "GE", "IT", "TR"])
+            #expect(afterFirstRemoval.map { $0.attractions.count } == [1, 1, 1, 1])
 
             restored.remove(secondGeorgian.id)
             let afterSecondRemoval = FavoritesView.sections(in: catalog, savedIDs: restored.ids)
-            #expect(afterSecondRemoval.map(\.id) == ["AM"])
-            #expect(FavoritesStore(defaults: defaults).ids == [armenian.id])
+            #expect(afterSecondRemoval.map(\.id) == ["AM", "IT", "TR"])
+            #expect(FavoritesStore(defaults: defaults).ids == [armenian.id, italian.id, turkish.id])
 
             restored.remove(armenian.id)
+            restored.remove(italian.id)
+            restored.remove(turkish.id)
             #expect(FavoritesView.sections(in: catalog, savedIDs: restored.ids).isEmpty)
             #expect(FavoritesStore(defaults: defaults).ids.isEmpty)
         }
