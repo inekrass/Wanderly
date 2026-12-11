@@ -85,7 +85,9 @@ def metadata(titles, cache):
 
 def optimize(raw, output, dimensions):
     original_long_side = max(dimensions)
-    for edge, quality in [(1200, 84), (1200, 77), (1200, 70), (1080, 77), (960, 77), (900, 72)]:
+    attempts = [(1200, 84), (1200, 77), (1200, 70), (1080, 77), (960, 77),
+                (900, 72), (840, 72), (800, 68)]
+    for edge, quality in attempts:
         subprocess.run(["sips", "-Z", str(min(edge, original_long_side)),
                         "-s", "format", "jpeg", "-s", "formatOptions", str(quality),
                         str(raw), "--out", str(output)], check=True, capture_output=True)

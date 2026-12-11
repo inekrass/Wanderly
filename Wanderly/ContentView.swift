@@ -7,22 +7,18 @@
 
 import SwiftUI
 
-private struct Country: Identifiable {
+struct Country: Identifiable {
     let id: String
-    let name: String
 
-    var isAvailable: Bool { id == "AM" }
+    var name: String { Self.displayName(for: id) }
+    var isAvailable: Bool { id == "AM" || id == "GE" }
 
-    static let all: [Country] = [
-        Country(id: "AM", name: "Армения"),
-        Country(id: "GE", name: "Грузия"),
-        Country(id: "TR", name: "Турция"),
-        Country(id: "IT", name: "Италия"),
-        Country(id: "FR", name: "Франция"),
-        Country(id: "ES", name: "Испания"),
-        Country(id: "JP", name: "Япония"),
-        Country(id: "TH", name: "Таиланд")
-    ]
+    static let russianLocale = Locale(identifier: "ru")
+    static let all = ["AM", "GE", "TR", "IT", "FR", "ES", "JP", "TH"].map(Country.init(id:))
+
+    static func displayName(for code: String) -> String {
+        russianLocale.localizedString(forRegionCode: code) ?? code
+    }
 }
 
 struct ContentView: View {

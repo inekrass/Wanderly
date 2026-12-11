@@ -26,9 +26,7 @@ struct AttractionDetailView: View {
                 Text(attraction.name)
                     .font(.title2.bold())
                     .accessibilityAddTraits(.isHeader)
-                LabeledContent("Страна", value: Locale(identifier: "ru").localizedString(
-                    forRegionCode: attraction.countryCode
-                ) ?? attraction.countryCode)
+                LabeledContent("Страна", value: Country.displayName(for: attraction.countryCode))
                 LabeledContent("Регион", value: attraction.region)
             }
 

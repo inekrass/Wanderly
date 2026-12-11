@@ -216,7 +216,36 @@
     "tier": "mustSee",
     "latitude": 40.161769,
     "longitude": 44.291164,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-43b48d42ebef24c4"
+          }
+        },
+        "author": "Well-read MountainMan",
+        "title": "- 2026 Эчмиадзинский кафедральный собор 1-1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:-_2026_%D0%AD%D1%87%D0%BC%D0%B8%D0%B0%D0%B4%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_1-1.jpg",
+        "credit": "Own work",
+        "modifications": "6588×5071 → 960×739; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-da5186685064230e"
+          }
+        },
+        "author": "DAVID HOLT from London, England",
+        "title": "021 Echmiadzin (1541465058).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:021_Echmiadzin_(1541465058).jpg",
+        "credit": "021 Echmiadzin",
+        "modifications": "1600×1200 → 960×720; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://whc.unesco.org/en/list/1011/"
   },
   {
@@ -232,7 +261,36 @@
     "tier": "mustSee",
     "latitude": 40.1597,
     "longitude": 44.3366,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-cf92ba0ada322fb6"
+          }
+        },
+        "author": "DAVID HOLT",
+        "title": "Zvartnots cathedral ruins.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Zvartnots_cathedral_ruins.jpg",
+        "credit": "originally posted to Flickr as 014 St Gregorys",
+        "modifications": "1600×1200 → 960×720; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-31820fdd01065284"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Prowincja Armawir, Zwartnoc, Ruiny katedry Zwartnoc 02.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Armawir,_Zwartnoc,_Ruiny_katedry_Zwartnoc_02.JPG",
+        "credit": "Own work",
+        "modifications": "3835×2557 → 960×640; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://whc.unesco.org/en/list/1011/"
   },
   {
@@ -248,7 +306,36 @@
     "tier": "mustSee",
     "latitude": 41.093716,
     "longitude": 44.712073,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4668eabbde0ed800"
+          }
+        },
+        "author": "Diego Delso",
+        "title": "Monasterio de Haghpat, Armenia, 2016-09-30, DD 19.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Haghpat,_Armenia,_2016-09-30,_DD_19.jpg",
+        "credit": "Own work",
+        "modifications": "7795×3749 → 960×462; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-51142c72eeb7ae41"
+          }
+        },
+        "author": "DAVID HOLT from London, England",
+        "title": "086 Haghpat monastery (1540618867).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:086_Haghpat_monastery_(1540618867).jpg",
+        "credit": "086 Haghpat monastery",
+        "modifications": "1600×1200 → 960×720; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://whc.unesco.org/en/list/777/"
   },
   {
@@ -264,7 +351,50 @@
     "tier": "mustSee",
     "latitude": 41.087222,
     "longitude": 44.666111,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-630239318186fca1"
+          }
+        },
+        "author": "Vahag851",
+        "title": "Սանահին64.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%D5%8D%D5%A1%D5%B6%D5%A1%D5%B0%D5%AB%D5%B664.JPG",
+        "credit": "Own work",
+        "modifications": "2048×1149 → 960×539; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-261557a92d900fc9"
+          }
+        },
+        "author": "Diego Delso",
+        "title": "Monasterio de Sanahin, Armenia, 2016-09-30, DD 44-46 HDR.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Sanahin,_Armenia,_2016-09-30,_DD_44-46_HDR.jpg",
+        "credit": "Own work",
+        "modifications": "8001×5523 → 960×663; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-1b47f3803d1062d4"
+          }
+        },
+        "author": "Tiia Monto",
+        "title": "Sanahin Monastery - interior.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Sanahin_Monastery_-_interior.jpg",
+        "credit": "Own work",
+        "modifications": "877×1264 → 666×960; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://whc.unesco.org/en/list/777/"
   },
   {
@@ -279,7 +409,36 @@
     "tier": "mustSee",
     "latitude": 40.751389,
     "longitude": 44.960556,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a8b21081954f06b1"
+          }
+        },
+        "author": "Beko",
+        "title": "Պարզ լիճ, Դիլիջան» ազգային պարկ 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%D5%8A%D5%A1%D6%80%D5%A6_%D5%AC%D5%AB%D5%B3,_%D4%B4%D5%AB%D5%AC%D5%AB%D5%BB%D5%A1%D5%B6%C2%BB_%D5%A1%D5%A6%D5%A3%D5%A1%D5%B5%D5%AB%D5%B6_%D5%BA%D5%A1%D6%80%D5%AF_01.jpg",
+        "credit": "Own work",
+        "modifications": "5184×3456 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-0114f6d1492bf99b"
+          }
+        },
+        "author": "Tatev-Tamta",
+        "title": "\"Պարզ Լիճ\".JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%22%D5%8A%D5%A1%D6%80%D5%A6_%D4%BC%D5%AB%D5%B3%22.JPG",
+        "credit": "Own work",
+        "modifications": "2048×1536 → 960×720; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-natural-sites/"
   },
   {
@@ -295,7 +454,36 @@
     "tier": "discovery",
     "latitude": 40.738359,
     "longitude": 44.866996,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-6a2a1b279551182c"
+          }
+        },
+        "author": "Arman badeyan",
+        "title": "Local Lore Museum and Art Gallery of Dilijan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Local_Lore_Museum_and_Art_Gallery_of_Dilijan.jpg",
+        "credit": "Own work",
+        "modifications": "2016×1512 → 960×720; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-7d950bfcaf8166a0"
+          }
+        },
+        "author": "Armineaghayan",
+        "title": "Dilijan Museum 1 (1).JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dilijan_Museum_1_(1).JPG",
+        "credit": "Own work",
+        "modifications": "3872×2592 → 960×643; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://www.wikidata.org/wiki/Q20518260"
   },
   {
@@ -311,7 +499,36 @@
     "tier": "discovery",
     "latitude": 40.7822,
     "longitude": 43.8253,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c19ad436d873fb46"
+          }
+        },
+        "author": "Armineaghayan",
+        "title": "Ամրոց «Սև բերդ».JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%D4%B1%D5%B4%D6%80%D5%B8%D6%81_%C2%AB%D5%8D%D6%87_%D5%A2%D5%A5%D6%80%D5%A4%C2%BB.JPG",
+        "credit": "Own work",
+        "modifications": "3180×2136 → 960×645; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-eb7cb4a142ca5c56"
+          }
+        },
+        "author": "Emma YSU",
+        "title": "11 Սև բերդ Emma YSU.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:11_%D5%8D%D6%87_%D5%A2%D5%A5%D6%80%D5%A4_Emma_YSU.jpg",
+        "credit": "Own work",
+        "modifications": "5046×3288 → 960×626; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://www.wikidata.org/wiki/Q16400202"
   },
   {
@@ -327,7 +544,36 @@
     "tier": "discovery",
     "latitude": 40.7813,
     "longitude": 43.8456,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a35effd44035b0e9"
+          }
+        },
+        "author": "Armineaghayan",
+        "title": "Dzitoghtsonts1.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dzitoghtsonts1.JPG",
+        "credit": "Own work",
+        "modifications": "3369×2463 → 960×702; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-7d0801488b7db92b"
+          }
+        },
+        "author": "Armineaghayan",
+        "title": "Dzitoghtsonts15.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dzitoghtsonts15.JPG",
+        "credit": "Own work",
+        "modifications": "3872×2592 → 960×643; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://www.wikidata.org/wiki/Q16388907"
   },
   {
@@ -343,7 +589,50 @@
     "tier": "mustSee",
     "latitude": 39.684061,
     "longitude": 45.232872,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-701331b59a93b97b"
+          }
+        },
+        "author": "Soghomon Matevosyan",
+        "title": "+Amaghu Noravank Monastery 46.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%2BAmaghu_Noravank_Monastery_46.jpg",
+        "credit": "Own work",
+        "modifications": "7152×5368 → 960×721; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-3930668120a2b3ad"
+          }
+        },
+        "author": "Vahagn Grigoryan",
+        "title": "IMG -Noravanq.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:IMG_-Noravanq.jpg",
+        "credit": "Own work",
+        "modifications": "3648×5472 → 600×900; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-d7e34477fbda1dc0"
+          }
+        },
+        "author": "Soghomon Matevosyan",
+        "title": "+Amaghu Noravank Monastery 23.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%2BAmaghu_Noravank_Monastery_23.jpg",
+        "credit": "Own work",
+        "modifications": "5368×7152 → 810×1080; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-churches-monasteries/"
   },
   {
@@ -360,7 +649,36 @@
     "tier": "discovery",
     "latitude": 39.9495,
     "longitude": 45.236667,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-e9e4484762098e82"
+          }
+        },
+        "author": "DAVID HOLT from London, England",
+        "title": "066 Selim Caravanserai (1541473498).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:066_Selim_Caravanserai_(1541473498).jpg",
+        "credit": "066 Selim Caravanserai",
+        "modifications": "1600×1200 → 960×720; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-aacf189c878a7ee6"
+          }
+        },
+        "author": "Beko",
+        "title": "07102023 Օրբելյանների իջևանատուն 09.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:07102023_%D5%95%D6%80%D5%A2%D5%A5%D5%AC%D5%B5%D5%A1%D5%B6%D5%B6%D5%A5%D6%80%D5%AB_%D5%AB%D5%BB%D6%87%D5%A1%D5%B6%D5%A1%D5%BF%D5%B8%D6%82%D5%B6_09.jpg",
+        "credit": "Own work",
+        "modifications": "5081×3315 → 960×626; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://www.wikidata.org/wiki/Q2937916"
   },
   {
@@ -376,7 +694,36 @@
     "tier": "mustSee",
     "latitude": 39.5507,
     "longitude": 46.0286,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-d96d6f5b424fc858"
+          }
+        },
+        "author": "Aleksey Chalabyan a.k.a Xelgen",
+        "title": "Aerial view of Zorats Karer, June 2022 cropped.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Zorats_Karer,_June_2022_cropped.jpg",
+        "credit": "Own work",
+        "modifications": "3990×2582 → 960×621; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-832990e7fe03b703"
+          }
+        },
+        "author": "Well-read MountainMan",
+        "title": "2 - 2025.8 Zorac Karer 11.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2_-_2025.8_Zorac_Karer_11.jpg",
+        "credit": "Own work",
+        "modifications": "6048×8064 → 675×900; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-10-attractions/"
   },
   {
@@ -391,7 +738,36 @@
     "tier": "mustSee",
     "latitude": 39.552256,
     "longitude": 45.993825,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-d5081998c6d1e405"
+          }
+        },
+        "author": "Hayk Barseghyan Photographer",
+        "title": "Shaki Waterfall, Armenia - Շաքիի ջրվեժ, Հայաստան.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Shaki_Waterfall,_Armenia_-_%D5%87%D5%A1%D6%84%D5%AB%D5%AB_%D5%BB%D6%80%D5%BE%D5%A5%D5%AA,_%D5%80%D5%A1%D5%B5%D5%A1%D5%BD%D5%BF%D5%A1%D5%B6.jpg",
+        "credit": "Own work",
+        "modifications": "2048×1367 → 900×601; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-ac05c1b01fe2ee2f"
+          }
+        },
+        "author": "Armenak Margarian",
+        "title": "Shaki Waterfall 2018-06-23 v2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Shaki_Waterfall_2018-06-23_v2.jpg",
+        "credit": "Own work",
+        "modifications": "4912×3264 → 900×598; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-natural-sites/"
   },
   {
@@ -407,7 +783,36 @@
     "tier": "mustSee",
     "latitude": 40.115861,
     "longitude": 44.741417,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-7c18dc75c0647831"
+          }
+        },
+        "author": "Armen Manukov",
+        "title": "\"The Incredible\", Garni gorge, Armenia - panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%22The_Incredible%22,_Garni_gorge,_Armenia_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161026173924/http://www.panoramio.com/photo/82098891",
+        "modifications": "4000×3000 → 900×675; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-d3cdc8035183da4e"
+          }
+        },
+        "author": "Hanay",
+        "title": "Garni Gorge Armenia (26).JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Garni_Gorge_Armenia_(26).JPG",
+        "credit": "Own work",
+        "modifications": "2592×1944 → 960×720; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/kotayk/"
   },
   {
@@ -422,7 +827,36 @@
     "tier": "mustSee",
     "latitude": 39.83649,
     "longitude": 45.66831,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c73eb27e0edfc3f3"
+          }
+        },
+        "author": "Dav Sargsyan",
+        "title": "Jermuk waterfall 002.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Jermuk_waterfall_002.jpg",
+        "credit": "Own work",
+        "modifications": "6000×4000 → 840×560; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-aea7f4cb3c2a76e5"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Prowincja Wajoc Dzor, Dżermuk, Wodospad (05).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Wajoc_Dzor,_D%C5%BCermuk,_Wodospad_(05).jpg",
+        "credit": "Own work",
+        "modifications": "4736×3157 → 840×560; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://armenia.travel/places-to-go/top-natural-sites/"
   },
   {
@@ -517,7 +951,904 @@
     "tier": "discovery",
     "latitude": null,
     "longitude": null,
-    "photos": [],
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-812104d1128a5c3d"
+          }
+        },
+        "author": "Govorkov",
+        "title": "Hin Areni wine factory.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Hin_Areni_wine_factory.jpg",
+        "credit": "https://www.flickr.com/photos/81399520@N00/23417038890",
+        "modifications": "3252×2028 → 960×599; перекодировано в JPEG."
+      }
+    ],
     "sourceURL": "https://hinareniwine.am/services/"
+  },
+  {
+    "id": "ge-vardzia",
+    "countryCode": "GE",
+    "name": "Вардзия",
+    "region": "Самцхе-Джавахети",
+    "description": "Пещерный монастырский комплекс над долиной Куры. В скале сохранились помещения и храм с настенными росписями.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.380841666667,
+    "longitude": 43.283761111111,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-5e95dd1aebf32c38"
+          }
+        },
+        "author": "Martin Cígler",
+        "title": "Celkový pohled na Vardzíu - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Celkov%C3%BD_pohled_na_Vardz%C3%ADu_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161101023455/http://www.panoramio.com/photo/124936256",
+        "modifications": "3000×2000 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5dca5528d219508a"
+          }
+        },
+        "author": "Claire à Taiwan",
+        "title": "Eglise de Vardzia.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Eglise_de_Vardzia.jpg",
+        "credit": "20070817_121302",
+        "modifications": "960×1280 → 720×960; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-6d1e14d14257ca4b"
+          }
+        },
+        "author": "Fif' from Paris, France",
+        "title": "Georgia passage (9168694290).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Georgia_passage_(9168694290).jpg",
+        "credit": "passage",
+        "modifications": "1536×2048 → 900×1200; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/vardzia"
+  },
+  {
+    "id": "ge-akhaltsikhe-castle",
+    "countryCode": "GE",
+    "name": "Ахалцихская крепость (Рабат)",
+    "region": "Самцхе-Джавахети",
+    "description": "Крепостной комплекс в Ахалцихе, где сохранились сооружения разных эпох. На территории работает исторический музей.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 41.642891,
+    "longitude": 42.97815,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-611f7cf7a48b8adb"
+          }
+        },
+        "author": "I kynitsky",
+        "title": "Akhalcikhe, old city general view.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Akhalcikhe,_old_city_general_view.jpg",
+        "credit": "Own work",
+        "modifications": "4608×3072 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-14de2c1bcdab228a"
+          }
+        },
+        "author": "Karelj",
+        "title": "Achalciche Rabat entrance 2019 1.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Achalciche_Rabat_entrance_2019_1.jpg",
+        "credit": "Own work",
+        "modifications": "2600×2188 → 960×808; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-2a7ac72cf25686c0"
+          }
+        },
+        "author": "Karelj",
+        "title": "Achalciche Rabat interior 2019 1.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Achalciche_Rabat_interior_2019_1.jpg",
+        "credit": "Own work",
+        "modifications": "2400×1600 → 960×640; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/cities-towns/akhaltsikhe"
+  },
+  {
+    "id": "ge-borjomi-kharagauli",
+    "countryCode": "GE",
+    "name": "Боржоми-Харагаульский национальный парк",
+    "region": "Самцхе-Джавахети",
+    "description": "Охраняемая территория с лесами и горными тропами. Визит-центры помогают выбрать маршрут.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "mustSee",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4c953e3df0ef51ab"
+          }
+        },
+        "author": "Pavelmarek100",
+        "title": "Borjomi NP, above Atskuri.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Borjomi_NP,_above_Atskuri.jpg",
+        "credit": "Own work",
+        "modifications": "1812×1200 → 960×636; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-03b28bd97ad20126"
+          }
+        },
+        "author": "Paata vardanashvili",
+        "title": "268A6737.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:268A6737.jpg",
+        "credit": "Own work",
+        "modifications": "1600×1067 → 960×640; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/borjomi-kharagauli-national-park"
+  },
+  {
+    "id": "ge-uplistsikhe",
+    "countryCode": "GE",
+    "name": "Уплисцихе",
+    "region": "Шида-Картли",
+    "description": "Древний город в скалах над Курой. На территории видны высеченные помещения и проходы.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.966664,
+    "longitude": 44.207505,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a198cbe76306e258"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2016 Uplisciche, Rezerwat historyczno-architektoniczny (001).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2016_Uplisciche,_Rezerwat_historyczno-architektoniczny_(001).jpg",
+        "credit": "Own work",
+        "modifications": "5472×3648 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-3a91f92a42f80393"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2016 Uplisciche, Rezerwat historyczno-architektoniczny (007).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2016_Uplisciche,_Rezerwat_historyczno-architektoniczny_(007).jpg",
+        "credit": "Own work",
+        "modifications": "5472×3648 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-788b7c38f30b153d"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2016 Uplisciche, Rezerwat historyczno-architektoniczny (012).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2016_Uplisciche,_Rezerwat_historyczno-architektoniczny_(012).jpg",
+        "credit": "Own work",
+        "modifications": "5464×3643 → 960×640; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/uplistsikhe-cave-town"
+  },
+  {
+    "id": "ge-jvari",
+    "countryCode": "GE",
+    "name": "Монастырь Джвари",
+    "region": "Мцхета-Мтианети",
+    "description": "Средневековый храм над слиянием Куры и Арагви. План церкви организован вокруг центрального купола.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.838388888888886,
+    "longitude": 44.73332222222222,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-ee187e478299cfd9"
+          }
+        },
+        "author": "Paata Vardanashvili (www.paata.ge) from Tbilisi Georgia",
+        "title": "Jvari Mtskheta.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Jvari_Mtskheta.jpg",
+        "credit": "jvari",
+        "modifications": "800×600 → 960×720; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-939bdce8fa592f13"
+          }
+        },
+        "author": "Margot Kask",
+        "title": "Jvari, Mtskheta. Interior.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Jvari,_Mtskheta._Interior.jpg",
+        "credit": "Own work",
+        "modifications": "2000×3008 → 797×1200; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-aad60ff4c1804c58"
+          }
+        },
+        "author": "Diego Delso",
+        "title": "Monasterio de Jvari, Miskheta, Georgia, 2016-09-29, DD 08-10 HDR.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Jvari,_Miskheta,_Georgia,_2016-09-29,_DD_08-10_HDR.jpg",
+        "credit": "Own work",
+        "modifications": "8367×5789 → 960×664; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/708/"
+  },
+  {
+    "id": "ge-svetitskhoveli",
+    "countryCode": "GE",
+    "name": "Собор Светицховели",
+    "region": "Мцхета-Мтианети",
+    "description": "Средневековый кафедральный собор в историческом центре Мцхеты. Существующий храм построен в XI веке.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 41.84228,
+    "longitude": 44.72105,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-f76badf4c8158765"
+          }
+        },
+        "author": "Giorgi Abdaladze, Photographer of the Administration of the President of Georgia",
+        "title": "Svetitskhoveli Cathedral, Mtskheta.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Svetitskhoveli_Cathedral,_Mtskheta.jpg",
+        "credit": "Communications Division of the Administration of the President of Georgia",
+        "modifications": "3455×2172 → 960×604; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-b3395599b399a7f9"
+          }
+        },
+        "author": "Paata Liparteliani პაატა ლიპარტელიანი",
+        "title": "Svetitskhoveli Cathedral, Mtskheta, Georgia P. Liparteliani.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Svetitskhoveli_Cathedral,_Mtskheta,_Georgia_P._Liparteliani.jpg",
+        "credit": "Svetitskhoveli Cathedral - სვეტიცხოვლის საკათედრო ტაძარი",
+        "modifications": "939×957 → 959×978; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/708/"
+  },
+  {
+    "id": "ge-gelati",
+    "countryCode": "GE",
+    "name": "Гелатский монастырь",
+    "region": "Имеретия",
+    "description": "Средневековый монастырь возле Кутаиси. В главном храме сохранились мозаика и настенные росписи.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 42.29472222222222,
+    "longitude": 42.768055555555556,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c1bd01cbed224d8c"
+          }
+        },
+        "author": "Matthias Bethke",
+        "title": "2010-04-02 Klosteranlage Gelati (Georgien).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2010-04-02_Klosteranlage_Gelati_(Georgien).jpg",
+        "credit": "Own work",
+        "modifications": "6000×3989 → 960×638; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-0489fa6ea2123610"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Imeretia, Gelati, Monastyr Gelati (31).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Imeretia,_Gelati,_Monastyr_Gelati_(31).jpg",
+        "credit": "Own work",
+        "modifications": "4600×3067 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-f9d0d306e2e27b3b"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Imeretia, Gelati, Monastyr Gelati (50).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Imeretia,_Gelati,_Monastyr_Gelati_(50).jpg",
+        "credit": "Own work",
+        "modifications": "4752×3168 → 960×640; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/710/"
+  },
+  {
+    "id": "ge-prometheus-cave",
+    "countryCode": "GE",
+    "name": "Пещера Прометея",
+    "region": "Имеретия",
+    "description": "Оборудованная для посещения карстовая пещера возле Цхалтубо. Маршрут проходит через подземные залы со сталактитами и сталагмитами.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 42.3768725,
+    "longitude": 42.6005189,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-08e1cbdb62b108dc"
+          }
+        },
+        "author": "Dmitrij Rodionov",
+        "title": "Kumistavi Cave - uphill view.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Kumistavi_Cave_-_uphill_view.jpg",
+        "credit": "Own work",
+        "modifications": "4666×3110 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-9e15be30b30b2316"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Imeretia, Jaskinia Prometeusza (01).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Imeretia,_Jaskinia_Prometeusza_(01).jpg",
+        "credit": "Own work",
+        "modifications": "4752×3168 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-b73b4c0d68302997"
+          }
+        },
+        "author": "Marcin Konsek",
+        "title": "2014 Imeretia, Jaskinia Prometeusza (14).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2014_Imeretia,_Jaskinia_Prometeusza_(14).jpg",
+        "credit": "Own work",
+        "modifications": "4667×3111 → 960×640; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/caving-in-prometheus-cave"
+  },
+  {
+    "id": "ge-martvili-canyon",
+    "countryCode": "GE",
+    "name": "Мартвильский каньон",
+    "region": "Самегрело — Земо-Сванети",
+    "description": "Каньон реки Абаша с водопадами. Посетители могут пройти по оборудованной тропе вдоль ущелья.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-bf33bded659096c3"
+          }
+        },
+        "author": "Neide18701",
+        "title": "3 Waterfalls in Martvili Canyon Natural Monument.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:3_Waterfalls_in_Martvili_Canyon_Natural_Monument.jpg",
+        "credit": "Own work",
+        "modifications": "4032×2936 → 900×655; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-d8cf148c3e10af83"
+          }
+        },
+        "author": "Paata vardanashvili",
+        "title": "268A9836.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:268A9836.jpg",
+        "credit": "Own work",
+        "modifications": "1600×1067 → 960×640; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/visiting-martvili-canyon"
+  },
+  {
+    "id": "ge-nokalakevi",
+    "countryCode": "GE",
+    "name": "Музей-заповедник Нокалакеви",
+    "region": "Самегрело — Земо-Сванети",
+    "description": "Археологический комплекс у реки Техури. На территории древнего поселения сохранились оборонительные сооружения и работает музей.",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 42.35722222,
+    "longitude": 42.19388889,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8119ed40caa74d66"
+          }
+        },
+        "author": "Aleksey Muhranoff",
+        "title": "Nokalakevi (Photo A. Muhranoff, 2011)-4.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Nokalakevi_(Photo_A._Muhranoff,_2011)-4.jpg",
+        "credit": "travelgeorgia.ru ( Нокалакеви )",
+        "modifications": "1316×998 → 900×682; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-326f115299cfa3bd"
+          }
+        },
+        "author": "G.N.",
+        "title": "Nokalakevi fortress - panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Nokalakevi_fortress_-_panoramio.jpg",
+        "credit": "https://web.archive.org/web/20161017135442/http://www.panoramio.com/photo/46066969",
+        "modifications": "3264×1832 → 960×539; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/nokalakevi-museum-reserve"
+  },
+  {
+    "id": "ge-svaneti-museum",
+    "countryCode": "GE",
+    "name": "Музей истории и этнографии Сванетии",
+    "region": "Самегрело — Земо-Сванети",
+    "description": "Музей в Местии хранит средневековые иконы, рукописи и предметы, связанные с культурой Сванетии.",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 43.041056,
+    "longitude": 42.726417,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-98c014315ce3a42e"
+          }
+        },
+        "author": "Алла Лебедева",
+        "title": "Mestia Museum collection (14891274706).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mestia_Museum_collection_(14891274706).jpg",
+        "credit": "DSC01395-2",
+        "modifications": "4398×2946 → 960×643; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4bc633b4644abec1"
+          }
+        },
+        "author": "Алла Лебедева",
+        "title": "Mestia Museum collection (14727574629).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mestia_Museum_collection_(14727574629).jpg",
+        "credit": "DSC01385-2",
+        "modifications": "2885×2708 → 960×901; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/svaneti-museum-of-history-and-ethnography"
+  },
+  {
+    "id": "ge-batumi-botanical",
+    "countryCode": "GE",
+    "name": "Батумский ботанический сад",
+    "region": "Аджария",
+    "description": "Сад на склонах у Чёрного моря. Коллекции растений организованы по географическим зонам.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-d1cd0f717f532708"
+          }
+        },
+        "author": "Andrzej Wójtowicz from Poznań, Poland",
+        "title": "Batumi - Botanical Garden (9461059862).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Batumi_-_Botanical_Garden_(9461059862).jpg",
+        "credit": "Batumi - Botanical Garden Uploaded by Raso mk",
+        "modifications": "3008×2000 → 900×598; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-11afba71d30b89cf"
+          }
+        },
+        "author": "Andrzej Wójtowicz from Poznań, Poland",
+        "title": "Batumi - Botanical Garden (9458280173).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Batumi_-_Botanical_Garden_(9458280173).jpg",
+        "credit": "Batumi - Botanical Garden Uploaded by Raso mk",
+        "modifications": "3008×2000 → 960×638; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/batumi-botanical-garden"
+  },
+  {
+    "id": "ge-gonio",
+    "countryCode": "GE",
+    "name": "Крепость Гонио-Апсарос",
+    "region": "Аджария",
+    "description": "Укрепление близ Батуми с сохранившимися стенами. История крепости включает римский, византийский и османский периоды.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "discovery",
+    "latitude": 41.57305556,
+    "longitude": 41.57361111,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c5e00def22d6f4c4"
+          }
+        },
+        "author": "Giorgi Balakhadze",
+        "title": "Gonio-Apsaros Fortress-Museum.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gonio-Apsaros_Fortress-Museum.jpg",
+        "credit": "Own work",
+        "modifications": "3456×2304 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-8765936d03cfa2d0"
+          }
+        },
+        "author": "Alsandro",
+        "title": "Gonio Castle.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gonio_Castle.jpg",
+        "credit": "Own work",
+        "modifications": "3457×2299 → 900×598; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/gonio-apsaros-fortress"
+  },
+  {
+    "id": "ge-tbilisi-ethnography",
+    "countryCode": "GE",
+    "name": "Этнографический музей имени Георгия Читая",
+    "region": "Тбилиси",
+    "description": "Музей под открытым небом в Тбилиси показывает традиционные дома и предметы быта из разных регионов Грузии.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 41.702,
+    "longitude": 44.743,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-871c20f6b4e62e62"
+          }
+        },
+        "author": "Kakhi Kuloshvili",
+        "title": "Ethnographic Museum of Tbilisi. 1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ethnographic_Museum_of_Tbilisi._1.jpg",
+        "credit": "Own work",
+        "modifications": "5184×3456 → 840×560; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-05c3064f75df8851"
+          }
+        },
+        "author": "rugbyxm",
+        "title": "Houses at the Ethnographic museum.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Houses_at_the_Ethnographic_museum.jpg",
+        "credit": "Houses at the Ethnographic museum",
+        "modifications": "2576×1932 → 960×720; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-82cdcd188ce81248"
+          }
+        },
+        "author": "Jaba1977",
+        "title": "Dolmen. Tbilisi 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Dolmen._Tbilisi_01.jpg",
+        "credit": "Own work",
+        "modifications": "4000×2252 → 900×506; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/giorgi-chitaia-ethnographic-museum"
+  },
+  {
+    "id": "ge-chronicle",
+    "countryCode": "GE",
+    "name": "Монумент «Летопись Грузии»",
+    "region": "Тбилиси",
+    "description": "Скульптурный комплекс Зураба Церетели на холме у Тбилисского водохранилища. Колонны украшены рельефами на исторические и библейские сюжеты.",
+    "categories": [
+      "museumsAndArt",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 41.770583,
+    "longitude": 44.810417,
+    "photos": [],
+    "sourceURL": "https://www.geotour.ge/destinations/chronicles-of-georgia"
+  },
+  {
+    "id": "ge-tsinandali-estate",
+    "countryCode": "GE",
+    "name": "Дом-музей Александра Чавчавадзе в Цинандали",
+    "region": "Кахетия",
+    "description": "Усадьба объединяет мемориальный музей, сад и исторический винный погреб. В поместье проводят дегустации.",
+    "categories": [
+      "history",
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-fd35554db29ff145"
+          }
+        },
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "title": "Mansion House - Chavchavadze Family Estate - Tsinandali - Near Telavi - Georgia (17802199634).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mansion_House_-_Chavchavadze_Family_Estate_-_Tsinandali_-_Near_Telavi_-_Georgia_(17802199634).jpg",
+        "credit": "Mansion House - Chavchavadze Family Estate - Tsinandali - Near Telavi - Georgia",
+        "modifications": "3648×2736 → 800×600; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-e7e487f5b39d6067"
+          }
+        },
+        "author": "Gerd Eichmann",
+        "title": "Tsinandali-06-Palast-2019-gje.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tsinandali-06-Palast-2019-gje.jpg",
+        "credit": "Own work",
+        "modifications": "4230×2827 → 960×642; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/the-aleksandre-chavchavadze-house-museum-in-tsinandali"
+  },
+  {
+    "id": "ge-kvareli-wine-cave",
+    "countryCode": "GE",
+    "name": "Винный тоннель «Хареба» в Кварели",
+    "region": "Кахетия",
+    "description": "Винные погреба в скальных тоннелях, где проводят экскурсии и дегустации. В программе посещения есть занятия по приготовлению грузинских блюд.",
+    "categories": [
+      "gastronomy",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": null,
+    "longitude": null,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-9e988a0c4278f8a3"
+          }
+        },
+        "author": "Andrzej Wójtowicz from Poznań, Poland",
+        "title": "Winery Khareba (Tunel) (9458218829).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Winery_Khareba_(Tunel)_(9458218829).jpg",
+        "credit": "Winery Khareba (Tunel) Uploaded by Raso mk",
+        "modifications": "3008×2000 → 960×638; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://places.georgia.travel/en/establishments/kvareli-wine-cave"
+  },
+  {
+    "id": "ge-gergeti",
+    "countryCode": "GE",
+    "name": "Троицкая церковь в Гергети",
+    "region": "Мцхета-Мтианети",
+    "description": "Храм XIV века на горе над Степанцминдой. Он расположен на склонах массива Казбека.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 42.662426,
+    "longitude": 44.620463,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8f17c31fdab798b3"
+          }
+        },
+        "author": "Braveheart",
+        "title": "Gergeti Trinity Church and Mt. Kazbeg 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gergeti_Trinity_Church_and_Mt._Kazbeg_01.jpg",
+        "credit": "Own work",
+        "modifications": "5184×3456 → 960×640; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-5641f0dbf7d06e85"
+          }
+        },
+        "author": "DAVID HOLT from London, England",
+        "title": "236 Holy Trinity church Kazbegi (1540644881).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:236_Holy_Trinity_church_Kazbegi_(1540644881).jpg",
+        "credit": "236 Holy Trinity church Kazbegi",
+        "modifications": "1600×1200 → 960×720; перекодировано в JPEG."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-41587a9b27a487e7"
+          }
+        },
+        "author": "Vyacheslav Argenberg",
+        "title": "Gergeti Trinity Church, Interior, Georgia.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gergeti_Trinity_Church,_Interior,_Georgia.jpg",
+        "credit": "Own work",
+        "modifications": "4912×3264 → 960×638; перекодировано в JPEG."
+      }
+    ],
+    "sourceURL": "https://georgia.travel/gergeti-trinity-church"
   }
 ]

@@ -15,7 +15,8 @@ struct WanderlyTests {
     @Test func loadsBundledCatalog() throws {
         let attractions = try AttractionCatalog.load()
 
-        #expect(attractions.count == 21)
+        let byCountry = Dictionary(grouping: attractions, by: \.countryCode)
+        #expect(byCountry.mapValues(\.count) == ["AM": 21, "GE": 18])
         #expect(Set(attractions.map(\.id)).count == attractions.count)
         let originalPlaces = [
             "am-garni-temple": "Храм Гарни",
@@ -26,11 +27,13 @@ struct WanderlyTests {
         for (id, name) in originalPlaces {
             #expect(attractions.first { $0.id == id }?.name == name)
         }
-        #expect(Set(attractions.flatMap(\.categories)) == Set(Interest.allCases))
-        #expect(attractions.contains { $0.tier == .mustSee })
-        #expect(attractions.contains { $0.tier == .discovery })
+        for country in byCountry.values {
+            #expect(Set(country.flatMap(\.categories)) == Set(Interest.allCases))
+            #expect(country.contains { $0.tier == .mustSee })
+            #expect(country.contains { $0.tier == .discovery })
+        }
         #expect(attractions.allSatisfy {
-            $0.countryCode == "AM" && !$0.id.isEmpty && !$0.region.isEmpty
+            $0.id.hasPrefix($0.countryCode.lowercased() + "-") && !$0.region.isEmpty
                 && !$0.description.isEmpty && !$0.categories.isEmpty
                 && Set($0.categories).count == $0.categories.count
                 && $0.sourceURL?.scheme == "https" && $0.sourceURL?.host != nil
@@ -106,15 +109,12 @@ struct WanderlyTests {
     @MainActor
     @Test func reviewedPhotosHaveBundledAssetsAndAttribution() throws {
         let catalog = try AttractionCatalog.load()
-        let approvedIDs: Set = [
-            "am-garni-temple", "am-geghard-monastery", "am-sevanavank",
-            "am-tatev-monastery", "am-areni-1-cave"
-        ]
         let illustrated = catalog.filter { !$0.photos.isEmpty }
-        #expect(Set(illustrated.map(\.id)) == approvedIDs)
+        #expect(Set(illustrated.map(\.countryCode)) == ["AM", "GE"])
         var names: Set<String> = []
+        var originals: Set<URL> = []
         for attraction in illustrated {
-            #expect((2...3).contains(attraction.photos.count))
+            #expect((1...3).contains(attraction.photos.count))
             for photo in attraction.photos {
                 guard case let .local(name) = photo.source else {
                     Issue.record("Expected a bundled photo for \(attraction.id)")
@@ -127,8 +127,11 @@ struct WanderlyTests {
                 #expect(photo.author?.isEmpty == false)
                 #expect(photo.title?.isEmpty == false)
                 #expect(photo.license?.isEmpty == false)
-                #expect(photo.licenseURL?.host == "creativecommons.org")
-                #expect(photo.originalURL?.host == "commons.wikimedia.org")
+                let licenseURL = try #require(photo.licenseURL)
+                #expect(licenseURL.scheme == "https" && licenseURL.host == "creativecommons.org")
+                let original = try #require(photo.originalURL)
+                #expect(original.scheme == "https" && original.host == "commons.wikimedia.org")
+                #expect(originals.insert(original).inserted)
                 #expect(photo.modifications?.isEmpty == false)
             }
         }

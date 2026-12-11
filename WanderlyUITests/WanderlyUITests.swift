@@ -86,6 +86,28 @@ final class WanderlyUITests: XCTestCase {
     }
 
     @MainActor
+    func testGeorgiaIsAvailableAndShowsGeorgianRecommendations() throws {
+        let app = XCUIApplication()
+        app.launch()
+        XCTAssertTrue(app.buttons["Армения"].isEnabled)
+        XCTAssertFalse(app.buttons["Турция"].isEnabled)
+        XCTAssertTrue(app.buttons["Грузия"].isEnabled)
+        app.buttons["Грузия"].tap()
+
+        let gastronomy = app.switches["Гастрономия"]
+        XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
+        gastronomy.switches.firstMatch.tap()
+        app.buttons["Подобрать места"].tap()
+
+        let tunnel = app.descendants(matching: .any).matching(identifier: "recommendation-ge-kvareli-wine-cave").firstMatch
+        XCTAssertTrue(tunnel.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "recommendation-ge-tsinandali-estate").firstMatch.exists)
+        XCTAssertFalse(app.descendants(matching: .any).matching(identifier: "recommendation-am-areni-1-cave").firstMatch.exists)
+        tunnel.tap()
+        XCTAssertTrue(app.navigationBars["Достопримечательность"].waitForExistence(timeout: 5))
+    }
+
+    @MainActor
     func testLaunchPerformance() throws {
         // This measures how long it takes to launch your application.
         measure(metrics: [XCTApplicationLaunchMetric()]) {

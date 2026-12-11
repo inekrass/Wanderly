@@ -1,8 +1,26 @@
 import SwiftUI
 
 struct FavoritesView: View {
+    struct CountrySection: Identifiable {
+        let id: String
+        let name: String
+        let attractions: [Attraction]
+    }
+
     @Environment(FavoritesStore.self) private var favorites
     @State private var catalog: Result<[Attraction], Error>?
+
+    static func sections(in catalog: [Attraction], savedIDs: Set<String>) -> [CountrySection] {
+        let saved = catalog.filter { savedIDs.contains($0.id) }
+        return Dictionary(grouping: saved, by: \.countryCode)
+            .map { code, attractions in
+                CountrySection(id: code, name: Country.displayName(for: code), attractions: attractions)
+            }
+            .sorted {
+                let order = $0.name.compare($1.name, locale: Country.russianLocale)
+                return order == .orderedSame ? $0.id < $1.id : order == .orderedAscending
+            }
+    }
 
     var body: some View {
         Group {
@@ -11,30 +29,21 @@ struct FavoritesView: View {
             } else if let catalog {
                 switch catalog {
                 case .success(let attractions):
-                    let saved = attractions.filter { favorites.ids.contains($0.id) }
-                    if saved.isEmpty {
+                    let sections = Self.sections(in: attractions, savedIDs: favorites.ids)
+                    if sections.isEmpty {
                         emptyList
                     } else {
-                        List(saved) { attraction in
-                            NavigationLink {
-                                AttractionDetailView(attraction: attraction)
-                            } label: {
-                                HStack(alignment: .top, spacing: 12) {
-                                    AttractionThumbnail(attraction: attraction)
-                                    VStack(alignment: .leading, spacing: 4) {
-                                        Text(attraction.name)
-                                            .font(.headline)
-                                        Text(attraction.region)
-                                            .font(.subheadline)
-                                            .foregroundStyle(.secondary)
+                        List {
+                            ForEach(sections) { section in
+                                Section {
+                                    ForEach(section.attractions) { attraction in
+                                        favoriteRow(attraction)
                                     }
-                                }
-                            }
-                            .swipeActions {
-                                Button(role: .destructive) {
-                                    favorites.remove(attraction.id)
-                                } label: {
-                                    Label("Удалить", systemImage: "trash")
+                                } header: {
+                                    Text("\(section.name) · \(section.attractions.count)")
+                                        .textCase(nil)
+                                        .accessibilityLabel("\(section.name), сохранено мест: \(section.attractions.count)")
+                                        .accessibilityAddTraits(.isHeader)
                                 }
                             }
                         }
@@ -57,6 +66,30 @@ struct FavoritesView: View {
         .task {
             if catalog == nil {
                 loadCatalog()
+            }
+        }
+    }
+
+    private func favoriteRow(_ attraction: Attraction) -> some View {
+        NavigationLink {
+            AttractionDetailView(attraction: attraction)
+        } label: {
+            HStack(alignment: .top, spacing: 12) {
+                AttractionThumbnail(attraction: attraction)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(attraction.name)
+                        .font(.headline)
+                    Text(attraction.region)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+            }
+        }
+        .swipeActions {
+            Button(role: .destructive) {
+                favorites.remove(attraction.id)
+            } label: {
+                Label("Удалить", systemImage: "trash")
             }
         }
     }

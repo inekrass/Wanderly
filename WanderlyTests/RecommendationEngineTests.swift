@@ -156,9 +156,12 @@ struct RecommendationEngineTests {
         #expect(engine.generate().map(\.id) == ["b"])
     }
 
-    @Test func realCatalogIsExhaustedExactlyOnce() throws {
+    @Test(arguments: ["AM", "GE"])
+    func realCatalogIsExhaustedExactlyOnce(countryCode: String) throws {
         let catalog = try AttractionCatalog.load()
-        var engine = RecommendationEngine(attractions: catalog, countryCode: "AM",
+        let expected = Set(catalog.filter { $0.countryCode == countryCode }.map(\.id))
+        #expect(!expected.isEmpty)
+        var engine = RecommendationEngine(attractions: catalog, countryCode: countryCode,
                                           interests: Set(Interest.allCases))
         var ids: [String] = []
         // Bounded loop also catches an engine incorrectly reporting hasMore forever.
@@ -168,7 +171,7 @@ struct RecommendationEngineTests {
             ids.append(contentsOf: batch.map(\.id))
         }
         #expect(!engine.hasMore)
-        #expect(ids.count == catalog.count)
-        #expect(Set(ids) == Set(catalog.map(\.id)))
+        #expect(ids.count == expected.count)
+        #expect(Set(ids) == expected)
     }
 }
