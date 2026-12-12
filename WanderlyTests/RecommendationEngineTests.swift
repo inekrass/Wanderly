@@ -156,7 +156,7 @@ struct RecommendationEngineTests {
         #expect(engine.generate().map(\.id) == ["b"])
     }
 
-    @Test(arguments: ["AM", "GE", "TR", "IT", "FR", "ES"])
+    @Test(arguments: ["AM", "GE", "TR", "IT", "FR", "ES", "JP", "TH"])
     func realCatalogIsExhaustedExactlyOnce(countryCode: String) throws {
         let catalog = try AttractionCatalog.load()
         let expected = Set(catalog.filter { $0.countryCode == countryCode }.map(\.id))

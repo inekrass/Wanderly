@@ -11,7 +11,7 @@ struct Country: Identifiable {
     let id: String
 
     var name: String { Self.displayName(for: id) }
-    var isAvailable: Bool { ["AM", "GE", "TR", "IT", "FR", "ES"].contains(id) }
+    var isAvailable: Bool { ["AM", "GE", "TR", "IT", "FR", "ES", "JP", "TH"].contains(id) }
 
     static let russianLocale = Locale(identifier: "ru")
     static let all = ["AM", "GE", "TR", "IT", "FR", "ES", "JP", "TH"].map(Country.init(id:))

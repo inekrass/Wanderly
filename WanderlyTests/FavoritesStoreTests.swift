@@ -68,9 +68,9 @@ struct FavoritesStoreTests {
         #expect(sections.dropFirst().first?.attractions.map(\.id) == [georgian.id])
     }
 
-    @Test func restoresAttractionsFromSixCountriesAndRemovesEmptySections() throws {
+    @Test func restoresAttractionsFromEightCountriesAndRemovesEmptySections() throws {
         let catalog = try AttractionCatalog.load()
-        let countries = ["AM", "GE", "ES", "IT", "TR", "FR"]
+        let countries = ["AM", "GE", "ES", "IT", "TH", "TR", "FR", "JP"]
         let places = try countries.map { code in
             try #require(catalog.first { $0.countryCode == code })
         }
@@ -86,7 +86,7 @@ struct FavoritesStoreTests {
             let restored = FavoritesStore(defaults: defaults)
             let sections = FavoritesView.sections(in: catalog, savedIDs: restored.ids)
             #expect(sections.map(\.id) == countries)
-            #expect(sections.map { $0.attractions.count } == [1, 2, 1, 1, 1, 1])
+            #expect(sections.map { $0.attractions.count } == [1, 2, 1, 1, 1, 1, 1, 1])
 
             restored.remove(georgian.id)
             let afterFirstRemoval = FavoritesView.sections(in: catalog, savedIDs: restored.ids)

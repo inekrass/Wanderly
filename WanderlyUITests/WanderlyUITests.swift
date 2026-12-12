@@ -94,7 +94,8 @@ final class WanderlyUITests: XCTestCase {
         XCTAssertTrue(app.buttons["Италия"].isEnabled)
         XCTAssertTrue(app.buttons["Франция"].isEnabled)
         XCTAssertTrue(app.buttons["Испания"].isEnabled)
-        XCTAssertFalse(app.buttons["Япония"].isEnabled)
+        XCTAssertTrue(app.buttons["Япония"].isEnabled)
+        XCTAssertTrue(app.buttons["Таиланд"].isEnabled)
         XCTAssertTrue(app.buttons["Грузия"].isEnabled)
         app.buttons["Грузия"].tap()
 

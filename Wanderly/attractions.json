@@ -4767,5 +4767,1447 @@
       }
     ],
     "sourceURL": "https://www.guggenheim-bilbao.eus/en/the-building"
+  },
+  {
+    "id": "jp-sensoji",
+    "countryCode": "JP",
+    "name": "Сэнсо-дзи",
+    "region": "Токио",
+    "description": "Буддийский храм в Асакусе. От ворот Каминаримон с большим красным фонарём торговая улица Накамисэ ведёт к главному залу.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 35.714556,
+    "longitude": 139.796639,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-ea4b0414ba76a531"
+          }
+        },
+        "author": "Christophe95",
+        "title": "Main Hall of Sensoji from the south.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Main_Hall_of_Sensoji_from_the_south.jpg",
+        "credit": "Own work",
+        "modifications": "5067×3801 → 960×720; перекодировано в JPEG.",
+        "caption": "Посетители у входа в главный зал Сэнсо-дзи под широкой черепичной крышей."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-705a76c8edc0f8d8"
+          }
+        },
+        "author": "Beni Arnold",
+        "title": "Alt und neu (22470428775).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Alt_und_neu_(22470428775).jpg",
+        "credit": "alt und neu",
+        "modifications": "6000×4000 → 960×640; перекодировано в JPEG.",
+        "caption": "Крыши Сэнсо-дзи и ярусы пагоды на фоне современных высоток Асакусы."
+      }
+    ],
+    "sourceURL": "https://www.japan.travel/en/spot/1691/"
+  },
+  {
+    "id": "jp-tsukiji",
+    "countryCode": "JP",
+    "name": "Внешний рынок Цукидзи",
+    "region": "Токио",
+    "description": "На торговых улицах внешнего рынка продают морепродукты, готовые закуски и кухонную утварь. Оптовые торги переехали в Тоёсу.",
+    "categories": [
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 35.661389,
+    "longitude": 139.769722,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-730ac1e46ebb0b55"
+          }
+        },
+        "author": "Christophe95",
+        "title": "Tsukiji Outer Market.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tsukiji_Outer_Market.jpg",
+        "credit": "Own work",
+        "modifications": "3777×2833 → 960×720; перекодировано в JPEG.",
+        "caption": "Узкая улица внешнего рынка Цукидзи с вывесками и зелёными навесами над прилавками."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-8fa3fbc52ee59fe8"
+          }
+        },
+        "author": "ProtoplasmaKid",
+        "title": "Mercado de pescado de Tokio 02.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mercado_de_pescado_de_Tokio_02.jpg",
+        "credit": "Own work",
+        "modifications": "5568×3712 → 960×640; перекодировано в JPEG.",
+        "caption": "Ящики с цитрусами и зеленью на прилавке внешнего рынка Цукидзи."
+      }
+    ],
+    "sourceURL": "https://www.tsukiji.or.jp/english/"
+  },
+  {
+    "id": "jp-fushimi-inari",
+    "countryCode": "JP",
+    "name": "Святилище Фусими Инари",
+    "region": "Киото",
+    "description": "Дорожки под рядами красных ворот тории поднимаются по склонам горы Инари. У святилищ стоят каменные фигуры лис.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 34.967202,
+    "longitude": 135.773386,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-971ab6b180ba446a"
+          }
+        },
+        "author": "paranoidnotandroid",
+        "title": "2009-02-16 Fushimi-Inari-taisha sembon-torii.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:2009-02-16_Fushimi-Inari-taisha_sembon-torii.jpg",
+        "credit": "https://www.flickr.com/photos/paranoidnotandroid/3287669986/",
+        "modifications": "3072×2304 → 960×720; перекодировано в JPEG.",
+        "caption": "Прямая дорожка под плотными рядами оранжевых ворот тории."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-16feb1bea9eba26b"
+          }
+        },
+        "author": "Josep M. Gracia",
+        "title": "FUS - Senbon torii path at Fushimi Inari-taisha, Kyoto, Japan, 2015.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:FUS_-_Senbon_torii_path_at_Fushimi_Inari-taisha,_Kyoto,_Japan,_2015.jpg",
+        "credit": "Own work",
+        "modifications": "2848×4288 → 797×1200; перекодировано в JPEG.",
+        "caption": "Ворота тории обрамляют изгиб дорожки в святилище Фусими Инари."
+      }
+    ],
+    "sourceURL": "https://www.japan.travel/en/spot/1128/"
+  },
+  {
+    "id": "jp-kiyomizudera",
+    "countryCode": "JP",
+    "name": "Киёмидзу-дэра",
+    "region": "Киото",
+    "description": "Главный зал храма выходит на деревянную террасу над склоном. С неё открывается вид на Киото.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 34.994831,
+    "longitude": 135.785003,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-4655e8f3cc045d46"
+          }
+        },
+        "author": "Martin Falbisoner",
+        "title": "Kiyomizu-dera, Kyoto, November 2016 -02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+        "credit": "Own work",
+        "modifications": "5659×3738 → 960×634; перекодировано в JPEG.",
+        "caption": "Деревянная терраса Киёмидзу-дэра на высоких опорах над осенним лесом."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-675b6737ad6cca32"
+          }
+        },
+        "author": "Oilstreet",
+        "title": "Kiyomizu-dera in Kyoto-r.jpg",
+        "license": "CC BY 2.5",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_in_Kyoto-r.jpg",
+        "credit": null,
+        "modifications": "3264×2176 → 960×640; перекодировано в JPEG.",
+        "caption": "Крыши и балюстрада главного зала Киёмидзу-дэра над красными клёнами."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/688/"
+  },
+  {
+    "id": "jp-gekkeikan",
+    "countryCode": "JP",
+    "name": "Музей саке «Гэккэйкан Окура»",
+    "region": "Киото",
+    "description": "В бывшей сакеварне района Фусими выставлены инструменты и ёмкости, которыми пользовались при изготовлении саке.",
+    "categories": [
+      "history",
+      "museumsAndArt",
+      "gastronomy"
+    ],
+    "tier": "discovery",
+    "latitude": 34.929694,
+    "longitude": 135.762167,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-72cd01f6a4d7b128"
+          }
+        },
+        "author": "663highland",
+        "title": "Gekkeikan Okura Sake Museum01nt3200.jpg",
+        "license": "CC BY 2.5",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gekkeikan_Okura_Sake_Museum01nt3200.jpg",
+        "credit": "Own work",
+        "modifications": "3200×2130 → 960×639; перекодировано в JPEG.",
+        "caption": "Белый фронтон и деревянная обшивка бывшей сакеварни на улице Фусими."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-1f18f6f0102deaf0"
+          }
+        },
+        "author": "663highland",
+        "title": "Gekkeikan Okura Sake Museum02s4592.jpg",
+        "license": "CC BY 2.5",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Gekkeikan_Okura_Sake_Museum02s4592.jpg",
+        "credit": "Own work",
+        "modifications": "4592×3056 → 960×639; перекодировано в JPEG.",
+        "caption": "Уличный проход между деревянными корпусами музея саке."
+      }
+    ],
+    "sourceURL": "https://kyoto-museums.city.kyoto.lg.jp/en/museum/650/"
+  },
+  {
+    "id": "jp-itsukushima",
+    "countryCode": "JP",
+    "name": "Святилище Ицукусима",
+    "region": "Хиросима",
+    "description": "Святилище на острове Миядзима стоит у воды. Во время прилива море окружает красные ворота тории и подходит к галереям.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 34.29577,
+    "longitude": 132.320105,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-1b5fa4639b8e235d"
+          }
+        },
+        "author": "JordyMeow",
+        "title": "Itsukushima Gate.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg",
+        "credit": "Own work",
+        "modifications": "4200×2803 → 960×641; перекодировано в JPEG.",
+        "caption": "Красные ворота Ицукусимы стоят в воде на фоне гор."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-8c7dfe920bc34fb4"
+          }
+        },
+        "author": "そらみみ",
+        "title": "East corridor and Gojunoto Tower of Itsukushima Shrine.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:East_corridor_and_Gojunoto_Tower_of_Itsukushima_Shrine.jpg",
+        "credit": "Own work",
+        "modifications": "3985×2989 → 960×720; перекодировано в JPEG.",
+        "caption": "Красная галерея Ицукусимы над обнажившимся при отливе дном, за крышей видна пагода."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/776/"
+  },
+  {
+    "id": "jp-himeji",
+    "countryCode": "JP",
+    "name": "Замок Химэдзи",
+    "region": "Хёго",
+    "description": "Белые стены и многоярусные крыши замка возвышаются над городом. Подход к главной башне проходит через систему ворот и дворов.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 34.839444,
+    "longitude": 134.693611,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-ce33de7f02d4c013"
+          }
+        },
+        "author": "Nikos Kitsakis",
+        "title": "Himeji castle in may 2015.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+        "credit": "Own work",
+        "modifications": "5632×3754 → 960×640; перекодировано в JPEG.",
+        "caption": "Белая главная башня замка Химэдзи над каменными стенами и зелёными деревьями."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-62330961825b0e42"
+          }
+        },
+        "author": "Zairon",
+        "title": "Himeji Himeji-jo Keep Interior 2.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Himeji_Himeji-jo_Keep_Interior_2.jpg",
+        "credit": "Own work",
+        "modifications": "4815×3885 → 960×775; перекодировано в JPEG.",
+        "caption": "Деревянный коридор башни Химэдзи с тёмными балками и рядом окон."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/661/"
+  },
+  {
+    "id": "jp-todaiji",
+    "countryCode": "JP",
+    "name": "Храм Тодай-дзи",
+    "region": "Нара",
+    "description": "В деревянном зале Дайбуцудэн установлена большая бронзовая статуя Будды. Храмовый комплекс находится в парке Нары.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 34.689167,
+    "longitude": 135.839722,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-1e064a5c7f33dd7a"
+          }
+        },
+        "author": "663highland",
+        "title": "Daibutsu-den in Todaiji Nara02bs3200.jpg",
+        "license": "CC BY 2.5",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Daibutsu-den_in_Todaiji_Nara02bs3200.jpg",
+        "credit": "Own work",
+        "modifications": "3200×2130 → 960×639; перекодировано в JPEG.",
+        "caption": "Посетители идут по дорожке к широкому деревянному залу Дайбуцудэн."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-8d289caa172dfb3d"
+          }
+        },
+        "author": "Manishprabhune",
+        "title": "Great Buddha at Todaiji, Nara.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Great_Buddha_at_Todaiji,_Nara.jpg",
+        "credit": "Own work",
+        "modifications": "3147×3056 → 960×932; перекодировано в JPEG.",
+        "caption": "Бронзовая статуя Будды в полумраке храма Тодай-дзи на фоне золотого ореола."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/870/"
+  },
+  {
+    "id": "jp-shirakawa",
+    "countryCode": "JP",
+    "name": "Деревня Огимати в Сиракава-го",
+    "region": "Гифу",
+    "description": "В горной деревне сохранились дома гассё-дзукури с крутыми соломенными крышами. Некоторые дома открыты для посещения.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 36.256661,
+    "longitude": 136.905038,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-1f8dd7d5fe28c920"
+          }
+        },
+        "author": "Bernard Gagnon",
+        "title": "Ogimachi Village-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ogimachi_Village-01.jpg",
+        "credit": "Own work",
+        "modifications": "2592×1944 → 960×720; перекодировано в JPEG.",
+        "caption": "Вид сверху на деревню Огимати в долине у заснеженных гор."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-3c090d8bee8896bf"
+          }
+        },
+        "author": "Jordy Meow",
+        "title": "Shirakawago.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Shirakawago.jpg",
+        "credit": "Own work",
+        "modifications": "4200×2803 → 960×641; перекодировано в JPEG.",
+        "caption": "В тёмной заснеженной деревне светятся окна домов с крутыми крышами."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/734/"
+  },
+  {
+    "id": "jp-kawaguchi",
+    "countryCode": "JP",
+    "name": "Озеро Кавагути",
+    "region": "Яманаси",
+    "description": "Одно из пяти озёр у северного подножия Фудзи. В ясную погоду с берега видна вершина горы.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 35.52329,
+    "longitude": 138.746537,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-39885706b8bb1b8f"
+          }
+        },
+        "author": "663highland",
+        "title": "170505 Lake Kawaguchi Japan15s3.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:170505_Lake_Kawaguchi_Japan15s3.jpg",
+        "credit": "Own work\n\nPhoto by 663highland",
+        "modifications": "5550×3700 → 960×640; перекодировано в JPEG.",
+        "caption": "Лодка пересекает голубую воду озера Кавагути, за берегом видна Фудзи."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-b4c47a484ad4e0b1"
+          }
+        },
+        "author": "Jakub Hałun",
+        "title": "20100728 Lake Kawaguchi 6584.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:20100728_Lake_Kawaguchi_6584.jpg",
+        "credit": "Own work",
+        "modifications": "4124×2743 → 960×639; перекодировано в JPEG.",
+        "caption": "Настил выходит в озеро Кавагути напротив берега с домами и лесистыми склонами."
+      }
+    ],
+    "sourceURL": "https://www.japan.travel/en/spot/1329/"
+  },
+  {
+    "id": "jp-jigokudani",
+    "countryCode": "JP",
+    "name": "Парк обезьян Дзигокудани",
+    "region": "Нагано",
+    "description": "В горной долине можно наблюдать за японскими макаками. В холодное время года они иногда греются в горячей воде.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 36.732797,
+    "longitude": 138.4627,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-44dd24d8459b3899"
+          }
+        },
+        "author": "Yosemite",
+        "title": "Jigokudani hotspring in Nagano Japan 001.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Jigokudani_hotspring_in_Nagano_Japan_001.jpg",
+        "credit": "Own work",
+        "modifications": "800×600 → 960×720; перекодировано в JPEG.",
+        "caption": "Японские макаки сидят на камнях возле горячего источника среди снега."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-7eae6518b5a0c98b"
+          }
+        },
+        "author": "迷惘的人生",
+        "title": "地獄谷野猿公苑 (52639494519).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E7%8D%84%E8%B0%B7%E9%87%8E%E7%8C%BF%E5%85%AC%E8%8B%91_(52639494519).jpg",
+        "credit": "地獄谷野猿公苑",
+        "modifications": "6565×4379 → 900×600; перекодировано в JPEG.",
+        "caption": "Деревянная арка при входе на лесную тропу парка Дзигокудани."
+      }
+    ],
+    "sourceURL": "https://www.japan.travel/en/spot/1344/"
+  },
+  {
+    "id": "jp-shiratani",
+    "countryCode": "JP",
+    "name": "Ущелье Сиратани Унсуйкё",
+    "region": "Кагосима",
+    "description": "На острове Якусима тропы идут вдоль горного потока через лес, где камни, стволы и корни покрыты мхом.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 30.380333,
+    "longitude": 130.573189,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-39f2aed1231690a1"
+          }
+        },
+        "author": "Chris 73",
+        "title": "Mononoke mori Yakushima 03.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Mononoke_mori_Yakushima_03.jpg",
+        "credit": "Own work\n\nChris 73 / Wikimedia Commons",
+        "modifications": "3264×2448 → 800×600; перекодировано в JPEG.",
+        "caption": "Горный поток сбегает по камням между лесистыми склонами ущелья."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-50895759a3018cc0"
+          }
+        },
+        "author": "KimonBerlin",
+        "title": "Shiratani Unsuikyo, Yakushima island (4196057333).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Shiratani_Unsuikyo,_Yakushima_island_(4196057333).jpg",
+        "credit": "https://www.flickr.com/photos/kimon/4196057333/",
+        "modifications": "5184×3456 → 840×560; перекодировано в JPEG.",
+        "caption": "Старое дерево с толстыми корнями и мхом у лесной тропы Сиратани."
+      }
+    ],
+    "sourceURL": "https://faq.japan-travel.jnto.go.jp/en/spot/517/"
+  },
+  {
+    "id": "jp-kusasenri",
+    "countryCode": "JP",
+    "name": "Луга Кусасэнри",
+    "region": "Кумамото",
+    "description": "В округлой вулканической впадине массива Асо раскинулся луг с небольшими водоёмами. Над ним поднимается гора Эбоси.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 32.8818,
+    "longitude": 131.05376,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-e8a25edb0cec3327"
+          }
+        },
+        "author": "ノボホショコロトソ",
+        "title": "20240315 Kusasenrigahama 01.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:20240315_Kusasenrigahama_01.jpg",
+        "credit": "Own work",
+        "modifications": "4032×3024 → 960×720; перекодировано в JPEG.",
+        "caption": "Голубые водоёмы на открытом лугу Кусасэнри в окружении пологих склонов."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4790f838e32501e3"
+          }
+        },
+        "author": "KimonBerlin",
+        "title": "Aso-san (5274095463).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Aso-san_(5274095463).jpg",
+        "credit": "https://www.flickr.com/photos/kimon/5274095463/",
+        "modifications": "5184×3456 → 960×640; перекодировано в JPEG.",
+        "caption": "Луг Кусасэнри тянется к вулканическим склонам, скрытым низкими облаками."
+      }
+    ],
+    "sourceURL": "https://www.aso-geopark.jp/en/geosites/geosite03.html"
+  },
+  {
+    "id": "jp-tottori",
+    "countryCode": "JP",
+    "name": "Песчаные дюны Тоттори",
+    "region": "Тоттори",
+    "description": "У побережья Японского моря ветер формирует песчаные гребни и рябь на склонах дюн. С гребней виден берег.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 35.54,
+    "longitude": 134.2275,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-c328e0a5cee41129"
+          }
+        },
+        "author": "Hashi photo",
+        "title": "Tottori-Sakyu Tottori Japan.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tottori-Sakyu_Tottori_Japan.JPG",
+        "credit": "Own work",
+        "modifications": "3008×2014 → 960×643; перекодировано в JPEG.",
+        "caption": "Люди поднимаются на высокий песчаный гребень, вдали видна полоска моря."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-c5ed8631a8a85c13"
+          }
+        },
+        "author": "Free Images",
+        "title": "Couple Running (Tottori Sakyu, Sand Dunes, Japan) (39048463801).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Couple_Running_(Tottori_Sakyu,_Sand_Dunes,_Japan)_(39048463801).jpg",
+        "credit": "Couple Running (Tottori Sakyu, Sand Dunes, Japan)",
+        "modifications": "3000×2000 → 960×640; перекодировано в JPEG.",
+        "caption": "Двое людей идут по песчаному склону дюн Тоттори в сторону моря."
+      }
+    ],
+    "sourceURL": "https://www.japan.travel/en/spot/949/"
+  },
+  {
+    "id": "jp-tokyo-museum",
+    "countryCode": "JP",
+    "name": "Токийский национальный музей",
+    "region": "Токио",
+    "description": "В музее в парке Уэно представлены японская скульптура, керамика, живопись и другие произведения искусства. Главный корпус Хонкан посвящён искусству Японии.",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 35.718889,
+    "longitude": 139.776389,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-0fcf15104db919cc"
+          }
+        },
+        "author": "Wiiii",
+        "title": "Tokyo National Museum, Honkan 2010.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum,_Honkan_2010.jpg",
+        "credit": "Own work",
+        "modifications": "3476×2307 → 960×637; перекодировано в JPEG.",
+        "caption": "Главный корпус Хонкан отражается в прямоугольном пруду перед входом."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-379ae1033b07e8d3"
+          }
+        },
+        "author": "Dick Thomas Johnson",
+        "title": "Tokyo National Museum The Gallery of Horyuji Treasures (52504276435).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum_The_Gallery_of_Horyuji_Treasures_(52504276435).jpg",
+        "credit": "Tokyo National Museum: The Gallery of Horyuji Treasures",
+        "modifications": "6000×4000 → 960×640; перекодировано в JPEG.",
+        "caption": "Стеклянный фасад Галереи сокровищ Хорю-дзи у воды."
+      }
+    ],
+    "sourceURL": "https://www.tnm.jp/modules/r_free_page/?id=115&lang=en"
+  },
+  {
+    "id": "th-grand-palace",
+    "countryCode": "TH",
+    "name": "Большой дворец",
+    "region": "Бангкок",
+    "description": "Дворцовый ансамбль в исторической части Бангкока служил королевской резиденцией. В его стенах находится храм Изумрудного Будды.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 13.750139,
+    "longitude": 100.492028,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-7b3335266334b324"
+          }
+        },
+        "author": "Andy Marchand",
+        "title": "Grand Palace Bangkok, Thailand.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Grand_Palace_Bangkok,_Thailand.jpg",
+        "credit": "Own work",
+        "modifications": "6158×3464 → 960×540; перекодировано в JPEG.",
+        "caption": "Белый фасад Большого дворца с центральным входом и тремя многоярусными крышами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-80b5a474c55f1509"
+          }
+        },
+        "author": "Gisling",
+        "title": "Chief Residence of the Grand Palace.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Chief_Residence_of_the_Grand_Palace.jpg",
+        "credit": "This image has been extracted from another file",
+        "modifications": "2052×1161 → 960×543; перекодировано в JPEG.",
+        "caption": "Подстриженные деревья и газон перед дворцовыми корпусами с цветными крышами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-08e7a7a1f9740708"
+          }
+        },
+        "author": "Preecha.MJ",
+        "title": "0005574 - Wat Phra Kaew 006.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg",
+        "credit": "Own work",
+        "modifications": "4256×2832 → 960×639; перекодировано в JPEG.",
+        "caption": "Вечерние огни храмов дворцового ансамбля отражаются в реке Чаупхрая."
+      }
+    ],
+    "sourceURL": "https://www.tourismthailand.org/Attraction/the-grand-palace"
+  },
+  {
+    "id": "th-wat-pho",
+    "countryCode": "TH",
+    "name": "Ват Пхо",
+    "region": "Бангкок",
+    "description": "В храме рядом с Большим дворцом находится зал с позолоченной фигурой лежащего Будды. Во дворах стоят ступы, украшенные цветной керамикой.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 13.746389,
+    "longitude": 100.493611,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-231b9666779b604b"
+          }
+        },
+        "author": "Elod1234",
+        "title": "Reclining Buddha at WatPho.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Reclining_Buddha_at_WatPho.jpg",
+        "credit": "Own work",
+        "modifications": "4608×3456 → 900×675; перекодировано в JPEG.",
+        "caption": "Позолоченная фигура лежащего Будды под расписным потолком Ват Пхо."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-27d960aa22731978"
+          }
+        },
+        "author": "Philip Nalangan",
+        "title": "Wat Pho Temple Bangkok.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Wat_Pho_Temple_Bangkok.jpg",
+        "credit": "Own work",
+        "modifications": "2134×2848 → 719×960; перекодировано в JPEG.",
+        "caption": "Светлые колонны у входа в храмовый зал Ват Пхо под красным фронтоном."
+      }
+    ],
+    "sourceURL": "https://thailand.go.th/public/issue-focus-detail/002_006?hl=en"
+  },
+  {
+    "id": "th-ayutthaya-mahathat",
+    "countryCode": "TH",
+    "name": "Ват Махатхат в Аюттхае",
+    "region": "Аюттхая",
+    "description": "Среди кирпичных руин храма сохранились основания башен и фрагменты буддийских статуй. Голову одной статуи обхватили корни дерева.",
+    "categories": [
+      "history",
+      "architecture",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 14.356944,
+    "longitude": 100.5675,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-79169ba7e985da35"
+          }
+        },
+        "author": "ErwinMeier",
+        "title": "Ayutthaya Wat Mahathat 02.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ayutthaya_Wat_Mahathat_02.jpg",
+        "credit": "Own work",
+        "modifications": "3648×2736 → 960×720; перекодировано в JPEG.",
+        "caption": "Кирпичные башни Ват Махатхат в Аюттхае над остатками стен."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-f93dd98da3b2bd2b"
+          }
+        },
+        "author": "Brian Chun (Funwithbchun)",
+        "title": "Buddha Head in Tree Roots, Wat Mahathat, Ayutthaya.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Buddha_Head_in_Tree_Roots,_Wat_Mahathat,_Ayutthaya.jpg",
+        "credit": "Own work",
+        "modifications": "2612×3457 → 679×900; перекодировано в JPEG.",
+        "caption": "Каменная голова Будды среди переплетённых корней дерева."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/576/"
+  },
+  {
+    "id": "th-sukhothai-mahathat",
+    "countryCode": "TH",
+    "name": "Ват Махатхат в Сукхотае",
+    "region": "Сукхотай",
+    "description": "В центре исторического парка Сукхотая сохранились ступы, ряды колонн и статуи Будды. Главную ступу отличает навершие в форме бутона лотоса.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 17.016883,
+    "longitude": 99.703698,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-da95b50d9425046b"
+          }
+        },
+        "author": "Wiriya Somboonphol",
+        "title": "Wat Mahathat in Sukhothai Historical Park.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Wat_Mahathat_in_Sukhothai_Historical_Park.jpg",
+        "credit": "Own work",
+        "modifications": "5568×3712 → 960×640; перекодировано в JPEG.",
+        "caption": "Остатки кирпичных колонн и ступ среди лужаек исторического парка Сукхотая."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-fd0d851aafb11bfd"
+          }
+        },
+        "author": "Christophe95",
+        "title": "Buddha image at Wat Mahathat.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Buddha_image_at_Wat_Mahathat.jpg",
+        "credit": "Own work",
+        "modifications": "3888×5184 → 630×840; перекодировано в JPEG.",
+        "caption": "Каменная фигура Будды на кирпичной террасе среди руин храма в Сукхотае."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/574/"
+  },
+  {
+    "id": "th-doi-suthep",
+    "countryCode": "TH",
+    "name": "Ват Пратхат-Дойсутхеп",
+    "region": "Чиангмай",
+    "description": "К храму на горе Дойсутхеп ведёт лестница с балюстрадой в виде змей. Во внутреннем дворе стоит золотая ступа.",
+    "categories": [
+      "history",
+      "architecture"
+    ],
+    "tier": "mustSee",
+    "latitude": 18.8052,
+    "longitude": 98.9216,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-8097c660c150ff74"
+          }
+        },
+        "author": "เทวประภาส มากคล้าย",
+        "title": "Phra That Doi Suthep 01.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Phra_That_Doi_Suthep_01.jpg",
+        "credit": "Commons — Own work. Исходное указание авторства: ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย",
+        "modifications": "2304×1536 → 960×640; перекодировано в JPEG.",
+        "caption": "Золотая ступа храма Дойсутхеп стоит между красными крышами на фоне синего неба."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-875f3d6af57dc001"
+          }
+        },
+        "author": "Philip Nalangan",
+        "title": "Doi Suthep Temple Chiang Mai Thailand 9.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Doi_Suthep_Temple_Chiang_Mai_Thailand_9.jpg",
+        "credit": "Own work",
+        "modifications": "3872×2176 → 960×540; перекодировано в JPEG.",
+        "caption": "Узорчатый золотой зонт и шпиль ступы Дойсутхепа, вид снизу."
+      }
+    ],
+    "sourceURL": "https://www.tourismthailand.org/Attraction/wat-phra-that-doi-suthep"
+  },
+  {
+    "id": "th-doi-inthanon",
+    "countryCode": "TH",
+    "name": "Дойинтанон",
+    "region": "Чиангмай",
+    "description": "На склонах самой высокой горы Таиланда растут горные леса. Ниже вершины находятся две королевские пагоды с садами.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "mustSee",
+    "latitude": 18.592222,
+    "longitude": 98.486667,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-15852a9074c63ef8"
+          }
+        },
+        "author": "Nejumy",
+        "title": "Doi Inthanon view.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Doi_Inthanon_view.jpg",
+        "credit": "Own work",
+        "modifications": "1500×1000 → 960×640; перекодировано в JPEG.",
+        "caption": "Дорога огибает зелёный склон Дойинтанона, вдали видны силуэты гор."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-dae550cec6fccf38"
+          }
+        },
+        "author": "Vyacheslav Argenberg",
+        "title": "Doi Inthanon, Royal Chedi, Thailand.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Doi_Inthanon,_Royal_Chedi,_Thailand.jpg",
+        "credit": "Own work",
+        "modifications": "3072×2048 → 960×640; перекодировано в JPEG.",
+        "caption": "Шпиль королевской пагоды виден за геометрическими стенами смотровой площадки."
+      }
+    ],
+    "sourceURL": "https://www.thailandtourismdirectory.go.th/en/attraction/5149"
+  },
+  {
+    "id": "th-erawan",
+    "countryCode": "TH",
+    "name": "Водопад Эраван",
+    "region": "Канчанабури",
+    "description": "Вода спускается семью каскадами, образуя чаши у известняковых уступов. Вдоль каскадов через лес проходит пешеходная тропа.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 14.36868,
+    "longitude": 99.14494,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-b82d190efef224d2"
+          }
+        },
+        "author": "Kanchanaphum Jantrathip",
+        "title": "Erawan Waterfall.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall.jpg",
+        "credit": "Own work",
+        "modifications": "6016×4016 → 960×641; перекодировано в JPEG.",
+        "caption": "Широкая ступень водопада Эраван падает в бирюзовую чашу между деревьями."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-052a9eecf89038cd"
+          }
+        },
+        "author": "Nina R",
+        "title": "Erawan National Park (49797936858).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Erawan_National_Park_(49797936858).jpg",
+        "credit": "Erawan National Park",
+        "modifications": "3873×2582 → 840×560; перекодировано в JPEG.",
+        "caption": "Сквозь стволы деревьев открывается вид на лесистую долину национального парка Эраван."
+      }
+    ],
+    "sourceURL": "https://thailand.go.th/public/visit-thailand-detail/from-peaks-to-phi-phi-five-national-parks-to-see-in-thailand"
+  },
+  {
+    "id": "th-cheow-lan",
+    "countryCode": "TH",
+    "name": "Озеро Чео Лан",
+    "region": "Сураттхани",
+    "description": "Водохранилище у плотины Ратчапрапха затопило долины между известняковыми скалами. По озеру ходят лодки.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 8.977596,
+    "longitude": 98.820295,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-d247f25c6b94d0c8"
+          }
+        },
+        "author": "Avenlarosa",
+        "title": "Rajjaprabha Dam Reservoir 05.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Rajjaprabha_Dam_Reservoir_05.jpg",
+        "credit": "Own work",
+        "modifications": "4032×3024 → 960×720; перекодировано в JPEG.",
+        "caption": "Над водой озера Чео Лан возвышаются отдельные известняковые скалы."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-66d8ab306cc1695e"
+          }
+        },
+        "author": "BerryJ",
+        "title": "1022 KhaoSokNationalPark 1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:1022_KhaoSokNationalPark_1.jpg",
+        "credit": "Own work",
+        "modifications": "4256×2832 → 960×639; перекодировано в JPEG.",
+        "caption": "Длинная лодка у травянистого берега Чео Лан на фоне гор и облаков."
+      }
+    ],
+    "sourceURL": "https://thai.tourismthailand.org/Attraction/เขื่อนรัชชประภา-เขื่อนเชี่ยวหลาน"
+  },
+  {
+    "id": "th-railay",
+    "countryCode": "TH",
+    "name": "Пляж Рейли-Уэст",
+    "region": "Краби",
+    "description": "Песчаная бухта на западной стороне полуострова Рейли окружена известняковыми скалами. К пляжу обычно добираются на лодке.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 8.011388,
+    "longitude": 98.837845,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-78465c4e5c887894"
+          }
+        },
+        "author": "Sergio Tittarini",
+        "title": "Rai Leh West (31575447142).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Rai_Leh_West_(31575447142).jpg",
+        "credit": "Rai Leh West",
+        "modifications": "2400×1802 → 960×721; перекодировано в JPEG.",
+        "caption": "Известняковая стена над заливом западного Рейли, у берега видны лодки."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4559484ac2088d90"
+          }
+        },
+        "author": "Nnthurber",
+        "title": "Limestone karst cliff and longtail boats at Railay West Beach Krabi.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Limestone_karst_cliff_and_longtail_boats_at_Railay_West_Beach_Krabi.jpg",
+        "credit": "Own work",
+        "modifications": "2961×3951 → 719×960; перекодировано в JPEG.",
+        "caption": "Длиннохвостые лодки у песчаного пляжа Рейли-Уэст под высокой скалой."
+      }
+    ],
+    "sourceURL": "https://www.thailandtourismdirectory.go.th/en/attraction/1805"
+  },
+  {
+    "id": "th-haew-suwat",
+    "countryCode": "TH",
+    "name": "Водопад Хэо Суват",
+    "region": "Накхонратчасима",
+    "description": "В национальном парке Кхао Яй поток падает с нависающего скального уступа в широкую чашу. Водопад окружён лесом.",
+    "categories": [
+      "nature"
+    ],
+    "tier": "discovery",
+    "latitude": 14.435833,
+    "longitude": 101.414722,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a1fd3432de07c66f"
+          }
+        },
+        "author": "Yakuzakorat",
+        "title": "Heo Suwat Waterfall, Khao Yai National Park.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Heo_Suwat_Waterfall,_Khao_Yai_National_Park.jpg",
+        "credit": "Own work",
+        "modifications": "4752×3168 → 900×600; перекодировано в JPEG.",
+        "caption": "Струя Хэо Суват падает с уступа в лесную чашу, вид сверху."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-43968819ae0124fa"
+          }
+        },
+        "author": "Chris huh",
+        "title": "Haeo Suwat waterfall.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Haeo_Suwat_waterfall.JPG",
+        "credit": "Own work",
+        "modifications": "3872×2592 → 960×643; перекодировано в JPEG.",
+        "caption": "Два потока воды падают рядом со скальной стеной Хэо Суват."
+      }
+    ],
+    "sourceURL": "https://khaoyainationalpark.com/en/plan-your-visit/place-to-go"
+  },
+  {
+    "id": "th-ban-chiang",
+    "countryCode": "TH",
+    "name": "Археологический комплекс Банчианг",
+    "region": "Удонтхани",
+    "description": "В Банчианге археологи обнаружили древние захоронения, керамику и следы обработки металла. Находки показывают в местном музее.",
+    "categories": [
+      "history",
+      "museumsAndArt"
+    ],
+    "tier": "mustSee",
+    "latitude": 17.40778,
+    "longitude": 103.23578,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-3f7cceb2639e0a53"
+          }
+        },
+        "author": "Mattes",
+        "title": "Ban Chiang National Museum - entrance.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ban_Chiang_National_Museum_-_entrance.JPG",
+        "credit": "Own work",
+        "modifications": "3072×2304 → 960×720; перекодировано в JPEG.",
+        "caption": "Вход в музей Банчианг с колоннами и большим керамическим сосудом."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-df98f3bb38d7d60c"
+          }
+        },
+        "author": "Kiwiodysee",
+        "title": "Ban Chiang Museum Ceramic Pot.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ban_Chiang_Museum_Ceramic_Pot.JPG",
+        "credit": "Own work",
+        "modifications": "1728×2592 → 800×1200; перекодировано в JPEG.",
+        "caption": "Глиняный сосуд с красно-коричневыми спиральными орнаментами в витрине музея."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-dd6d458ddc3f43db"
+          }
+        },
+        "author": "Kiwiodysee",
+        "title": "Ban Chiang Museum Excavation.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Ban_Chiang_Museum_Excavation.JPG",
+        "credit": "Own work",
+        "modifications": "2592×1728 → 960×640; перекодировано в JPEG.",
+        "caption": "На музейной экспозиции выставлены целые сосуды и фрагменты древней керамики."
+      }
+    ],
+    "sourceURL": "https://whc.unesco.org/en/list/575/"
+  },
+  {
+    "id": "th-sam-phan-bok",
+    "countryCode": "TH",
+    "name": "Сампханбок",
+    "region": "Убонратчатхани",
+    "description": "В межень Меконг обнажает каменное русло с округлыми углублениями, выточенными водой.",
+    "categories": [
+      "nature",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 15.793,
+    "longitude": 105.399,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-e623f97485304e85"
+          }
+        },
+        "author": "Charin ninsu",
+        "title": "สามพันโบก - panoramio (3).jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B9%82%E0%B8%9A%E0%B8%81_-_panoramio_(3).jpg",
+        "credit": "https://web.archive.org/web/20161102040555/http://www.panoramio.com/photo/115434085",
+        "modifications": "4592×3056 → 960×639; перекодировано в JPEG.",
+        "caption": "Вода Меконга заполняет углубление между плоскими каменными берегами."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-4af9d958f1191ae6"
+          }
+        },
+        "author": "Charin ninsu",
+        "title": "สามพันโบก - panoramio (1).jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B9%82%E0%B8%9A%E0%B8%81_-_panoramio_(1).jpg",
+        "credit": "https://web.archive.org/web/20161101053321/http://www.panoramio.com/photo/115434079",
+        "modifications": "4592×3056 → 960×639; перекодировано в JPEG.",
+        "caption": "Слои обнажившейся породы Сампханбока над каменным руслом."
+      }
+    ],
+    "sourceURL": "https://www.tourismthailand.org/Attraction/ban-song-khon-sam-phan-bok"
+  },
+  {
+    "id": "th-maeklong",
+    "countryCode": "TH",
+    "name": "Железнодорожный рынок Мэклонг",
+    "region": "Самутсонгкхрам",
+    "description": "Ряды с продуктами стоят вдоль действующих рельсов. Перед проходом поезда продавцы убирают товары и складывают навесы.",
+    "categories": [
+      "gastronomy",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 13.4076,
+    "longitude": 100.00046,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-6179f55cc04ac2e8"
+          }
+        },
+        "author": "Takeshi Aida",
+        "title": "Maeklong Railway Market (20241012a) (54222834865).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Maeklong_Railway_Market_(20241012a)_(54222834865).jpg",
+        "credit": "Maeklong Railway Market (20241012a)",
+        "modifications": "7859×5239 → 960×640; перекодировано в JPEG.",
+        "caption": "Зелёно-красный поезд идёт вплотную к торговым рядам Мэклонга."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-47744433b4b21a60"
+          }
+        },
+        "author": "Codas",
+        "title": "Maeklong Railway Market 04.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Maeklong_Railway_Market_04.jpg",
+        "credit": "Own work",
+        "modifications": "4032×3024 → 840×630; перекодировано в JPEG.",
+        "caption": "На прилавках рынка Мэклонг разложены рыба и морепродукты."
+      }
+    ],
+    "sourceURL": "https://www.tourismthailand.org/Attraction/mae-klong-railway-market-hoop-rom-market"
+  },
+  {
+    "id": "th-amphawa",
+    "countryCode": "TH",
+    "name": "Плавучий рынок Ампхава",
+    "region": "Самутсонгкхрам",
+    "description": "На берегах канала стоят деревянные торговые дома. Еду и морепродукты продают в прибрежных лавках и с лодок.",
+    "categories": [
+      "gastronomy",
+      "unusualPlaces"
+    ],
+    "tier": "discovery",
+    "latitude": 13.424332,
+    "longitude": 99.954519,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-1ade166f6e92ebe0"
+          }
+        },
+        "author": "Manop",
+        "title": "Amphawa Market.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Amphawa_Market.jpg",
+        "credit": "Own work",
+        "modifications": "604×453 → 960×720; перекодировано в JPEG.",
+        "caption": "Канал Ампхавы с лодками и рядами торговых домов вдоль воды."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-0038ea667b220612"
+          }
+        },
+        "author": "Rangan Datta Wiki",
+        "title": "Amphawa Floating Market 15.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Amphawa_Floating_Market_15.jpg",
+        "credit": "Own work",
+        "modifications": "4534×3003 → 960×636; перекодировано в JPEG.",
+        "caption": "Продавцы с открытыми лотками готовой еды под зелёными зонтами на рынке Ампхава."
+      }
+    ],
+    "sourceURL": "https://www.tourismthailand.org/Attraction/amphawa-floating-market"
+  },
+  {
+    "id": "th-jim-thompson",
+    "countryCode": "TH",
+    "name": "Дом-музей Джима Томпсона",
+    "region": "Бангкок",
+    "description": "Ансамбль традиционных деревянных домов был резиденцией предпринимателя, работавшего с тайским шёлком. Внутри представлена его коллекция искусства.",
+    "categories": [
+      "history",
+      "architecture",
+      "museumsAndArt"
+    ],
+    "tier": "discovery",
+    "latitude": 13.749167,
+    "longitude": 100.528333,
+    "photos": [
+      {
+        "source": {
+          "local": {
+            "name": "commons-a567aa3fae5b2cfa"
+          }
+        },
+        "author": "Don Ramey Logan",
+        "title": "Main House of Jim Thompson photo Don Ramey Logan.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+        "credit": "Own work\n\nPhotograph by Don Ramey Logan",
+        "modifications": "4800×3200 → 900×600; перекодировано в JPEG.",
+        "caption": "Дом Джима Томпсона с резным фронтоном и деревянной обшивкой в саду."
+      },
+      {
+        "source": {
+          "local": {
+            "name": "commons-c746384d1a16e1d2"
+          }
+        },
+        "author": "Deror_avi",
+        "title": "Jim Thompson House Bangkok P1110302.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "originalURL": "https://commons.wikimedia.org/wiki/File:Jim_Thompson_House_Bangkok_P1110302.JPG",
+        "credit": "Own work",
+        "modifications": "3000×4000 → 900×1200; перекодировано в JPEG.",
+        "caption": "Внутри дома-музея на фоне тёмных деревянных стен видны стол с фигурками и люстра."
+      }
+    ],
+    "sourceURL": "https://jimthompsonheritagequarter.com/service/jim-thompson-house-museum/"
   }
 ]

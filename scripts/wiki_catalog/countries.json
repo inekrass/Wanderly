@@ -28,5 +28,15 @@
     "wikivoyageLanguage": "en",
     "labelLanguages": ["ru", "en", "es"],
     "pages": ["Granada", "Barcelona/Eixample", "Madrid/Retiro", "Segovia", "Córdoba", "Santiago de Compostela", "Ponferrada", "Picos de Europa", "Lanzarote", "Tenerife", "Ordesa y Monte Perdido National Park", "Mérida", "Valencia", "Jerez de la Frontera", "Bilbao"]
+  },
+  "JP": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "ja"],
+    "pages": ["Tokyo/Asakusa", "Tokyo/Chuo", "Tokyo/Ueno", "Kyoto/Higashiyama", "Kyoto/South", "Miyajima", "Himeji", "Nara", "Shirakawa-go", "Fuji Five Lakes", "Yamanouchi", "Yakushima", "Aso", "Tottori"]
+  },
+  "TH": {
+    "wikivoyageLanguage": "en",
+    "labelLanguages": ["ru", "en", "th"],
+    "pages": ["Bangkok/Rattanakosin", "Bangkok/Siam Square", "Ayutthaya", "Sukhothai", "Chiang Mai", "Doi Inthanon National Park", "Kanchanaburi", "Khao Sok National Park", "Railay", "Khao Yai National Park", "Udon Thani", "Ubon Ratchathani", "Samut Songkhram", "Amphawa"]
   }
 }

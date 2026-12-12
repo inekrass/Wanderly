@@ -16,7 +16,13 @@ struct WanderlyTests {
         let attractions = try AttractionCatalog.load()
 
         let byCountry = Dictionary(grouping: attractions, by: \.countryCode)
-        #expect(byCountry.mapValues(\.count) == ["AM": 21, "GE": 18, "TR": 16, "IT": 15, "FR": 15, "ES": 15])
+        #expect(byCountry.mapValues(\.count) == [
+            "AM": 21, "GE": 18, "TR": 16, "IT": 15, "FR": 15, "ES": 15, "JP": 15, "TH": 15
+        ])
+        #expect(byCountry["JP"]?.flatMap(\.photos).count == 30)
+        #expect(byCountry["TH"]?.flatMap(\.photos).count == 32)
+        #expect(attractions.filter { ["JP", "TH"].contains($0.countryCode) }
+            .allSatisfy { (2...3).contains($0.photos.count) })
         #expect(Set(attractions.map(\.id)).count == attractions.count)
         let originalPlaces = [
             "am-garni-temple": "Храм Гарни",
@@ -114,7 +120,7 @@ struct WanderlyTests {
         #expect(courtyard.author == "Kolforn")
         #expect(courtyard.credit?.contains("Автор просит связаться с ним") == true)
         #expect(courtyard.license == "CC BY-SA 4.0")
-        #expect(catalog.flatMap(\.photos).count == 208)
+        #expect(catalog.flatMap(\.photos).count == 270)
         for photo in catalog.flatMap(\.photos) {
             let author = try #require(photo.author)
             #expect(!author.contains("@") && !author.contains("://") && !author.contains("\n"))
@@ -126,12 +132,13 @@ struct WanderlyTests {
     @Test func reviewedPhotosHaveBundledAssetsAndAttribution() throws {
         let catalog = try AttractionCatalog.load()
         let illustrated = catalog.filter { !$0.photos.isEmpty }
-        #expect(Set(illustrated.map(\.countryCode)) == ["AM", "GE", "TR", "IT", "FR", "ES"])
+        #expect(Set(illustrated.map(\.countryCode)) == ["AM", "GE", "TR", "IT", "FR", "ES", "JP", "TH"])
         var names: Set<String> = []
         var originals: Set<URL> = []
         for attraction in illustrated {
             #expect((1...3).contains(attraction.photos.count))
-            for photo in attraction.photos {
+            let isNewCountry = ["JP", "TH"].contains(attraction.countryCode)
+            for (index, photo) in attraction.photos.enumerated() {
                 guard case let .local(name) = photo.source else {
                     Issue.record("Expected a bundled photo for \(attraction.id)")
                     continue
@@ -140,10 +147,13 @@ struct WanderlyTests {
                 let image = try #require(UIImage(named: name))
                 let bitmap = try #require(image.cgImage)
                 #expect(max(bitmap.width, bitmap.height) <= 1200)
+                if isNewCountry && index == 0 {
+                    #expect(bitmap.width > bitmap.height)
+                }
                 #expect(photo.author?.isEmpty == false)
                 #expect(photo.title?.isEmpty == false)
                 #expect(photo.license?.isEmpty == false)
-                if ["TR", "IT", "FR", "ES"].contains(attraction.countryCode) {
+                if ["TR", "IT", "FR", "ES", "JP", "TH"].contains(attraction.countryCode) {
                     let caption = try #require(photo.caption)
                     #expect(caption.range(of: #"[А-Яа-яЁё]"#, options: .regularExpression) != nil)
                 }
