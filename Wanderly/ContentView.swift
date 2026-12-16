@@ -178,6 +178,7 @@ struct ContentView: View {
 private struct InterestsView: View {
     let country: Country
 
+    @Environment(\.colorScheme) private var colorScheme
     @State private var selectedInterests: Set<Interest> = []
     @State private var showsResults = false
     @State private var resultsSessionID = UUID()
@@ -187,38 +188,39 @@ private struct InterestsView: View {
     }
 
     var body: some View {
-        Form {
-            Section {
-                Text(country.name)
-                    .font(.headline)
-            } header: {
-                Text("Страна путешествия")
-            }
+        let colors = WanderlyStyle.Palette(colorScheme)
+        let canShowResults = !selectedInterests.isEmpty
 
-            Section {
-                ForEach(Interest.allCases) { interest in
-                    Toggle(isOn: Binding(
-                        get: { selectedInterests.contains(interest) },
-                        set: { isSelected in
-                            if isSelected {
-                                selectedInterests.insert(interest)
-                            } else {
-                                selectedInterests.remove(interest)
-                            }
-                        }
-                    )) {
-                        Text(interest.title)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                    .frame(minHeight: 44)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(country.name)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(colors.accent)
+
+                    Text("Что вам интересно?")
+                        .font(.largeTitle.weight(.bold))
+                        .foregroundStyle(colors.text)
+                        .accessibilityAddTraits(.isHeader)
+
+                    Text("Выберите одну или несколько категорий")
+                        .font(.subheadline)
+                        .foregroundStyle(colors.text.opacity(0.78))
                 }
-            } header: {
-                Text("Что вам интересно?")
-            } footer: {
-                Text("Выберите одну или несколько категорий. Выбор можно изменить в любой момент.")
+                .fixedSize(horizontal: false, vertical: true)
+
+                VStack(spacing: WanderlyStyle.rowSpacing) {
+                    ForEach(Interest.allCases) { interest in
+                        interestRow(interest, colors: colors)
+                    }
+                }
             }
+            .frame(maxWidth: 600, alignment: .leading)
+            .padding(.horizontal, WanderlyStyle.pagePadding)
+            .padding(.vertical, 24)
+            .frame(maxWidth: .infinity)
         }
-        .safeAreaInset(edge: .bottom) {
+        .safeAreaInset(edge: .bottom, spacing: 0) {
             Button {
                 resultsSessionID = UUID()
                 showsResults = true
@@ -226,21 +228,95 @@ private struct InterestsView: View {
                 Text("Подобрать места")
                     .font(.headline)
                     .multilineTextAlignment(.center)
-                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 14)
+                    .frame(maxWidth: .infinity, minHeight: 52)
+                    .foregroundStyle(canShowResults ? WanderlyStyle.background : colors.text.opacity(0.65))
+                    .background(
+                        canShowResults ? colors.accent : colors.accent.opacity(0.10),
+                        in: .rect(cornerRadius: WanderlyStyle.cornerRadius)
+                    )
+                    .contentShape(Rectangle())
             }
-            .buttonStyle(.borderedProminent)
-            .disabled(selectedInterests.isEmpty)
-            .accessibilityHint(selectedInterests.isEmpty
-                ? "Сначала выберите хотя бы одну категорию"
-                : "Открывает результаты с выбранными страной и категориями")
-            .padding()
-            .background(.bar)
+            .buttonStyle(.plain)
+            .disabled(!canShowResults)
+            .accessibilityHint(canShowResults
+                ? "Открывает результаты с выбранными страной и категориями"
+                : "Сначала выберите хотя бы одну категорию")
+            .frame(maxWidth: 600)
+            .padding(.horizontal, WanderlyStyle.pagePadding)
+            .padding(.vertical, 12)
+            .frame(maxWidth: .infinity)
+            .background(WanderlyStyle.background)
         }
+        .background(WanderlyStyle.background.ignoresSafeArea())
         .navigationTitle("Ваши интересы")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(WanderlyStyle.background, for: .navigationBar)
+        .toolbarBackgroundVisibility(.visible, for: .navigationBar)
         .navigationDestination(isPresented: $showsResults) {
             ResultsView(country: country, interests: orderedSelection)
                 .id(resultsSessionID)
+        }
+    }
+
+    private func interestRow(_ interest: Interest, colors: WanderlyStyle.Palette) -> some View {
+        let isSelected = selectedInterests.contains(interest)
+
+        return Button {
+            if isSelected {
+                selectedInterests.remove(interest)
+            } else {
+                selectedInterests.insert(interest)
+            }
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: symbol(for: interest))
+                    .frame(width: 30)
+                    .foregroundStyle(colors.accent)
+                    .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                    .accessibilityHidden(true)
+
+                Text(interest.title)
+                    .font(.headline)
+                    .foregroundStyle(colors.text)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
+                Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
+                    .foregroundStyle(isSelected ? colors.accent : colors.secondary)
+                    .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                    .accessibilityHidden(true)
+            }
+            .padding(.horizontal, 14)
+            .padding(.vertical, 12)
+            .frame(minHeight: 56)
+            .background {
+                let shape = RoundedRectangle(cornerRadius: WanderlyStyle.cornerRadius)
+                shape.fill(colors.card)
+                    .overlay {
+                        if isSelected {
+                            shape.fill(colors.accent.opacity(0.12))
+                        }
+                    }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(interest.title)
+        .accessibilityValue(isSelected ? "Выбрано" : "Не выбрано")
+        .accessibilityIdentifier("interest-\(interest.id)")
+    }
+
+    private func symbol(for interest: Interest) -> String {
+        switch interest {
+        case .history: "clock.arrow.circlepath"
+        case .architecture: "building.columns"
+        case .nature: "leaf"
+        case .museumsAndArt: "paintpalette"
+        case .gastronomy: "fork.knife"
+        case .unusualPlaces: "sparkles"
         }
     }
 }

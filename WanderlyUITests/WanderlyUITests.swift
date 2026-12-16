@@ -39,13 +39,25 @@ final class WanderlyUITests: XCTestCase {
         app.launch()
         app.buttons["Армения"].tap()
 
-        let gastronomy = app.switches["Гастрономия"]
+        let gastronomy = app.buttons["interest-gastronomy"]
         XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
-        // SwiftUI exposes the whole row as a switch with the actual control nested inside it.
-        gastronomy.switches.firstMatch.tap()
-        XCTAssertEqual(gastronomy.value as? String, "1")
-        XCTAssertTrue(app.buttons["Подобрать места"].isEnabled)
-        app.buttons["Подобрать места"].tap()
+        let submit = app.buttons["Подобрать места"]
+        let history = app.buttons["interest-history"]
+        XCTAssertFalse(submit.isEnabled)
+        history.tap()
+        XCTAssertEqual(history.value as? String, "Выбрано")
+        XCTAssertTrue(submit.isEnabled)
+        history.tap()
+        XCTAssertEqual(history.value as? String, "Не выбрано")
+        XCTAssertFalse(submit.isEnabled)
+
+        history.tap()
+        gastronomy.tap()
+        XCTAssertEqual(history.value as? String, "Выбрано")
+        XCTAssertEqual(gastronomy.value as? String, "Выбрано")
+        history.tap()
+        XCTAssertTrue(submit.isEnabled)
+        submit.tap()
 
         let cave = app.descendants(matching: .any).matching(identifier: "recommendation-am-areni-1-cave").firstMatch
         XCTAssertTrue(cave.waitForExistence(timeout: 5))
@@ -79,7 +91,7 @@ final class WanderlyUITests: XCTestCase {
 
         app.navigationBars.buttons.element(boundBy: 0).tap()
         XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
-        XCTAssertEqual(gastronomy.value as? String, "1")
+        XCTAssertEqual(gastronomy.value as? String, "Выбрано")
         app.buttons["Подобрать места"].tap()
         XCTAssertTrue(cave.waitForExistence(timeout: 5))
         XCTAssertTrue(more.isEnabled)
@@ -126,9 +138,9 @@ final class WanderlyUITests: XCTestCase {
         XCTAssertTrue(app.buttons["Грузия"].isEnabled)
         app.buttons["Грузия"].tap()
 
-        let gastronomy = app.switches["Гастрономия"]
+        let gastronomy = app.buttons["interest-gastronomy"]
         XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
-        gastronomy.switches.firstMatch.tap()
+        gastronomy.tap()
         app.buttons["Подобрать места"].tap()
 
         let tunnel = app.descendants(matching: .any).matching(identifier: "recommendation-ge-kvareli-wine-cave").firstMatch
@@ -145,9 +157,9 @@ final class WanderlyUITests: XCTestCase {
         app.launch()
         app.buttons["Испания"].tap()
 
-        let history = app.switches["История"]
+        let history = app.buttons["interest-history"]
         XCTAssertTrue(history.waitForExistence(timeout: 5))
-        history.switches.firstMatch.tap()
+        history.tap()
         app.buttons["Подобрать места"].tap()
 
         let alhambra = app.descendants(matching: .any)
