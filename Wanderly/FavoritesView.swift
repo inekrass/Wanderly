@@ -8,6 +8,8 @@ struct FavoritesView: View {
     }
 
     @Environment(FavoritesStore.self) private var favorites
+    @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var catalog: Result<[Attraction], Error>?
 
     static func sections(in catalog: [Attraction], savedIDs: Set<String>) -> [CountrySection] {
@@ -23,30 +25,38 @@ struct FavoritesView: View {
     }
 
     var body: some View {
+        let colors = WanderlyStyle.Palette(colorScheme)
+
         Group {
             if favorites.ids.isEmpty {
-                emptyList
+                emptyList(colors)
             } else if let catalog {
                 switch catalog {
                 case .success(let attractions):
                     let sections = Self.sections(in: attractions, savedIDs: favorites.ids)
                     if sections.isEmpty {
-                        emptyList
+                        emptyList(colors)
                     } else {
                         List {
                             ForEach(sections) { section in
                                 Section {
                                     ForEach(section.attractions) { attraction in
-                                        favoriteRow(attraction)
+                                        favoriteRow(attraction, colors: colors)
                                     }
                                 } header: {
                                     Text("\(section.name) · \(section.attractions.count)")
+                                        .font(.headline)
+                                        .foregroundStyle(colors.text)
                                         .textCase(nil)
                                         .accessibilityLabel("\(section.name), сохранено мест: \(section.attractions.count)")
+                                        .accessibilityIdentifier("favorites-country-\(section.id)")
                                         .accessibilityAddTraits(.isHeader)
                                 }
+                                .listSectionSeparator(.hidden)
                             }
                         }
+                        .listStyle(.plain)
+                        .scrollContentBackground(.hidden)
                     }
                 case .failure:
                     ContentUnavailableView {
@@ -61,8 +71,11 @@ struct FavoritesView: View {
                 ProgressView("Загружаем места…")
             }
         }
+        .background(WanderlyStyle.background.ignoresSafeArea())
         .navigationTitle("Избранное")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(WanderlyStyle.background, for: .navigationBar)
+        .toolbarBackgroundVisibility(.visible, for: .navigationBar)
         .task {
             if catalog == nil {
                 loadCatalog()
@@ -70,21 +83,50 @@ struct FavoritesView: View {
         }
     }
 
-    private func favoriteRow(_ attraction: Attraction) -> some View {
-        NavigationLink {
+    private func favoriteRow(_ attraction: Attraction, colors: WanderlyStyle.Palette) -> some View {
+        let layout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8))
+            : AnyLayout(HStackLayout(spacing: 12))
+        let shape = RoundedRectangle(cornerRadius: WanderlyStyle.cornerRadius + 4)
+
+        return NavigationLink {
             AttractionDetailView(attraction: attraction)
         } label: {
-            HStack(alignment: .top, spacing: 12) {
-                AttractionThumbnail(attraction: attraction)
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(attraction.name)
-                        .font(.headline)
-                    Text(attraction.region)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+            layout {
+                AttractionThumbnail(attraction: attraction, colors: colors)
+
+                HStack(spacing: 8) {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(attraction.name)
+                            .font(.headline)
+                            .foregroundStyle(colors.text)
+                        Text(attraction.region)
+                            .font(.subheadline)
+                            .foregroundStyle(colors.text.opacity(0.75))
+                    }
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
+                    Image(systemName: "chevron.right")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(colors.accent)
+                        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                        .accessibilityHidden(true)
                 }
             }
+            .padding(8)
+            .padding(.trailing, 4)
+            .background(colors.card, in: shape)
+            .contentShape(shape)
+            .accessibilityElement(children: .combine)
         }
+        .buttonStyle(.plain)
+        .navigationLinkIndicatorVisibility(.hidden)
+        .accessibilityIdentifier("favorite-\(attraction.id)")
+        .listRowInsets(EdgeInsets(top: WanderlyStyle.rowSpacing / 2, leading: WanderlyStyle.pagePadding,
+                                 bottom: WanderlyStyle.rowSpacing / 2, trailing: WanderlyStyle.pagePadding))
+        .listRowSeparator(.hidden)
+        .listRowBackground(Color.clear)
         .swipeActions {
             Button(role: .destructive) {
                 favorites.remove(attraction.id)
@@ -94,9 +136,29 @@ struct FavoritesView: View {
         }
     }
 
-    private var emptyList: some View {
-        ContentUnavailableView("Нет сохранённых мест", systemImage: "heart",
-                               description: Text("Откройте карточку места и добавьте его в избранное."))
+    private func emptyList(_ colors: WanderlyStyle.Palette) -> some View {
+        ScrollView {
+            VStack(spacing: WanderlyStyle.rowSpacing) {
+                Image(systemName: "heart")
+                    .font(.largeTitle)
+                    .foregroundStyle(colors.accent)
+                    .accessibilityHidden(true)
+
+                Text("Избранное пока пусто")
+                    .font(.title2.weight(.bold))
+                    .foregroundStyle(colors.text)
+                    .accessibilityAddTraits(.isHeader)
+
+                Text("Сохраняйте понравившиеся места, чтобы вернуться к ним позже")
+                    .foregroundStyle(colors.text.opacity(0.75))
+            }
+            .multilineTextAlignment(.center)
+            .frame(maxWidth: 480)
+            .padding(WanderlyStyle.pagePadding)
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 32)
+        }
+        .defaultScrollAnchor(.center, for: .alignment)
     }
 
     private func loadCatalog() {

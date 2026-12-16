@@ -179,6 +179,75 @@ final class WanderlyUITests: XCTestCase {
     }
 
     @MainActor
+    func testFavoritesPersistAndUpdateSectionsAfterBothRemovalActions() {
+        let app = XCUIApplication()
+        app.launch()
+        let openFavorites = app.buttons["open-favorites"]
+        openFavorites.tap()
+        let empty = app.staticTexts["Избранное пока пусто"]
+        XCTAssertTrue(empty.waitForExistence(timeout: 5))
+        app.navigationBars.buttons.firstMatch.tap()
+
+        savePlace("am-wine-history-museum", in: "Армения", nextBatch: true, app: app)
+        savePlace("ge-kvareli-wine-cave", in: "Грузия", app: app)
+
+        app.terminate()
+        app.launch()
+        openFavorites.tap()
+
+        let armenia = app.staticTexts["favorites-country-AM"]
+        let georgia = app.staticTexts["favorites-country-GE"]
+        XCTAssertTrue(armenia.waitForExistence(timeout: 5))
+        XCTAssertEqual(armenia.label, "Армения, сохранено мест: 1")
+        XCTAssertEqual(georgia.label, "Грузия, сохранено мест: 1")
+        let museum = app.buttons["favorite-am-wine-history-museum"]
+        let winery = app.buttons["favorite-ge-kvareli-wine-cave"]
+        XCTAssertTrue(museum.label.contains("Фотографии пока нет"))
+        XCTAssertTrue(winery.exists)
+
+        let start = winery.coordinate(withNormalizedOffset: CGVector(dx: 0.85, dy: 0.5))
+        let end = winery.coordinate(withNormalizedOffset: CGVector(dx: 0.48, dy: 0.5))
+        start.press(forDuration: 0.05, thenDragTo: end)
+        app.buttons["Удалить"].tap()
+        XCTAssertTrue(georgia.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(museum.exists)
+
+        museum.tap()
+        XCTAssertTrue(app.navigationBars["Достопримечательность"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Музей истории вина Армении"].exists)
+        let heart = app.buttons["toggle-favorite"]
+        XCTAssertEqual(heart.label, "Удалить из избранного")
+        heart.tap()
+        XCTAssertEqual(heart.label, "Добавить в избранное")
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(empty.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Сохраняйте понравившиеся места, чтобы вернуться к ним позже"].exists)
+        XCTAssertFalse(armenia.exists)
+    }
+
+    @MainActor
+    private func savePlace(_ id: String, in country: String, nextBatch: Bool = false, app: XCUIApplication) {
+        app.buttons[country].tap()
+        let gastronomy = app.buttons["interest-gastronomy"]
+        XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
+        gastronomy.tap()
+        app.buttons["Подобрать места"].tap()
+        if nextBatch {
+            app.buttons["generate-more"].tap()
+        }
+        let place = app.buttons["recommendation-\(id)"]
+        XCTAssertTrue(place.waitForExistence(timeout: 5))
+        for _ in 0..<2 where !place.isHittable { app.scrollViews["recommendations-list"].swipeUp() }
+        place.tap()
+        let heart = app.buttons["toggle-favorite"]
+        XCTAssertTrue(heart.waitForExistence(timeout: 5))
+        XCTAssertEqual(heart.label, "Добавить в избранное")
+        heart.tap()
+        XCTAssertEqual(heart.label, "Удалить из избранного")
+        for _ in 0..<3 { app.navigationBars.buttons.firstMatch.tap() }
+    }
+
+    @MainActor
     func testGeorgiaIsAvailableAndShowsGeorgianRecommendations() throws {
         let app = XCUIApplication()
         app.launch()

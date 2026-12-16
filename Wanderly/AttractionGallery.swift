@@ -23,14 +23,24 @@ struct CroppedPhoto: View {
 
 struct AttractionThumbnail: View {
     let attraction: Attraction
+    let colors: WanderlyStyle.Palette
 
     var body: some View {
-        if let photo = attraction.photos.first, let image = photo.localImage {
-            CroppedPhoto(image: image)
-                .frame(width: 76, height: 62)
-                .clipShape(.rect(cornerRadius: 10))
-                .accessibilityHidden(true)
+        Group {
+            if let image = attraction.photos.first?.localImage {
+                CroppedPhoto(image: image)
+                    .accessibilityHidden(true)
+            } else {
+                Image(systemName: "photo")
+                    .foregroundStyle(colors.accent)
+                    .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(colors.accent.opacity(0.10))
+                    .accessibilityLabel("Фотографии пока нет")
+            }
         }
+        .frame(width: 96, height: 64)
+        .clipShape(.rect(cornerRadius: WanderlyStyle.cornerRadius))
     }
 }
 
