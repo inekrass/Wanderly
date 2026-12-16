@@ -325,102 +325,210 @@ private struct ResultsView: View {
     let country: Country
     let interests: [Interest]
 
+    @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var engine: RecommendationEngine?
     @State private var recommendations: [Attraction] = []
     @State private var loadingError: String?
+    private let topID = "recommendations-top"
 
     var body: some View {
-        List {
-            Section("Ваши предпочтения") {
-                Text(country.name)
-                    .font(.headline)
-                Text(interests.map(\.title).joined(separator: ", "))
-                    .foregroundStyle(.secondary)
-            }
+        let colors = WanderlyStyle.Palette(colorScheme)
 
-            if let loadingError {
-                ContentUnavailableView {
-                    Label("Не удалось загрузить места", systemImage: "exclamationmark.triangle")
-                } description: {
-                    Text(loadingError)
-                } actions: {
-                    Button("Повторить") { loadCatalog() }
-                }
-            } else if let engine {
-                if recommendations.isEmpty {
-                    ContentUnavailableView {
-                        Label(engine.hasMatches ? "Все места показаны" : "Нет подходящих мест",
-                              systemImage: engine.hasMatches ? "checkmark.circle" : "magnifyingglass")
-                    } description: {
-                        Text(engine.hasMatches
-                             ? "Вы посмотрели все места для выбранных интересов. Вернитесь назад, чтобы начать новый подбор."
-                             : "Для выбранной страны и интересов пока нет мест. Вернитесь назад и измените интересы.")
+        ScrollViewReader { scroll in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 24) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(country.name)
+                            .font(.largeTitle.weight(.bold))
+                            .foregroundStyle(colors.text)
+                            .accessibilityAddTraits(.isHeader)
+
+                        Text(interests.map(\.title).joined(separator: ", "))
+                            .font(.subheadline)
+                            .foregroundStyle(colors.accent)
+                            .accessibilityLabel("Выбранные интересы: \(interests.map(\.title).joined(separator: ", "))")
                     }
-                } else {
-                    Section("Подобрано для вас") {
-                        ForEach(recommendations) { attraction in
-                            NavigationLink {
-                                AttractionDetailView(attraction: attraction)
-                            } label: {
-                                HStack(alignment: .top, spacing: 12) {
-                                    AttractionThumbnail(attraction: attraction)
-                                    VStack(alignment: .leading, spacing: 8) {
-                                        Text(attraction.name)
-                                            .font(.headline)
-                                            .accessibilityAddTraits(.isHeader)
-                                        Text(attraction.region)
-                                            .font(.subheadline)
-                                            .foregroundStyle(.secondary)
-                                        Text(attraction.description)
-                                        Text("Совпадает: \(matchingInterests(for: attraction))")
-                                            .font(.subheadline)
-                                            .foregroundStyle(.secondary)
-                                    }
-                                }
-                                .padding(.vertical, 8)
-                                .accessibilityElement(children: .combine)
-                            }
-                            .accessibilityIdentifier("recommendation-\(attraction.id)")
-                        }
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, 24)
+                    .id(topID)
+
+                    if dynamicTypeSize.isAccessibilitySize, engine?.hasMore == false, !recommendations.isEmpty {
+                        exhaustionMessage(colors)
                     }
+
+                    results(colors)
                 }
-            } else {
-                ProgressView("Загружаем места…")
+                .frame(maxWidth: 600, alignment: .leading)
+                .padding(.horizontal, WanderlyStyle.pagePadding)
+                .padding(.bottom, 24)
+                .frame(maxWidth: .infinity)
             }
-        }
-        .safeAreaInset(edge: .bottom) {
-            if let engine {
-                VStack(spacing: 12) {
-                    if !engine.hasMore && !recommendations.isEmpty {
-                        Text("Все подходящие места показаны. Для нового подбора вернитесь к интересам.")
-                            .font(.footnote)
-                            .foregroundStyle(.secondary)
-                            .accessibilityIdentifier("catalog-exhausted")
-                    }
-                    Button {
+            .accessibilityIdentifier("recommendations-list")
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if let engine {
+                    nextBatchBar(colors, hasMore: engine.hasMore) {
                         generateMore()
-                    } label: {
-                        Text("Сгенерировать ещё")
-                            .font(.headline)
-                            .multilineTextAlignment(.center)
-                            .frame(maxWidth: .infinity, minHeight: 44)
+                        scroll.scrollTo(topID, anchor: .top)
                     }
-                    .buttonStyle(.borderedProminent)
-                    .disabled(!engine.hasMore)
-                    .accessibilityIdentifier("generate-more")
-                    .accessibilityHint("Заменяет подборку новыми местами без повторов")
                 }
-                .padding()
-                .background(.bar)
             }
         }
+        .background(WanderlyStyle.background.ignoresSafeArea())
         .navigationTitle("Рекомендации")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(WanderlyStyle.background, for: .navigationBar)
+        .toolbarBackgroundVisibility(.visible, for: .navigationBar)
         .task {
             if engine == nil && loadingError == nil {
                 loadCatalog()
             }
         }
+    }
+
+    @ViewBuilder
+    private func results(_ colors: WanderlyStyle.Palette) -> some View {
+        if let loadingError {
+            ContentUnavailableView {
+                Label("Не удалось загрузить места", systemImage: "exclamationmark.triangle")
+            } description: {
+                Text(loadingError)
+            } actions: {
+                Button("Повторить") { loadCatalog() }
+            }
+        } else if let engine {
+            if recommendations.isEmpty {
+                ContentUnavailableView {
+                    Label(engine.hasMatches ? "Все места показаны" : "Нет подходящих мест",
+                          systemImage: engine.hasMatches ? "checkmark.circle" : "magnifyingglass")
+                } description: {
+                    Text(engine.hasMatches
+                         ? "Вы посмотрели все места для выбранных интересов. Вернитесь назад, чтобы начать новый подбор."
+                         : "Для выбранной страны и интересов пока нет мест. Вернитесь назад и измените интересы.")
+                }
+            } else {
+                VStack(spacing: WanderlyStyle.rowSpacing) {
+                    ForEach(recommendations) { attraction in
+                        NavigationLink {
+                            AttractionDetailView(attraction: attraction)
+                        } label: {
+                            recommendationCard(attraction, colors: colors)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("recommendation-\(attraction.id)")
+                    }
+                }
+            }
+        } else {
+            ProgressView("Загружаем места…")
+        }
+    }
+
+    private func recommendationCard(_ attraction: Attraction, colors: WanderlyStyle.Palette) -> some View {
+        let shape = RoundedRectangle(cornerRadius: WanderlyStyle.cornerRadius + 4)
+
+        return VStack(alignment: .leading, spacing: 0) {
+            Group {
+                if let image = attraction.photos.first?.localImage {
+                    CroppedPhoto(image: image)
+                        .accessibilityHidden(true)
+                } else {
+                    VStack(spacing: 6) {
+                        Image(systemName: "photo")
+                            .font(.title3)
+                            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                            .accessibilityHidden(true)
+                        Text("Фотографии пока нет")
+                    }
+                    .font(.subheadline)
+                    .foregroundStyle(colors.accent)
+                    .multilineTextAlignment(.center)
+                    .padding(12)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(colors.accent.opacity(0.10))
+                }
+            }
+            .aspectRatio(16.0 / 9.0, contentMode: .fit)
+
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(alignment: .firstTextBaseline, spacing: 12) {
+                    Text(attraction.name)
+                        .font(.title3.weight(.semibold))
+                        .frame(maxWidth: .infinity, alignment: .leading)
+
+                    Image(systemName: "chevron.right")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(colors.accent)
+                        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                        .accessibilityHidden(true)
+                }
+
+                Text(attraction.region)
+                    .font(.subheadline)
+                    .foregroundStyle(colors.text.opacity(0.75))
+
+                Text(attraction.description)
+                    .font(.body)
+                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 3)
+
+                Text("Совпадает: \(matchingInterests(for: attraction))")
+                    .font(.footnote.weight(.medium))
+                    .foregroundStyle(colors.accent)
+            }
+            .foregroundStyle(colors.text)
+            .fixedSize(horizontal: false, vertical: true)
+            .padding(16)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(colors.card)
+        .clipShape(shape)
+        .contentShape(shape)
+        .accessibilityElement(children: .combine)
+    }
+
+    private func nextBatchBar(
+        _ colors: WanderlyStyle.Palette,
+        hasMore: Bool,
+        action: @escaping () -> Void
+    ) -> some View {
+        VStack(spacing: 8) {
+            if !dynamicTypeSize.isAccessibilitySize && !hasMore && !recommendations.isEmpty {
+                exhaustionMessage(colors)
+            }
+
+            Button(action: action) {
+                Text("Следующая подборка")
+                    .font(.headline)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 14)
+                    .frame(maxWidth: .infinity, minHeight: 52)
+                    .foregroundStyle(hasMore ? WanderlyStyle.background : colors.text.opacity(0.65))
+                    .background(
+                        hasMore ? colors.accent : colors.accent.opacity(0.10),
+                        in: .rect(cornerRadius: WanderlyStyle.cornerRadius)
+                    )
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .disabled(!hasMore)
+            .accessibilityIdentifier("generate-more")
+            .accessibilityHint("Заменяет подборку новыми местами без повторов")
+        }
+        .frame(maxWidth: 600)
+        .padding(.horizontal, WanderlyStyle.pagePadding)
+        .padding(.vertical, 12)
+        .frame(maxWidth: .infinity)
+        .background(WanderlyStyle.background)
+    }
+
+    private func exhaustionMessage(_ colors: WanderlyStyle.Palette) -> some View {
+        Text("Все подходящие места показаны. Для нового подбора вернитесь к интересам.")
+            .font(.footnote)
+            .foregroundStyle(colors.text.opacity(0.75))
+            .multilineTextAlignment(.center)
+            .accessibilityIdentifier("catalog-exhausted")
     }
 
     private func matchingInterests(for attraction: Attraction) -> String {

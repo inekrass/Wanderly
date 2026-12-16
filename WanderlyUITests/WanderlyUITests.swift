@@ -80,10 +80,14 @@ final class WanderlyUITests: XCTestCase {
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
         let more = app.buttons["generate-more"]
+        XCTAssertTrue(cave.waitForExistence(timeout: 5))
+        XCTAssertEqual(more.label, "Следующая подборка")
         XCTAssertTrue(more.isEnabled)
         more.tap()
 
-        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "recommendation-am-wine-history-museum").firstMatch.waitForExistence(timeout: 5))
+        let museum = app.buttons["recommendation-am-wine-history-museum"]
+        XCTAssertTrue(museum.waitForExistence(timeout: 5))
+        XCTAssertTrue(museum.label.contains("Фотографии пока нет"))
         XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "recommendation-am-hin-areni-winery").firstMatch.exists)
         XCTAssertFalse(cave.exists)
         XCTAssertTrue(app.staticTexts["catalog-exhausted"].exists)
@@ -95,6 +99,33 @@ final class WanderlyUITests: XCTestCase {
         app.buttons["Подобрать места"].tap()
         XCTAssertTrue(cave.waitForExistence(timeout: 5))
         XCTAssertTrue(more.isEnabled)
+    }
+
+    @MainActor
+    func testNextBatchReturnsToTopOfRecommendations() {
+        let app = XCUIApplication()
+        app.launch()
+        app.buttons["Армения"].tap()
+        let history = app.buttons["interest-history"]
+        XCTAssertTrue(history.waitForExistence(timeout: 5))
+        history.tap()
+        app.buttons["Подобрать места"].tap()
+
+        let results = app.scrollViews["recommendations-list"]
+        let country = results.staticTexts["Армения"]
+        XCTAssertTrue(country.waitForExistence(timeout: 5))
+        let startY = country.frame.minY
+        results.swipeUp()
+        XCTAssertLessThan(country.frame.minY, startY - 40)
+
+        let next = app.buttons["generate-more"]
+        XCTAssertTrue(next.isHittable)
+        next.tap()
+        let returnedToTop = XCTNSPredicateExpectation(
+            predicate: NSPredicate { _, _ in abs(country.frame.minY - startY) < 8 },
+            object: nil
+        )
+        XCTAssertEqual(XCTWaiter.wait(for: [returnedToTop], timeout: 5), .completed)
     }
 
     @MainActor
