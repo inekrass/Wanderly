@@ -17,6 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 COURSEWORK = Path("coursework-local")
 CATALOG = Path("Wanderly/attractions.json")
 ASSETS = Path("Wanderly/Assets.xcassets")
+BRAND_IMAGES = {
+    ASSETS / "AppIcon.appiconset/AppIcon.png",
+    ASSETS / "WanderlyMark.imageset/WanderlyMark.png",
+}
 SKIP_DIRS = {".git", ".cache", "__pycache__", "cache", "caches", "deriveddata", "xcuserdata",
              ".build", "build", "dist", ".venv"}
 SECRET_NAME = re.compile(r"(?:^|[._-])(?:secrets?|credentials?|tokens?|api[_-]?keys?)(?:[._-]|$)", re.I)
@@ -74,6 +78,7 @@ def archive_files(review):
         if (
             top in {"Wanderly", "WanderlyTests", "WanderlyUITests"} and path.suffix == ".swift"
             or path == Path("Wanderly/Info.plist")
+            or path in BRAND_IMAGES
             or top == "Wanderly.xcodeproj" and path.suffix in XCODE_SUFFIXES
             or top == "scripts" and path.suffix in PYTHON_SUFFIXES
             or ASSETS in path.parents and path.name == "Contents.json"
@@ -198,7 +203,8 @@ def create_archive(destination, review):
                 if any((ROOT / part).is_symlink() for part in (path, *path.parents)):
                     raise ValueError(f"Символическая ссылка в составе архива: {path}")
                 data = full_path.read_bytes()
-                if not CONTACT_SHEET.fullmatch(path.name) and SECRET_VALUE.search(data.decode("utf-8")):
+                is_image = path in BRAND_IMAGES or CONTACT_SHEET.fullmatch(path.name)
+                if not is_image and SECRET_VALUE.search(data.decode("utf-8")):
                     raise ValueError(f"Обнаружено значение, похожее на секрет: {path}")
                 name = unicodedata.normalize("NFC", path.as_posix())
                 archive.writestr(f"Wanderly/{name}", data)

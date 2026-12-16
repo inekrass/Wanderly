@@ -205,10 +205,11 @@ final class WanderlyUITests: XCTestCase {
         XCTAssertTrue(museum.label.contains("Фотографии пока нет"))
         XCTAssertTrue(winery.exists)
 
-        let start = winery.coordinate(withNormalizedOffset: CGVector(dx: 0.85, dy: 0.5))
-        let end = winery.coordinate(withNormalizedOffset: CGVector(dx: 0.48, dy: 0.5))
-        start.press(forDuration: 0.05, thenDragTo: end)
-        app.buttons["Удалить"].tap()
+        winery.swipeLeft()
+        let delete = app.buttons["Удалить"]
+        if delete.waitForExistence(timeout: 2) {
+            delete.tap()
+        }
         XCTAssertTrue(georgia.waitForNonExistence(timeout: 5))
         XCTAssertTrue(museum.exists)
 

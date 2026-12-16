@@ -81,7 +81,16 @@ struct ContentView: View {
 
     private func header(_ colors: WanderlyStyle.Palette) -> some View {
         HStack(spacing: 12) {
-            Label("Wanderly", systemImage: "location.north.circle")
+            Label {
+                Text("Wanderly")
+            } icon: {
+                Image("WanderlyMark")
+                    .renderingMode(.template)
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 24, height: 24)
+                    .accessibilityHidden(true)
+            }
                 .font(.title3.weight(.semibold))
                 .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
                 .accessibilityAddTraits(.isHeader)
