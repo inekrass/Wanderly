@@ -7,7 +7,7 @@ extension Attraction.Photo {
     }
 }
 
-private struct CroppedPhoto: View {
+struct CroppedPhoto: View {
     let image: UIImage
 
     var body: some View {
@@ -82,7 +82,7 @@ struct AttractionGallery: View {
         }
         .sheet(isPresented: $showsPhotoCredits) {
             if photos.indices.contains(selectedIndex) {
-                photoCredits(photos[selectedIndex])
+                PhotoCreditsView(photo: photos[selectedIndex])
             }
         }
     }
@@ -125,8 +125,13 @@ struct AttractionGallery: View {
         .font(.footnote)
         .buttonStyle(.borderless)
     }
+}
 
-    private func photoCredits(_ photo: Attraction.Photo) -> some View {
+struct PhotoCreditsView: View {
+    @Environment(\.dismiss) private var dismiss
+    let photo: Attraction.Photo
+
+    var body: some View {
         NavigationStack {
             List {
                 if let title = photo.title { Text(title) }
@@ -148,14 +153,14 @@ struct AttractionGallery: View {
                         Text(modifications)
                             .accessibilityIdentifier("photo-modifications")
                     }
-                    Text("В галерее и миниатюрах отображается кадрированный вид.")
+                    Text("В приложении отображается кадрированный вид.")
                 }
             }
             .navigationTitle("Атрибуция фото")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("Готово") { showsPhotoCredits = false }
+                    Button("Готово") { dismiss() }
                 }
             }
         }

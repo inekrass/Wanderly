@@ -73,6 +73,7 @@ def archive_files(review):
         top = path.parts[0]
         if (
             top in {"Wanderly", "WanderlyTests", "WanderlyUITests"} and path.suffix == ".swift"
+            or path == Path("Wanderly/Info.plist")
             or top == "Wanderly.xcodeproj" and path.suffix in XCODE_SUFFIXES
             or top == "scripts" and path.suffix in PYTHON_SUFFIXES
             or ASSETS in path.parents and path.name == "Contents.json"

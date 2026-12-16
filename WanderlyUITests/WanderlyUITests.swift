@@ -86,6 +86,33 @@ final class WanderlyUITests: XCTestCase {
     }
 
     @MainActor
+    func testHomeScrollsAndOpensCountryFavoritesAndPhotoCredits() {
+        let app = XCUIApplication()
+        app.launch()
+
+        XCTAssertTrue(app.staticTexts["Куда поедем?"].waitForExistence(timeout: 5))
+        let credits = app.buttons["country-photo-credits-AM"]
+        XCTAssertTrue(credits.waitForExistence(timeout: 5))
+        credits.tap()
+        XCTAssertTrue(app.navigationBars["Атрибуция фото"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.links["Оригинал на Wikimedia Commons"].exists)
+        app.buttons["Готово"].tap()
+
+        let countries = app.scrollViews["country-list"]
+        let thailand = app.buttons["Таиланд"]
+        for _ in 0..<3 where !thailand.isHittable {
+            countries.swipeUp()
+        }
+        XCTAssertTrue(thailand.isHittable)
+        thailand.tap()
+        XCTAssertTrue(app.navigationBars["Ваши интересы"].waitForExistence(timeout: 5))
+        app.navigationBars.buttons.firstMatch.tap()
+
+        app.buttons["open-favorites"].tap()
+        XCTAssertTrue(app.navigationBars["Избранное"].waitForExistence(timeout: 5))
+    }
+
+    @MainActor
     func testGeorgiaIsAvailableAndShowsGeorgianRecommendations() throws {
         let app = XCUIApplication()
         app.launch()

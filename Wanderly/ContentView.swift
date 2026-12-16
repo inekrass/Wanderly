@@ -22,95 +22,156 @@ struct Country: Identifiable {
 }
 
 struct ContentView: View {
+    @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var favorites = FavoritesStore()
+    @State private var covers: [String: Attraction.Photo] = [:]
+    @State private var creditCountry: Country?
+
+    // Выбранные обложки привязаны к стабильным ID мест в каталоге.
+    private let coverIDs = [
+        "AM": "am-garni-temple", "GE": "ge-gergeti", "TR": "tr-goreme",
+        "IT": "it-colosseum", "FR": "fr-mont-saint-michel", "ES": "es-alhambra",
+        "JP": "jp-itsukushima", "TH": "th-grand-palace"
+    ]
 
     var body: some View {
+        let colors = WanderlyStyle.Palette(colorScheme)
+
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
-                    VStack(alignment: .leading, spacing: 12) {
-                        Image(systemName: "globe.europe.africa")
-                            .font(.largeTitle)
-                            .foregroundStyle(.tint)
-                            .accessibilityHidden(true)
+                    Text("Куда поедем?")
+                        .font(.largeTitle.weight(.bold))
+                        .foregroundStyle(colors.text)
+                        .accessibilityAddTraits(.isHeader)
 
-                        Text("Куда отправимся?")
-                            .font(.largeTitle.bold())
-                            .accessibilityAddTraits(.isHeader)
-
-                        Text("Выберите страну для вашего путешествия.")
-                            .font(.body)
-                            .foregroundStyle(.secondary)
-                    }
-
-                    VStack(spacing: 12) {
+                    VStack(spacing: WanderlyStyle.rowSpacing) {
                         ForEach(Country.all) { country in
-                            NavigationLink {
-                                InterestsView(country: country)
-                            } label: {
-                                CountryRow(country: country)
-                            }
-                            .buttonStyle(.plain)
-                            .disabled(!country.isAvailable)
-                            .accessibilityLabel(country.name)
-                            .accessibilityValue(country.isAvailable ? "" : "Скоро")
-                            .accessibilityHint(country.isAvailable ? "Открывает экран выбора интересов" : "")
+                            countryRow(country, colors: colors)
                         }
                     }
                 }
                 .frame(maxWidth: 600, alignment: .leading)
-                .padding(20)
+                .padding(.horizontal, WanderlyStyle.pagePadding)
+                .padding(.vertical, 24)
                 .frame(maxWidth: .infinity)
             }
-            .background(Color(.systemGroupedBackground))
+            .accessibilityIdentifier("country-list")
+            .safeAreaInset(edge: .top, spacing: 0) {
+                header(colors)
+            }
+            .background(WanderlyStyle.background.ignoresSafeArea())
             .navigationTitle("Wanderly")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    NavigationLink {
-                        FavoritesView()
-                    } label: {
-                        Label("Избранное", systemImage: "heart")
-                    }
-                    .accessibilityIdentifier("open-favorites")
+            .toolbarVisibility(.hidden, for: .navigationBar)
+            .sheet(item: $creditCountry) { country in
+                if let photo = covers[country.id] {
+                    PhotoCreditsView(photo: photo)
+                }
+            }
+            .task {
+                guard covers.isEmpty, let catalog = try? AttractionCatalog.load() else { return }
+                for attraction in catalog where coverIDs[attraction.countryCode] == attraction.id {
+                    covers[attraction.countryCode] = attraction.photos.first
                 }
             }
         }
         .environment(favorites)
     }
-}
 
-private struct CountryRow: View {
-    let country: Country
+    private func header(_ colors: WanderlyStyle.Palette) -> some View {
+        HStack(spacing: 12) {
+            Label("Wanderly", systemImage: "location.north.circle")
+                .font(.title3.weight(.semibold))
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                .accessibilityAddTraits(.isHeader)
 
-    var body: some View {
-        HStack(spacing: 16) {
-            Text(country.name)
-                .font(.headline)
-                .foregroundStyle(.primary)
-                .frame(maxWidth: .infinity, alignment: .leading)
+            Spacer(minLength: 8)
 
-            if country.isAvailable {
-                Image(systemName: "chevron.right")
-                    .font(.body.weight(.semibold))
-                    .foregroundStyle(.tint)
+            NavigationLink {
+                FavoritesView()
+            } label: {
+                Image(systemName: "heart")
+                    .font(.title3)
+                    .frame(minWidth: 44, minHeight: 44)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Избранное")
+            .accessibilityIdentifier("open-favorites")
+        }
+        .foregroundStyle(colors.accent)
+        .frame(maxWidth: 600)
+        .padding(.horizontal, WanderlyStyle.pagePadding)
+        .padding(.vertical, 6)
+        .frame(maxWidth: .infinity)
+        .background(WanderlyStyle.background)
+    }
+
+    private func countryRow(_ country: Country, colors: WanderlyStyle.Palette) -> some View {
+        let photo = covers[country.id]
+        let labelLayout = dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8))
+            : AnyLayout(HStackLayout(spacing: 12))
+
+        return HStack(spacing: 0) {
+            NavigationLink {
+                InterestsView(country: country)
+            } label: {
+                labelLayout {
+                    Group {
+                        if let image = photo?.localImage {
+                            CroppedPhoto(image: image)
+                        } else {
+                            Image(systemName: "photo")
+                                .foregroundStyle(colors.secondary)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                                .background(WanderlyStyle.background)
+                        }
+                    }
+                    .frame(width: 108, height: 72)
+                    .clipShape(.rect(cornerRadius: WanderlyStyle.cornerRadius))
                     .accessibilityHidden(true)
-            } else {
-                Text("Скоро")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+
+                    HStack(spacing: 8) {
+                        Text(country.name)
+                            .font(.headline)
+                            .foregroundStyle(colors.text)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+
+                        Image(systemName: "chevron.right")
+                            .font(.subheadline.weight(.semibold))
+                            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                            .foregroundStyle(colors.accent)
+                            .accessibilityHidden(true)
+                    }
+                }
+                .padding(8)
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .disabled(!country.isAvailable)
+            .accessibilityLabel(country.name)
+            .accessibilityHint("Открывает экран выбора интересов")
+
+            if photo != nil {
+                Button {
+                    creditCountry = country
+                } label: {
+                    Image(systemName: "info.circle")
+                        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+                        .foregroundStyle(colors.secondary)
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Атрибуция фото: \(country.name)")
+                .accessibilityIdentifier("country-photo-credits-\(country.id)")
             }
         }
-        .padding(20)
-        .frame(minHeight: 64)
-        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 18))
-        .overlay {
-            if country.isAvailable {
-                RoundedRectangle(cornerRadius: 18)
-                    .strokeBorder(Color.accentColor, lineWidth: 2)
-            }
-        }
-        .contentShape(RoundedRectangle(cornerRadius: 18))
+        .padding(.trailing, 4)
+        .background(colors.card, in: .rect(cornerRadius: WanderlyStyle.cornerRadius + 4))
     }
 }
 
