@@ -66,17 +66,31 @@ final class WanderlyUITests: XCTestCase {
         let position = app.descendants(matching: .any).matching(identifier: "gallery-position").firstMatch
         XCTAssertTrue(position.waitForExistence(timeout: 5))
         XCTAssertTrue(position.label.hasPrefix("Фото 1 из"))
+        XCTAssertEqual(app.staticTexts["photo-author"].label, "Автор: Serouj")
         let gallery = app.descendants(matching: .any).matching(identifier: "attraction-gallery").firstMatch
         gallery.swipeLeft()
         XCTAssertTrue(position.label.hasPrefix("Фото 2 из"))
+        XCTAssertEqual(app.staticTexts["photo-author"].label, "Автор: Kiwiodysee")
         XCTAssertFalse(app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "JPEG")).firstMatch.exists)
         app.buttons["photo-credits"].tap()
-        XCTAssertTrue(app.navigationBars["Атрибуция фото"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["О фотографии"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["photo-credit-author"].label, "Автор: Kiwiodysee")
+        XCTAssertFalse(app.staticTexts["photo-modifications"].exists)
+        app.buttons["Подробности обработки"].tap()
         XCTAssertTrue(app.staticTexts["photo-modifications"].label.contains("JPEG"))
         app.buttons["Готово"].tap()
+
+        let favorite = app.buttons["toggle-favorite"]
+        let initialFavoriteAction = favorite.label
+        favorite.tap()
+        XCTAssertNotEqual(favorite.label, initialFavoriteAction)
+        favorite.tap()
+        XCTAssertEqual(favorite.label, initialFavoriteAction)
+
         app.swipeUp()
         XCTAssertTrue(app.staticTexts["Пещера Арени-1"].exists)
         XCTAssertTrue(app.buttons["Открыть на карте"].exists)
+        XCTAssertTrue(app.links["Источник сведений"].exists)
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
         let more = app.buttons["generate-more"]
@@ -92,6 +106,14 @@ final class WanderlyUITests: XCTestCase {
         XCTAssertFalse(cave.exists)
         XCTAssertTrue(app.staticTexts["catalog-exhausted"].exists)
         XCTAssertFalse(more.isEnabled)
+        for _ in 0..<2 where !museum.isHittable { app.scrollViews["recommendations-list"].swipeUp() }
+        museum.tap()
+        XCTAssertTrue(app.navigationBars["Достопримечательность"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["Фотографии пока нет"].exists)
+        XCTAssertFalse(app.buttons["photo-credits"].exists)
+        XCTAssertFalse(app.buttons["Открыть на карте"].exists)
+        XCTAssertTrue(app.links["Источник сведений"].exists)
+        app.navigationBars.buttons.element(boundBy: 0).tap()
 
         app.navigationBars.buttons.element(boundBy: 0).tap()
         XCTAssertTrue(gastronomy.waitForExistence(timeout: 5))
@@ -137,7 +159,8 @@ final class WanderlyUITests: XCTestCase {
         let credits = app.buttons["country-photo-credits-AM"]
         XCTAssertTrue(credits.waitForExistence(timeout: 5))
         credits.tap()
-        XCTAssertTrue(app.navigationBars["Атрибуция фото"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["О фотографии"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["photo-attribution-details"].label, "Собственная работа автора")
         XCTAssertTrue(app.links["Оригинал на Wikimedia Commons"].exists)
         app.buttons["Готово"].tap()
 

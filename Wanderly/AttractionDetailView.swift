@@ -5,6 +5,7 @@ struct AttractionDetailView: View {
     let attraction: Attraction
 
     @Environment(FavoritesStore.self) private var favorites
+    @Environment(\.colorScheme) private var colorScheme
     @State private var showsMapError = false
 
     private var isFavorite: Bool { favorites.ids.contains(attraction.id) }
@@ -17,30 +18,79 @@ struct AttractionDetailView: View {
     }
 
     var body: some View {
-        List {
-            Section {
+        let colors = WanderlyStyle.Palette(colorScheme)
+
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
                 AttractionGallery(photos: attraction.photos)
-            }
 
-            Section {
-                Text(attraction.name)
-                    .font(.title2.bold())
-                    .accessibilityAddTraits(.isHeader)
-                LabeledContent("Страна", value: Country.displayName(for: attraction.countryCode))
-                LabeledContent("Регион", value: attraction.region)
-            }
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(attraction.name)
+                        .font(.largeTitle.weight(.bold))
+                        .accessibilityAddTraits(.isHeader)
 
-            Section("Описание") {
+                    Text("\(Country.displayName(for: attraction.countryCode)) · \(attraction.region)")
+                        .font(.subheadline)
+                        .foregroundStyle(colors.text.opacity(0.75))
+                }
+
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 8) {
+                        categoryLabels(colors)
+                    }
+                    .fixedSize(horizontal: true, vertical: false)
+
+                    VStack(alignment: .leading, spacing: 8) {
+                        categoryLabels(colors)
+                    }
+                }
+
                 Text(attraction.description)
-            }
+                    .font(.body)
 
-            Section("Категории") {
-                ForEach(attraction.categories) { interest in
-                    Text(interest.title)
+                VStack(alignment: .leading, spacing: WanderlyStyle.rowSpacing) {
+                    if let coordinate {
+                        Button {
+                            let location = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
+                            let mapItem = MKMapItem(location: location, address: nil)
+                            mapItem.name = attraction.name
+                            showsMapError = !mapItem.openInMaps()
+                        } label: {
+                            Label("Открыть на карте", systemImage: "map")
+                                .font(.headline)
+                                .multilineTextAlignment(.center)
+                                .padding(14)
+                                .frame(maxWidth: .infinity, minHeight: 52)
+                                .foregroundStyle(WanderlyStyle.background)
+                                .background(colors.accent, in: .rect(cornerRadius: WanderlyStyle.cornerRadius))
+                                .contentShape(Rectangle())
+                        }
+                        .buttonStyle(.plain)
+                    }
+
+                    if let sourceURL = attraction.sourceURL {
+                        Link(destination: sourceURL) {
+                            Label("Источник сведений", systemImage: "link")
+                                .font(.subheadline.weight(.semibold))
+                                .frame(minHeight: 44, alignment: .leading)
+                                .foregroundStyle(colors.accent)
+                        }
+                    }
                 }
             }
-
-            Section {
+            .foregroundStyle(colors.text)
+            .frame(maxWidth: 600, alignment: .leading)
+            .padding(.horizontal, WanderlyStyle.pagePadding)
+            .padding(.vertical, 24)
+            .frame(maxWidth: .infinity)
+        }
+        .background(WanderlyStyle.background.ignoresSafeArea())
+        .navigationTitle("Достопримечательность")
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbarBackground(WanderlyStyle.background, for: .navigationBar)
+        .toolbarBackgroundVisibility(.visible, for: .navigationBar)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
                 Button {
                     if isFavorite {
                         favorites.remove(attraction.id)
@@ -48,32 +98,27 @@ struct AttractionDetailView: View {
                         favorites.add(attraction.id)
                     }
                 } label: {
-                    Label(isFavorite ? "Удалить из избранного" : "Добавить в избранное",
-                          systemImage: isFavorite ? "heart.fill" : "heart")
+                    Image(systemName: isFavorite ? "heart.fill" : "heart")
+                        .foregroundStyle(colors.accent)
                 }
-
-                if let coordinate {
-                    Button {
-                        let location = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
-                        let mapItem = MKMapItem(location: location, address: nil)
-                        mapItem.name = attraction.name
-                        showsMapError = !mapItem.openInMaps()
-                    } label: {
-                        Label("Открыть на карте", systemImage: "map")
-                    }
-                }
-
-                if let sourceURL = attraction.sourceURL {
-                    Link(destination: sourceURL) {
-                        Label("Источник сведений", systemImage: "link")
-                    }
-                }
+                .accessibilityLabel(isFavorite ? "Удалить из избранного" : "Добавить в избранное")
+                .accessibilityIdentifier("toggle-favorite")
             }
         }
-        .navigationTitle("Достопримечательность")
-        .navigationBarTitleDisplayMode(.inline)
         .alert("Не удалось открыть Карты", isPresented: $showsMapError) {
             Button("ОК", role: .cancel) {}
+        }
+    }
+
+    private func categoryLabels(_ colors: WanderlyStyle.Palette) -> some View {
+        ForEach(attraction.categories) { interest in
+            Text(interest.title)
+                .font(.footnote.weight(.medium))
+                .foregroundStyle(colors.accent)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 6)
+                .background(colors.accent.opacity(0.11), in: .rect(cornerRadius: WanderlyStyle.cornerRadius))
         }
     }
 }
